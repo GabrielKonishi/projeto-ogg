@@ -1,0 +1,83 @@
+# AGENTS.md — Projeto OGG / microjogo 1 (contexto pro Codex)
+
+Leia este arquivo e `docs/CONCEPT.md` antes de qualquer tarefa.
+Este documento é autossuficiente: não depende de nenhuma conversa anterior.
+
+## Quem é o Gabriel
+
+- Brasileiro morando no Japão, desenvolvedor backend/IA profissional.
+- Mexeu um pouco com Unity; iniciante em jogos, não em programação.
+- Objetivo: ingressar na indústria de jogos. Este é o microjogo 1 de 2–3
+  microjogos completos e publicados (Fase 1), antes do jogo de portfólio.
+- Idioma de trabalho: português (pt-BR). Código e commits em inglês.
+  **In-game em inglês** (Gabriel, 2026-12-23): placas, UI, diálogos e
+  prompts — ex.: HOME / CAFÉ / BETTING / JEWELLERY / CHURCH,
+  "E — Enter · 1 block". Documentos de trabalho seguem em pt-BR.
+
+## Regras de trabalho (inegociáveis)
+
+1. **Conceito primeiro — já aprovado:** status (2026-12-22): codinome
+   **Projeto OGG** (não "Sete Dias"); ferramentas APROVADAS
+   (`docs/TOOLS.md`); jogo narrativo 2D em cidade pequena com névoa,
+   culpa como mecânica, sem ação/dash (o "Desvia!" de arena foi
+   descartado), contra-chantagem como defesa (não aumenta culpa), dia
+   em blocos de tempo, confissão sempre disponível sem medidor/barrinha
+   de culpa (culpa aparece no estado mental dele). **V1 aprovada: arco
+   de 3 dias** (primeira testemunha, o apostador), expandir depois para
+   4 pessoas / 7 dias. Prazo aprovado: 29/jun à noite → 2/jul às 20h,
+   8 blocos livres. Abertura na igreja (ele tenta confessar pela alma;
+   o apostador o cerca e impõe o prazo). Joalheiro é pressão secundária
+   da v1 (reconhece as joias, pede um serviço, uma vez) — não é uma
+   quinta pessoa. Interface estilo Persona (data/hora + prazo como
+   pensamento dele), sem barrinha de culpa. Ler também
+   `docs/V1-TRAVADA.md` (lista fechada da v1 — PROPOSTA aguardando
+   aprovação do Gabriel; não tratar como travada antes do sim dele),
+   `docs/MAPA-CONSEQUENCIAS.md`, `docs/MAPA-FUNCIONAL.md` (base de
+   trabalho), `docs/DIRECAO-VISUAL.md`, `docs/FICHAS-PERSONAGENS.md`
+   (base FECHADA 2026-12-23: vítima Eleanor "Nell" Hart aprovada;
+   roubo era pro tratamento da irmã, revelado só por bilhete da mãe
+   encontrável; serviço do joalheiro = cobrador de "proteção";
+   mecânica de matar = processo meio/oportunidade/ocultar, nunca
+   prompt "deseja matar?", com dicas como pensamento do protagonista
+   indicando onde pode haver arma; level design disso só depois do
+   jogo em andamento), `docs/AGENTES.md` e
+   `docs/ROADMAP.md`. **Formato do mapa fechado (2026-12-23):** rua
+   horizontal lateral + interiores em cenas fixas (E na porta);
+   contínua sem corte é evolução pós-v1; top-down descartado.
+   Setup é do zero (PC do Gabriel será formatado): Unity Hub/LTS com
+   módulo WebGL primeiro, depois VS Code e Git.
+2. **Codex implementa, Gabriel dirige e audita** (decidido 2026-12-22):
+   tarefas pequenas e verificáveis, explicação do porquê de cada sistema.
+   Gabriel aprova antes de codar e confere o resultado — sem código mágico.
+3. **Tarefas pequenas:** uma mecânica/sistema por vez, escopo fechado,
+   seguindo `docs/BACKLOG.md`. Ideia nova vai pra lista, não pro jogo.
+4. **Explicar antes/depois:** toda mudança relevante com explicação curta
+   do porquê, em pt-BR.
+5. **Simples vence esperto:** sem pacote/arquitetura complexa sem
+   necessidade demonstrada pelo tamanho do projeto.
+6. **Commits pequenos e frequentes**, mensagens claras em inglês.
+7. **Nunca publicar** (GitHub/itch.io) nem enviar nada sem aprovação
+   explícita do Gabriel. Nenhum segredo (chave/token) no repositório.
+8. **Escopo travado:** o que está fora em CONCEPT.md continua fora.
+   Terminar é a habilidade sendo treinada.
+
+## Convenções técnicas
+
+- Engine: Unity LTS (Unity Hub), C#. Builds: WebGL (itch.io) e Windows.
+- Editor: VS Code + extensão Unity da Microsoft.
+- Git + GitHub, `.gitignore` padrão de Unity. Repo público (portfólio).
+- Arte/som: formas simples e assets gratuitos de um estilo só
+  (ex.: Kenney, conferindo licença). Legibilidade acima de beleza.
+- Backend (trilha paralela): ver `docs/BACKEND-TRACK.md`. Só entra depois
+  que o jogo estiver jogável e publicado na versão local.
+
+## Definição de pronto do projeto
+
+- [ ] Jogo jogável do início a um final, com menu, save local e som;
+      matar tem consequência visível no sistema (culpa como mecânica)
+- [ ] Build WebGL publicada no itch.io (capa, GIF, controles na página)
+- [ ] Repo público no GitHub com README de vitrine
+- [ ] Registro agregado de escolhas/finais funcionando (trilha backend)
+- [ ] Devlog curto + postmortem (estimativa × tempo real, cortes e porquês)
+
+- Agentes do projeto: especificação em `docs/AGENTES.md` — criar os agentes e consultar nos momentos indicados; pesquisar boas práticas atuais de cada papel antes de defini-los.
