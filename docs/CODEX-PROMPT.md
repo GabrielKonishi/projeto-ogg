@@ -10,9 +10,8 @@ com consequência, confissão sempre disponível, sem medidor de culpa.
 V1 enxuta: arco de 3 dias publicável no itch.io (WebGL) — prazo
 29/jun à noite → 2/jul às 20h, 8 blocos livres, abertura na igreja,
 joalheiro como pressão secundária. Eu dirijo e audito; você implementa
-em tarefas pequenas e verificáveis. Atenção: docs/V1-TRAVADA.md é
-proposta aguardando minha aprovação — não trate como escopo travado
-antes do meu sim.
+em tarefas pequenas e verificáveis. docs/V1-TRAVADA.md foi TRAVADA por
+mim em 2026-12-23: ideia nova só entra substituindo algo da lista.
 
 Antes de escrever qualquer código:
 1. Leia AGENTS.md, README.md e docs/ deste repositório. Se algo conflitar
@@ -32,4 +31,9 @@ Regras permanentes:
 - Sem arquitetura genérica pra futuro; sem refatorar fora do escopo.
 - Backend só depois da v1 jogável e publicada; nunca trava o jogo.
 - Nunca publicar nada sem minha aprovação explícita.
+- Registre toda modificação/decisão em docs/DECISOES.md no mesmo commit
+  (data, o que mudou, por quê, quem aprovou, arquivos afetados).
+- Antes de qualquer implementação, valide se há regras novas: releia
+  AGENTS.md e docs/DECISOES.md; regra nova vence hábito antigo e
+  conflito para e pergunta ao Gabriel antes de codar.
 ```

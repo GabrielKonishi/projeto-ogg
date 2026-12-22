@@ -8,7 +8,8 @@
 > 7 dias. Confissão sempre disponível, sem medidor/barrinha de culpa.
 > Prazo da v1 aprovado: 29/jun à noite → 2/jul às 20h, 8 blocos livres;
 > abertura na igreja; joalheiro como pressão secundária. A lista fechada
-> da v1 (`docs/V1-TRAVADA.md`) é proposta aguardando aprovação do Gabriel.
+> da v1 (`docs/V1-TRAVADA.md`) foi **TRAVADA por Gabriel em 2026-12-23**:
+> ideia nova só entra substituindo algo da lista, nunca somando.
 > Este repo nasce público no GitHub como peça de portfólio; o jogo
 > publica no itch.io (WebGL). Atualização 2026-12-23: formato do mapa
 > fechado — rua horizontal lateral + interiores em cenas fixas (E na
@@ -36,7 +37,8 @@ projeto-ogg/
 ├── AGENTS.md            ← contexto pro Codex (ler antes de qualquer tarefa)
 ├── docs/
 │   ├── CONCEPT.md       ← conceito aprovado + decisões (histórico incluso)
-│   ├── V1-TRAVADA.md    ← lista fechada da v1 (proposta, aguarda aprovação)
+│   ├── V1-TRAVADA.md    ← lista fechada da v1 (TRAVADA 2026-12-23)
+│   ├── DECISOES.md      ← registro de decisões/modificações (toda mudança entra aqui)
 │   ├── MAPA-CONSEQUENCIAS.md ← escolhas × consequências (apostador + joalheiro)
 │   ├── MAPA-FUNCIONAL.md ← lugares × blocos × rotas (base de trabalho)
 │   ├── DIRECAO-VISUAL.md ← tom, escala, encenação, idioma in-game

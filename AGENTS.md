@@ -30,8 +30,8 @@ Este documento é autossuficiente: não depende de nenhuma conversa anterior.
    da v1 (reconhece as joias, pede um serviço, uma vez) — não é uma
    quinta pessoa. Interface estilo Persona (data/hora + prazo como
    pensamento dele), sem barrinha de culpa. Ler também
-   `docs/V1-TRAVADA.md` (lista fechada da v1 — PROPOSTA aguardando
-   aprovação do Gabriel; não tratar como travada antes do sim dele),
+   `docs/V1-TRAVADA.md` (lista fechada da v1 — TRAVADA por Gabriel
+   em 2026-12-23; ideia nova só substituindo algo, nunca somando),
    `docs/MAPA-CONSEQUENCIAS.md`, `docs/MAPA-FUNCIONAL.md` (base de
    trabalho), `docs/DIRECAO-VISUAL.md`, `docs/FICHAS-PERSONAGENS.md`
    (base FECHADA 2026-12-23: vítima Eleanor "Nell" Hart aprovada;
@@ -60,6 +60,16 @@ Este documento é autossuficiente: não depende de nenhuma conversa anterior.
    explícita do Gabriel. Nenhum segredo (chave/token) no repositório.
 8. **Escopo travado:** o que está fora em CONCEPT.md continua fora.
    Terminar é a habilidade sendo treinada.
+9. **Registrar toda modificação** (Gabriel, 2026-12-23): toda decisão
+   ou mudança relevante entra em `docs/DECISOES.md` no mesmo commit —
+   data, o que mudou, por quê, quem aprovou e arquivos afetados.
+   Decisão substituída não se apaga: marca-se como substituída, com
+   link pra nova. É assim que o contexto fica no git, não na conversa.
+10. **Validar regras novas antes de implementar** (Gabriel, 2026-12-23):
+   antes de qualquer implementação, Merlin e Codex releem AGENTS.md e
+   docs/DECISOES.md e conferem se há regra/decisão nova desde a última
+   sessão. Regra nova vence hábito antigo; conflito = parar e perguntar
+   ao Gabriel antes de codar.
 
 ## Convenções técnicas
 

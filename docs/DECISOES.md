@@ -1,0 +1,48 @@
+# Decisões e modificações — Projeto OGG
+
+Regra (Gabriel, 2026-12-23): toda decisão ou modificação relevante entra
+aqui, no mesmo commit da mudança — data, o que mudou, por quê, quem
+aprovou e arquivos afetados. Decisão substituída não se apaga: marca-se
+como substituída, apontando pra nova.
+
+## Registro
+
+- **2026-12-22** — Codinome **Projeto OGG**; Unity/C# + backend ASP.NET
+  Core posterior (Godot rejeitado pelo mercado JP/EUA). Aprovado por
+  Gabriel. Arquivos: `docs/TOOLS.md`, `AGENTS.md`.
+- **2026-12-22** — Conceito: narrativo 2D, cidade pequena com névoa,
+  culpa como mecânica sem medidor, matar tentador e sempre
+  consequencial, confissão sempre disponível, sem ação/dash.
+  Contra-chantagem é defesa e não aumenta culpa. Aprovado por Gabriel.
+  Arquivos: `docs/CONCEPT.md`.
+- **2026-12-22** — Codex implementa em tarefas pequenas; Gabriel dirige
+  e audita (substitui a regra antiga de Gabriel digitar o núcleo).
+  Arquivos: `AGENTS.md`.
+- **2026-12-22** — V1: arco de 3 dias resolvendo a primeira testemunha
+  (apostador), prazo 29/jun à noite → 2/jul às 20h, 8 blocos livres,
+  5 lugares; expandir depois pra 4 pessoas / 7 dias. Backend só depois
+  do jogo local publicado. Aprovado por Gabriel.
+- **2026-12-22** — Abertura "o banco ao lado" na igreja; protagonista
+  opção 1 "endividado de casaco"; capa mínima (silhueta na névoa, sem
+  joias/tagline). Aprovado por Gabriel. Arquivos: `docs/DIRECAO-VISUAL.md`.
+- **2026-12-23** — In-game em inglês (placas, UI, diálogos, prompts);
+  documentos de trabalho em pt-BR. Mapa: rua horizontal lateral +
+  interiores em cenas fixas; contínua sem corte é evolução pós-v1;
+  top-down descartado. Aprovado por Gabriel.
+  Arquivos: `docs/MAPA-FUNCIONAL.md`, `docs/DIRECAO-VISUAL.md`.
+- **2026-12-23** — Fichas de personagens fechadas como base, incluindo
+  vítima Eleanor "Nell" Hart, roubo pro tratamento da irmã (revelado só
+  por bilhete da mãe encontrável) e serviço do joalheiro = cobrador de
+  "proteção". Mecânica de matar = processo (meio + oportunidade +
+  ocultar), nunca prompt "deseja matar?", dicas como pensamento do
+  protagonista; level design só com o jogo em andamento.
+  Arquivos: `docs/FICHAS-PERSONAGENS.md`.
+- **2026-12-23** — **Lista da v1 TRAVADA** por Gabriel: ideia nova só
+  entra substituindo algo, nunca somando. Arquivos: `docs/V1-TRAVADA.md`.
+- **2026-12-23** — Repo público no GitHub (GabrielKonishi/projeto-ogg);
+  toda modificação registrada neste arquivo, no mesmo commit.
+  Arquivos: `AGENTS.md` (regra 9), `docs/CODEX-PROMPT.md`.
+- **2026-12-23** — Antes de qualquer implementação, Merlin e Codex
+  validam se há regras novas (reler AGENTS.md + DECISOES.md); regra nova
+  vence hábito antigo, conflito para e pergunta. Aprovado por Gabriel.
+  Arquivos: `AGENTS.md` (regra 10), `docs/CODEX-PROMPT.md`.
