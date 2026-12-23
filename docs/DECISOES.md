@@ -111,3 +111,7 @@ como substituída, apontando pra nova.
   diegéticas (dormir, esperar lugar abrir, vigiar) com objetivo e
   risco. Na v1, nenhuma espera livre sem contexto.
   Arquivos: `docs/DECISOES.md`.
+- **2026-12-23** — Gabriel aprovou a prancha do protagonista e do apostador
+  como referência de silhueta, figurino e retratos. A adaptação para
+  sprites deve preservar essas características e ser conferida na
+  escala real do jogo. Arquivo: `concept-art/personagens-protagonista-apostador.png`.

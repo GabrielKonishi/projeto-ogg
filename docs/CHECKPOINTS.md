@@ -51,3 +51,11 @@
 - **Validações** — Uma build WebGL com sucesso. Editor passou JSON, gasto exato, limite e retenção das flags. QA independente em 960×540 e 640×480 passou com zero erros: R mantido gastou um bloco, gastos de 7 a 0 após a ida e volta e nono R bloqueado. Caminhada, porta, altar e diálogo continuam gratuitos. A fala Reminder persistiu. Teste extra até a joalheria confirmou caminhada, câmera, E gratuito e retorno. Revisão Unity e UX sem bloqueios. Tokens por etapa indisponíveis.
 - **Pendências** — Playtest humano antes do lançamento monetizado e aceite publicado pelo Merlin. Estado serializável nesta etapa, sem save entre sessões.
 - **Próxima ação** — Gabriel repassa o ZIP para Merlin. Retomar pelo M1 conforme o roadmap.
+
+## Referência visual dos personagens · 2026-12-23
+- **Objetivo** — Fixar a referência visual dos dois personagens.
+- **Progresso** — Prancha aprovada por Gabriel.
+- **Alterações** — Imagem em `concept-art/personagens-protagonista-apostador.png`.
+- **Validações** — Aprovação visual da prancha. Zero builds, pois os assets do Unity não mudaram.
+- **Pendências** — Validar leitura das silhuetas e retratos na escala do jogo quando forem adaptados.
+- **Próxima ação** — Retomar M1 pelo checkpoint M0.4. Usar a prancha ao preparar os sprites.
