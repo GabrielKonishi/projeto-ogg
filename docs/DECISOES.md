@@ -105,3 +105,9 @@ como substituída, apontando pra nova.
   existentes continuam gratuitas. O prazo aparece como pensamento.
   Arquivos: `game/Assets/ProjectOGG/Scripts`, `game/Assets/Editor`
   e `docs/CHECKPOINTS.md`.
+- **2026-12-23** — WAIT genérico (R) foi ferramenta de teste do M0.4,
+  não mecânica final (Gabriel + game designer sênior): sai da
+  experiência do jogador antes/junto do M1, substituído por esperas
+  diegéticas (dormir, esperar lugar abrir, vigiar) com objetivo e
+  risco. Na v1, nenhuma espera livre sem contexto.
+  Arquivos: `docs/DECISOES.md`.
