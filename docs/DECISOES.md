@@ -184,3 +184,7 @@ como substituída, apontando pra nova.
   cobrança que segue em curso. Save v2 separado do protótipo anterior.
   Arquivos: `game/Assets/ProjectOGG/{Resources,Scripts}`,
   `game/Assets/Editor/GameStateCheck.cs` e `docs/CHECKPOINTS.md`.
+- **2026-12-23** — Prioridade gameplay>visual mínimo>história e
+  regra PixelLab MCP no AGENTS.md (Gabriel).
+- **2026-12-23** — Modelo por tarefa + skill token-saver-codex
+  registrados no AGENTS.md (Gabriel).

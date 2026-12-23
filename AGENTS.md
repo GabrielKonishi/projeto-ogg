@@ -5,7 +5,7 @@ Trabalho em pt-BR; código/commits/in-game em inglês.
 
 ## Ponteiros (ler sob demanda)
 - Conceito/escopo: docs/CONCEPT.md · V1 travada: docs/V1-TRAVADA.md
-- Mapa: docs/MAPA-FUNCIONAL.md · Visual: docs/DIRECAO-VISUAL.md · Fichas: docs/FICHAS-PERSONAGENS.md
+- Mapa: docs/MAPA-FUNCIONAL.md · Nós: docs/MAPA-NOS.md · Visual: docs/DIRECAO-VISUAL.md · Fichas: docs/FICHAS-PERSONAGENS.md
 - Roadmap: docs/ROADMAP.md · Checkpoint atual: docs/CHECKPOINTS.md (só a última seção)
 - Decisões: docs/DECISOES.md (só diff desde o último commit visto)
 - Agentes: docs/AGENTES.md · Backend: docs/BACKEND-TRACK.md (só após jogo local publicado)
@@ -21,7 +21,12 @@ Trabalho em pt-BR; código/commits/in-game em inglês.
 8. Tokens: retomar por checkpoint+diff; ler trechos, não arquivos inteiros; logs fora do Git, trazer resumo+exit+primeiro erro; reaproveitar build validado se nada relevante mudou; repetir primeiro teste que falhou; registrar builds/tokens se disponível.
 9. Responsabilidades: Codex build+regressão; Gabriel passa zip; Merlin publica itch.io, testa e verifica com agentes; nada implementa sem aprovação do Gabriel.
 10. Validação independente por build: QA regressão, Unity riscos, UX/design visível; registrar no checkpoint. Playtest humano pendente não bloqueia implementação e deve ocorrer antes do lançamento monetizado.
-11. Eficiência: uma sessão por etapa (retomar do checkpoint, não da conversa); subagente só com escopo fechado e retorno curto; script de regressão devolve PASS/FAIL+primeiro erro; modelo forte só arquitetura/debug difícil.
+11. Eficiência: uma sessão por etapa (retomar do checkpoint, não da conversa); subagente só com escopo fechado e retorno curto; script de regressão devolve PASS/FAIL+primeiro erro; modelo: mini (gpt-5.4-mini ou equivalente) implementação mecânica/teste/docs/subagente; full só arquitetura/debug difícil/design; reasoning alto só full; fast mode proibido sem Gabriel pedir.
+
+12. Prioridade: gameplay consequência > visual mínimo > história nova (congelada até M1 provado). Máx 2 ciclos correção/etapa.
+13. PixelLab MCP só personagem/animação/retrato: pose aprovada antes animar, 1 por vez, rejeitar silhueta endireitada. Cenário pintado em camadas, nunca tileset. Visual mínimo: Volume URP global, paleta cinza-marrom, Adam curvado sem vermelho, UI compacta sem PLACEHOLDER.
+
+14. Skill token-saver-codex: instalar `npx skills add otnc/skills_ai-agent-saving-tech --skill token-saver-codex -a codex` e usar; auditar contexto antes de instalar qualquer outra skill/MCP.
 
 ## Técnico
 Unity LTS URP 2D, C#, WebGL+Windows. VS Code. Git público. Arte simples gratuita, legibilidade > beleza.
