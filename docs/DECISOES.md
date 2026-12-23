@@ -121,3 +121,8 @@ como substituída, apontando pra nova.
   de quem fala; pensamento entre asteriscos; Frank fala e vai
   embora, só então jogador pode se mover. Codex criando concept
   dos personagens.
+- **2026-12-23** — Frank aprovado por Gabriel: Esaú moderno, vício,
+  falsificou assinatura da esposa (casa garantia) — alavanca da
+  contra-chantagem. FUTURO: esposa morre pela dívida não paga,
+  Frank vive deprimido, filha (27) cuida dele e da casa
+  (floricultura/mercado a decidir). Nada revelado na v1.
