@@ -12,6 +12,11 @@
 - **Integração** — PR #1 merged na main em `f7bcef7`; conteúdo da branch integrada conferido sem diferenças. Sincronizar o checkout Cloud preservando mudanças locais.
 - **Próximo passo** — Retomar pela main, seguir [MODELOS.md](MODELOS.md) e [UNITY-CLOUD.md](UNITY-CLOUD.md) sob demanda. Itens 1–2 integrados; item 3 (testes C# puros), piloto oficial da CLI/Pipeline e PixelLab ficam pendentes de autorização; não bloqueiam o roadmap. Verificar ZIP/itch.io e aceite humano conforme backlog.
 
+- **Visual da igreja** — referência conceitual aprovada em
+  [DIRECAO-VISUAL.md](DIRECAO-VISUAL.md). Frank atrás de Adam em bancos
+  consecutivos (substitui banco ao lado); concept específica do diálogo e
+  validação visual na escala real pendentes. Sem alteração da prioridade do M1.
+
 | Onde | Trabalho adequado |
 |---|---|
 | ChatGPT via GitHub, com acesso ao repositório | Decisões, escopo, roteiro em Markdown, roadmap, backlog, handoff, licença e crédito, revisão de diffs e triagem. Pode preparar uma proposta sem atestar que ela roda no Unity. |

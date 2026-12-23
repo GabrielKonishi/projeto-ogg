@@ -4,6 +4,7 @@
 |---|---|---|
 | Prancha de Adam e Frank | `concept-art/personagens-protagonista-apostador.png`, referência aprovada. `M1PortraitReference.png` usa uma cópia byte a byte para os retratos do M1. | Referência aprovada. Cópia preservada nesta integração. |
 | Cenários e sprites provisórios | `game/Assets/ProjectOGG/Art` e `Resources`. Incluem igreja, rua, bar e poses do protótipo. | Preservados e usados na comparação visual. Atribuir origem por asset antes de reutilização fora da referência. |
+| Igreja paroquial — prancha de três recortes | `concept-art/igreja-paroquial-direcao.png`, gerada com ChatGPT (imagem), 2026-12-23, direção de Gabriel. Referência conceitual, fora do Unity. | Aprovada por Gabriel. Personagens ilustrativos; termos/crédito a conferir antes de uso como asset final. |
 | PixelLab | Regra de uso em `AGENTS.md`. Sem registro verificável por exportação nesta auditoria. | Termos, plano e crédito pendentes de confirmação por asset. |
 
 Para assets novos, anotar fonte e autor, arquivo de origem, ferramenta e

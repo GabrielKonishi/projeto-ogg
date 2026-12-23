@@ -201,3 +201,15 @@ como substituída, apontando pra nova.
   e BACKLOG.
 
 - **2026-12-23** — Gabriel autorizou o merge da branch de integração na main (PR #1, `f7bcef7`) e solicitou otimização estrutural por pesquisa com múltiplos agentes. As regras de modelo do AGENTS (mini/full fixos) foram substituídas por roteamento por tarefa, esforço e disponibilidade (`docs/MODELOS.md`); economia por entrega deve ser medida. Batchmode/replay continua padrão; CLI/Pipeline só piloto incremental autorizado (`docs/UNITY-CLOUD.md`). Não instalar MCPs/skills nem alterar gameplay nesta etapa. Preservadas regras de aprovação, QA, escopo e arte. Arquivos: AGENTS, MODELOS, UNITY-CLOUD, HANDOFF, CHECKPOINTS, DECISOES e README.
+
+- **2026-12-23** — Gabriel aprovou a direção conceitual da igreja e o novo
+  posicionamento da abertura: Frank no banco imediatamente atrás de Adam,
+  ambos voltados ao altar, coerente com "Não olhe para trás". **Substitui**
+  o antigo posicionamento "o banco ao lado" (demais regras preservadas).
+  Prancha lateral dessaturada aprovada como referência, não asset de produção.
+  Pareceres de arte, narrativa, Unity e crítico/player simulado convergiram;
+  refinamentos: fileiras orientadas, piso sem degraus, sprites oficiais e
+  legibilidade. Sem ampliar escopo, alterar gameplay ou mudar câmera.
+  Próximo: concept do diálogo e validação na escala real. Arquivos:
+  `docs/DIRECAO-VISUAL.md`, `concept-art/igreja-paroquial-direcao.png`,
+  `docs/ASSETS.md`, `docs/HANDOFF.md`, `docs/CHECKPOINTS.md`.

@@ -19,11 +19,38 @@
 - Na rua: 1/3–1/4 da fachada térrea, claramente menor que a porta, pés perto das vitrines.
 - Caixa de diálogo compacta, sem cobrir os corpos; retrato legível.
 
-## Encenação aprovada — abertura "o banco ao lado"
-- Banco de LADO pro altar; os dois de perfil olhando pro altar, sem se encarar.
-- Apostador baixo/largo, boné, jaqueta curta (silhueta oposta), senta a um palmo.
-- Fala baixo (in-game EN): "I saw everything. July 2nd, eight o'clock." Levanta e sai; ele não se mexe.
-- Uma cruz só no altar. Corpos visíveis acima da caixa de diálogo.
+## Igreja — direção conceitual aprovada (2026-12-23)
+- Referência aprovada por Gabriel: [prancha da igreja](../concept-art/igreja-paroquial-direcao.png).
+  Três recortes da mesma igreja, não três cenas nem uma visão panorâmica.
+- Igreja paroquial católica pequena e cotidiana; nave retangular, paredes claras
+  envelhecidas, bancos de madeira, janelas discretas, altar e ambão simples.
+  Paleta cinza-marrom dessaturada, luz natural contida, silêncio e intimidade.
+- Câmera lateral fixa conforme o formato da v1; profundidade discreta, sem
+  panorâmica, zoom, plataformas ou degraus; piso contínuo. Usar o painel central
+  como base do diálogo. Não copiar literalmente os personagens da prancha:
+  preservar os sprites/silhuetas oficiais e escala de ~30% da tela.
+- Refinar os bancos em fileiras voltadas ao altar; uma cruz no altar, sem
+  reproduzir cruzes decorativas extras da prancha. A referência não é asset final.
+
+## Encenação aprovada — abertura "não olhe para trás"
+- Substitui o posicionamento anterior ("o banco ao lado"): Adam sentado de
+  perfil voltado ao altar; Frank senta no banco imediatamente atrás dele,
+  na mesma orientação, sem contato visual. O jogador vê ambos.
+- A frase "Não olhe para trás" (in-game EN: "Don't look back.") deve fazer
+  sentido pela posição dos corpos. Sem giro completo de Adam; pequenos gestos
+  opcionais e pausa/silêncio. Frank fala baixo, levanta e sai; o controle
+  de Adam é liberado conforme a abertura já aprovada.
+- Preservar a silhueta oficial de Frank (baixo/largo, boné, jaqueta curta),
+  o diálogo e retrato existentes; a inserção/ordem exata da frase requer
+  revisão do texto antes de alterar dados de runtime.
+- Bancos modulares e camadas de renderização simples, poses sentadas com
+  âncoras fixas; corpos visíveis acima da caixa de diálogo. Sem novo sistema
+  de câmera/cutscene.
+- Aceite antes dos assets finais: concept do diálogo, comparação com sprites
+  oficiais e captura em 960×540 e 640×480; sem clipping, posição e falante
+  claros, piso contínuo. Leitura por player sem contexto: reconhece a igreja,
+  identifica quem está atrás e entende a frase sem explicação. Validação em
+  Unity/playtest ainda pendente.
 
 ## Cenas da v1
 - Rua: névoa, café luz fria/fraca, placas in-game em inglês (BETTING etc.).

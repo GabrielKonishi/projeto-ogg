@@ -91,3 +91,11 @@
 - **Validações** — GitHub confirmou merge e zero diferenças de arquivos entre branch integrada e main imediatamente após merge. Documentação revisada contra runner existente; zero builds por alteração documental. Nenhuma economia medida.
 - **Pendências** — Licença/cold-start Cloud, testes C# fora do Editor, piloto CLI/Pipeline, PixelLab, aceite humano e itch.io continuam pendentes.
 - **Próxima ação** — Sincronizar Cloud sem perder mudanças locais, retomar a próxima etapa aprovada pelo HANDOFF; aplicar roteamento e registrar métricas reais.
+
+## Direção visual da igreja · 2026-12-23
+- **Objetivo** — Fixar a atmosfera da igreja e a encenação da abertura sem ampliar a V1.
+- **Progresso** — Gabriel aprovou a referência e Frank no banco atrás de Adam; pareceres de arte, narrativa, Unity e player/crítico simulado favoráveis.
+- **Alterações** — Prancha `concept-art/igreja-paroquial-direcao.png`, DIRECAO-VISUAL, DECISOES, ASSETS e HANDOFF; nenhuma alteração no runtime.
+- **Validações** — Consistência documental com câmera fixa, escala única, escopo travado e prioridade do M1; zero builds (conceito/documentação). Revisão de player foi simulada, não playtest.
+- **Pendências** — Corrigir fileiras/retirar degraus, preservar sprites oficiais, validar a cena em 960×540 e 640×480 e leitura sem contexto. Termos/crédito da referência a conferir antes de reutilização como asset final.
+- **Próxima ação** — Gerar concept específica do diálogo quando autorizado; manter roteiro e roadmap vigentes.
