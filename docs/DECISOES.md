@@ -213,3 +213,12 @@ como substituída, apontando pra nova.
   Próximo: concept do diálogo e validação na escala real. Arquivos:
   `docs/DIRECAO-VISUAL.md`, `concept-art/igreja-paroquial-direcao.png`,
   `docs/ASSETS.md`, `docs/HANDOFF.md`, `docs/CHECKPOINTS.md`.
+
+- **2026-12-24** — Gabriel aprovou práticas de produção inspiradas no vídeo
+  Manual de Criação: blockout, cenários modulares em camadas pintadas,
+  biblioteca mínima de animação, atmosfera leve, NPC reativo às flags
+  existentes e áudio diegético. Revisões de arte, Unity e crítico/player
+  simulado favoráveis com critérios de aceite. Aplicação incremental
+  nas tarefas já aprovadas, sem novos sistemas/escopo, sem tileset, sem
+  medidor de culpa nem instalações; preservar V1, prioridade e QA.
+  Arquivos: AGENTS, PIPELINE-PRODUCAO, HANDOFF, CHECKPOINTS.

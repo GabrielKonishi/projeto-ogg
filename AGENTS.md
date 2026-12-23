@@ -7,7 +7,7 @@ Trabalho em pt-BR; código/commits/in-game em inglês.
 - Conceito/escopo: docs/CONCEPT.md · V1 travada: docs/V1-TRAVADA.md
 - Mapa: docs/MAPA-FUNCIONAL.md · Nós: docs/MAPA-NOS.md · Visual: docs/DIRECAO-VISUAL.md · Fichas: docs/FICHAS-PERSONAGENS.md
 - Retomada: docs/HANDOFF.md · Roadmap: docs/ROADMAP.md · Histórico: docs/CHECKPOINTS.md · Assets: docs/ASSETS.md
-- Operação: docs/MODELOS.md (seleção/escalada) · docs/UNITY-CLOUD.md (build/testes/CLI)
+- Operação: docs/MODELOS.md (seleção/escalada) · docs/UNITY-CLOUD.md (build/testes/CLI) · docs/PIPELINE-PRODUCAO.md (arte, NPCs, áudio e aceite)
 - Decisões: docs/DECISOES.md (só diff desde o último commit visto)
 - Agentes: docs/AGENTES.md · Backend: docs/BACKEND-TRACK.md (só após jogo local publicado)
 
@@ -25,7 +25,7 @@ Trabalho em pt-BR; código/commits/in-game em inglês.
 11. Eficiência: uma sessão/executor por etapa, contexto por HANDOFF+diff. Usar perfil econômico para mecânica, Sol para implementação, full/visual sob demanda; selecionar/escalar por docs/MODELOS.md. Fast mode proibido sem pedido de Gabriel. Subagente só com benefício concreto e retorno curto; preservar revisão independente por build.
 
 12. Prioridade: gameplay consequência > visual mínimo > história nova (congelada até M1 provado). Máx 2 ciclos correção/etapa.
-13. PixelLab MCP só personagem/animação/retrato: pose aprovada antes animar, 1 por vez, rejeitar silhueta endireitada. Cenário pintado em camadas, nunca tileset. Visual mínimo: Volume URP global, paleta cinza-marrom, Adam curvado sem vermelho, UI compacta sem PLACEHOLDER.
+13. PixelLab MCP só personagem/animação/retrato: pose aprovada antes animar, 1 por vez, rejeitar silhueta endireitada. Cenário pintado em camadas, nunca tileset; blockout antes da arte final, modularizar só o necessário, reutilizar animações; NPCs reagem às flags existentes, atmosfera/áudio discretos, ver PIPELINE-PRODUCAO. Visual mínimo: Volume URP global, paleta cinza-marrom, Adam curvado sem vermelho, UI compacta sem PLACEHOLDER.
 
 14. Unity: runner batchmode e replay por hash são padrão (docs/UNITY-CLOUD.md); sem build para docs, testes proporcionais. CLI/Pipeline só piloto autorizado; MCPs e novas skills, inclusive token-saver, apenas com benefício medido e aprovação.
 

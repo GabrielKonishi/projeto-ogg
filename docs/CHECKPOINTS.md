@@ -99,3 +99,11 @@
 - **Validações** — Consistência documental com câmera fixa, escala única, escopo travado e prioridade do M1; zero builds (conceito/documentação). Revisão de player foi simulada, não playtest.
 - **Pendências** — Corrigir fileiras/retirar degraus, preservar sprites oficiais, validar a cena em 960×540 e 640×480 e leitura sem contexto. Termos/crédito da referência a conferir antes de reutilização como asset final.
 - **Próxima ação** — Gerar concept específica do diálogo quando autorizado; manter roteiro e roadmap vigentes.
+
+## Práticas de produção · 2026-12-24
+- **Objetivo** — Incorporar técnicas úteis do vídeo ao fluxo do OGG sem ampliar a V1.
+- **Progresso** — Gabriel aprovou; arte, Unity e crítico/player simulado revisaram limites e aceite.
+- **Alterações** — AGENTS, PIPELINE-PRODUCAO, DECISOES, HANDOFF; nenhum runtime, dependência ou asset alterado.
+- **Validações** — Consistência com escopo, câmera, flags, prioridade, PixelLab sob autorização e runner. Zero builds (documentação); nenhuma alegação de teste no Unity.
+- **Pendências** — Aplicar por etapa autorizada, conferir licenças e validar na build/aceite humano.
+- **Próxima ação** — Retomar M1/M2 conforme HANDOFF; usar pipeline quando trabalhar nas cenas/arte/áudio já previstos.

@@ -17,6 +17,8 @@
   consecutivos (substitui banco ao lado); concept específica do diálogo e
   validação visual na escala real pendentes. Sem alteração da prioridade do M1.
 
+- **Pipeline de produção** — seguir [PIPELINE-PRODUCAO.md](PIPELINE-PRODUCAO.md) nas tarefas autorizadas de cena/arte/áudio e NPCs; prática aprovada, não novo escopo ou instalação. Sem alteração no runtime.
+
 | Onde | Trabalho adequado |
 |---|---|
 | ChatGPT via GitHub, com acesso ao repositório | Decisões, escopo, roteiro em Markdown, roadmap, backlog, handoff, licença e crédito, revisão de diffs e triagem. Pode preparar uma proposta sem atestar que ela roda no Unity. |
