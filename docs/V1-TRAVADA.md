@@ -27,11 +27,16 @@ Ideia nova só entra substituindo algo da lista — nunca somando.
 Religioso sem fé prática; calculista quando calmo, impulsivo sob culpa;
 vergonha, não frieza — evita olhares, mente mal.
 
-## Abertura APROVADA 2026-12-22 — "o banco ao lado"
-Protagonista sentado sozinho na igreja fria e vazia, tentando confessar.
-Apostador (baixo, largo, boné, jaqueta curta — silhueta oposta) senta no
-mesmo banco, a um palmo, olhando pro altar como se rezasse. Fala baixo e
-banal: "Vi tudo. Até dia 2, oito da noite." Levanta e sai; ele não se mexe.
+## Abertura — atualização aprovada 2026-12-23/24
+Adam na igreja fria e vazia, após noite sem dormir, por volta das 05h.
+Frank (baixo, largo, boné, jaqueta curta) senta no banco imediatamente
+atrás, ambos olhando para o altar. Identificação inicialmente "Homem
+Desconhecido" (in-game inglês). Chantagem oportunista, não planejada:
+exige todo o dinheiro da venda das joias, ameaça revelar o crime;
+não testemunhou o assassinato. "Não olhe para trás". Frank levanta e sai;
+Adam permanece sentado. Substitui "o banco ao lado" e a afirmação "Vi tudo".
+Diálogo literal e data de abertura em revisão; prazo 2/jul 20h e 8 blocos
+mantidos. Ver DIRECAO-VISUAL e FICHAS-PERSONAGENS.
 
 ## Apresentação (Gabriel, 2026-12-22)
 - SEM cutscenes. Tudo acontece no gráfico do jogo, cena jogável.

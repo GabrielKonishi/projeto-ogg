@@ -40,9 +40,10 @@
   sentido pela posição dos corpos. Sem giro completo de Adam; pequenos gestos
   opcionais e pausa/silêncio. Frank fala baixo, levanta e sai; o controle
   de Adam é liberado conforme a abertura já aprovada.
-- Preservar a silhueta oficial de Frank (baixo/largo, boné, jaqueta curta),
-  o diálogo e retrato existentes; a inserção/ordem exata da frase requer
-  revisão do texto antes de alterar dados de runtime.
+- Preservar a silhueta oficial de Frank (baixo/largo, boné, jaqueta curta)
+  e retrato; identificação inicial "Homem Desconhecido" (in-game inglês).
+  Abertura próxima das 05h, iluminação discreta de madrugada/amanhecer;
+  data exata e texto literal em revisão antes de alterar runtime.
 - Bancos modulares e camadas de renderização simples, poses sentadas com
   âncoras fixas; corpos visíveis acima da caixa de diálogo. Sem novo sistema
   de câmera/cutscene.

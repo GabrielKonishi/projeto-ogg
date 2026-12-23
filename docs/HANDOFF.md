@@ -19,6 +19,12 @@
 
 - **Pipeline de produção** — seguir [PIPELINE-PRODUCAO.md](PIPELINE-PRODUCAO.md) nas tarefas autorizadas de cena/arte/áudio e NPCs; prática aprovada, não novo escopo ou instalação. Sem alteração no runtime.
 
+- **Continuidade da abertura** — chantagem de Frank oportunista, não planejada;
+  relógio do protótipo descartado. Ver FICHAS-PERSONAGENS e DECISOES.
+  Abertura ~05h; confirmar data (proposta 30/jun, crime 29/jun à noite),
+  texto literal e revisão das pistas antes de alterar runtime. Prazo e 8
+  blocos preservados. Build M1 permanece como protótipo validado.
+
 | Onde | Trabalho adequado |
 |---|---|
 | ChatGPT via GitHub, com acesso ao repositório | Decisões, escopo, roteiro em Markdown, roadmap, backlog, handoff, licença e crédito, revisão de diffs e triagem. Pode preparar uma proposta sem atestar que ela roda no Unity. |

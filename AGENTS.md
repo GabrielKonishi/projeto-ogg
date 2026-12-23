@@ -12,7 +12,7 @@ Trabalho em pt-BR; código/commits/in-game em inglês.
 - Agentes: docs/AGENTES.md · Backend: docs/BACKEND-TRACK.md (só após jogo local publicado)
 
 ## Regras inegociáveis
-1. Conceito aprovado e v1 travada: ideia nova só substituindo algo. Sem dash/ação, sem medidor de culpa, confessar sempre disponível, contra-chantagem não aumenta culpa. Prazo 29/jun noite → 2/jul 20h, 8 blocos. Rua horizontal + interiores fixos (E na porta).
+1. Conceito aprovado e v1 travada: ideia nova só substituindo algo. Sem dash/ação, sem medidor de culpa, confessar sempre disponível, contra-chantagem não aumenta culpa. Prazo 2/jul 20h, 8 blocos; data da abertura em revisão, ver HANDOFF. Rua horizontal + interiores fixos (E na porta).
 2. Codex implementa, Gabriel dirige/audita. Tarefa pequena, escopo fechado, aprovar antes de codar.
 3. Explicar porquê antes/depois, curto, pt-BR. Simples vence esperto.
 4. Commits pequenos, inglês. Nunca publicar/enviar sem aprovação do Gabriel. Sem segredos no repo.

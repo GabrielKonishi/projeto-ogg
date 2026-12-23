@@ -149,6 +149,8 @@ como substituída, apontando pra nova.
   muda culpa, não bloqueia rota. Contra-chantagem 2 camadas:
   Frank entrou na casa de Nell depois e roubou relógio (vira
   suspeito) + assinatura falsificada/casa/credor.
+  **SUBSTITUÍDO EM 2026-12-24 (relógio/entrada):** protótipo descartado;
+  manter apenas as demais provas já previstas, revisar rota antes de codar.
 - **2026-12-23** — Correção de Gabriel: bookie SEM nome real
   revelado (Walter Kline descartado). Chamado de **Boogie**
   (alusão ao homem do saco/bogeyman). Só nome citado, sem sprite.
@@ -222,3 +224,19 @@ como substituída, apontando pra nova.
   nas tarefas já aprovadas, sem novos sistemas/escopo, sem tileset, sem
   medidor de culpa nem instalações; preservar V1, prioridade e QA.
   Arquivos: AGENTS, PIPELINE-PRODUCAO, HANDOFF, CHECKPOINTS.
+
+- **2026-12-24** — Gabriel definiu a chantagem como oportunidade impulsiva,
+  não estratégia: Frank conhece Adam de vista, passa casualmente pela casa
+  de Nell, vê Adam sair às pressas, segue-o e descobre as joias enterradas,
+  deixadas no lugar como indício; depois avista o corpo ensanguentado sem
+  ter visto o assassinato. Ninguém mais viu ambos na casa naquela noite.
+  Na manhã seguinte observa Adam indo à igreja após noite sem dormir,
+  aborda por volta das 05h como Homem Desconhecido sentado atrás dele;
+  exige todo o dinheiro da venda. Clara mora separada de Nell e viaja.
+  Relógio e roubo por Frank descartados. Revisão de continuidade e player
+  favoráveis; data exata (proposta 30/jun 05h, crime 29/jun à noite),
+  diálogo literal e adaptação das pistas pendentes de confirmação.
+  Oito blocos, prazo 2/jul 20h, lugares e rotas preservados; nenhuma
+  mudança de runtime ou escopo. Arquivos: AGENTS, FICHAS-PERSONAGENS,
+  MAPA-FUNCIONAL, MAPA-NOS, MAPA-CONSEQUENCIAS, V1-TRAVADA,
+  DIRECAO-VISUAL, HANDOFF, CHECKPOINTS.

@@ -17,7 +17,10 @@ outra (descanso/culpa); café e bar no meio, onde a informação circula.
 
 ## Os 8 blocos
 
-29/jun à noite: abertura na igreja (cena fixa, não gasta bloco).
+29/jun à noite: horário do protótipo M1, substituição narrativa aprovada
+para ~05h da manhã seguinte ao crime. Data exata pendente de confirmação;
+não alterar calendário/runtime antes de alinhar com Gabriel. A abertura
+continua cena fixa, gratuita.
 Blocos livres: 30/jun manhã/tarde/noite, 1/jul manhã/tarde/noite,
 2/jul manhã/tarde = **8**. Prazo: 2/jul às 20h.
 
@@ -55,10 +58,14 @@ conteúdo, não beco sem saída.
 
 | Quem | Sabe do crime | Sabe das joias | Suspeita |
 |---|---|---|---|
-| Protagonista | Sim (autor) | Sim (está com elas) | — |
-| Apostador | Sim (viu) | Sim | — |
+| Protagonista | Sim (autor) | Sim (enterradas; sabe onde estão) | — |
+| Apostador | Sim (viu corpo; não o ato) | Sim (deixou as joias no local) | Adam, por indícios |
 | Joalheiro | Não | Ainda não (reconhece ao ver) | Só após a tentativa de venda |
 | Café/cidade | Não | Não | Ausência da vítima começa a ser notada |
+
+Clara, irmã de Nell, mora separada e está viajando. A recuperação das joias
+na exploração deve usar o escopo e os custos já aprovados; apresentação
+exata pendente, sem criar sexto lugar.
 
 Esta matriz é o documento anti-furo do roteiro e vira direto o
 `GameState` no código. Atualizar a cada escolha no design dos diálogos.

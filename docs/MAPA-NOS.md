@@ -10,6 +10,9 @@ pagar 5 · contra-chantagear 5 · matar 4 · confessar 1 · prazo perdido ·
 Investigar: bilhete0→café1→pista0→bar1→perguntar demais BAR_DESCONFIA.
 Pagar: reconhece→serviço0→seguir cobrador1→decisão1→converter1→pagar1→consequência.
 Contra: pista→confirmar→preparar→confronto→humilhação/risco vender info.
+Relógio do protótipo descartado; manter a cadeia de dívida/recibo e
+assinatura falsificada como base já registrada. Forma exata da prova
+requer revisão autoral; não introduzir pista ou custo novo automaticamente.
 Matar: meio→oportunidade→aproximação(desistir)→ato/ocultar→ausência percebida.
 Confessar: voltar→dizer verdade1→segredo exposto.
 Compromisso real só no ato final de cada rota; antes pode recuar.

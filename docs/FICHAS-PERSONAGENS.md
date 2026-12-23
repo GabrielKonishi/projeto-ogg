@@ -11,9 +11,17 @@ impulsivo sob culpa; vergonha antes de frieza, mente mal.
 Voz EN curta/incompleta: "I just needed the money. That's all."
 
 ## Apostador (baixo/largo, boné, bicos e apostas, também endividado)
-Perto da casa cobrando dívida menor; viu ele SAINDO (não o ato inteiro) —
-sabe pra ameaçar, talvez não pra provar. Não polícia: aposta ilegal, deve
-ao bar/agiota, prazo dele também é 2/jul. Quer quitar a própria dívida.
+Frank Moretti conhece Adam de vista e já o viu frequentar a igreja.
+Estava de passagem, não investigando Adam, quando o viu sair às pressas
+da casa de Nell tarde da noite. Seguiu-o por desconfiança, viu-o enterrar
+algo e descobriu as joias; deixou-as no local por considerá-las evidência.
+Retornou à casa e avistou de longe o corpo ensanguentado de Nell.
+Não presenciou o assassinato nem entrou para roubar objeto algum.
+Na manhã seguinte, vê Adam indo à igreja e aproveita a ocasião para
+chantageá-lo. Exige todo o dinheiro obtido com as joias; não quer vendê-las
+ele próprio. A chantagem é uma oportunidade impulsiva, não estratégia
+premeditada. Não polícia: aposta ilegal, deve ao bar/agiota, prazo dele
+também é 2/jul. Quer quitar a própria dívida.
 Traços: ameaça banal baixa; espelho do protagonista; orgulho ferido se
 contra-chantageado. Voz EN: "July 2nd. Eight o'clock. Don't make me come looking for you."
 
@@ -25,7 +33,9 @@ menor que recusar: "só isso, depois acabou".
 Voz EN: "These pieces... I know these pieces. Put them away. Then we talk."
 
 ## Fechado
-- Apostador viu ele saindo da casa (não o ato inteiro).
+- Frank conhece o assassinato por indícios e por ter visto o corpo, não por
+  testemunhar o ato. Ninguém mais viu Adam ou Frank na casa de Nell naquela
+  noite. Relógio descartado do protótipo (2026-12-24).
 - Serviço do joalheiro: cobrador de "proteção" da loja (abaixo).
 - Vítima: Nell Hart (abaixo). Prazo 2/jul 20h = prazo do apostador com o agiota.
 
@@ -56,7 +66,9 @@ Voz EN: "These pieces... I know these pieces. Put them away. Then we talk."
 - VÍTIMA APROVADA Gabriel 2026-12-23: Eleanor "Nell" Hart, 63, ex-secretária,
   café mesa janela, cruzadas, pagou café dele uma vez, joias herdadas
   (broche azul, medalhão foto irmã Clara 58, aliança gravada), valor
-  superestimado. "Nell never misses a morning."
+  superestimado. "Nell never misses a morning." Clara mora separada de Nell
+  e está viajando durante o início do arco (2026-12-24). Não confundir com
+  a irmã de Adam, cuja motivação continua oculta.
 - FICHAS FECHADAS como base.
 - MECÂNICA MATAR (Gabriel 2026-12-23): nunca prompt simples "deseja matar?".
   Processo: saber onde buscar arma do crime e como ocultar depois.

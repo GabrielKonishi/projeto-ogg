@@ -107,3 +107,11 @@
 - **Validações** — Consistência com escopo, câmera, flags, prioridade, PixelLab sob autorização e runner. Zero builds (documentação); nenhuma alegação de teste no Unity.
 - **Pendências** — Aplicar por etapa autorizada, conferir licenças e validar na build/aceite humano.
 - **Próxima ação** — Retomar M1/M2 conforme HANDOFF; usar pipeline quando trabalhar nas cenas/arte/áudio já previstos.
+
+## Continuidade da abertura · 2026-12-24
+- **Objetivo** — Fixar a motivação oportunista de Frank e retirar o relógio do protótipo.
+- **Progresso** — Gabriel aprovou a sequência narrativa e a exigência integral do dinheiro; abertura por volta das 05h, identidade inicialmente desconhecida.
+- **Alterações** — AGENTS, fichas, mapas, V1-TRAVADA, DIRECAO-VISUAL, DECISOES, HANDOFF; sem mudança de runtime.
+- **Validações** — Revisão narrativa e player/crítico simulada; prazo e 8 blocos mantidos; zero builds por alteração documental.
+- **Pendências** — Data exata, texto literal do diálogo, apresentação da recuperação das joias e revisão da contra-chantagem sem relógio, antes de implementar.
+- **Próxima ação** — Fechar calendário e roteiro com Gabriel, depois atualizar apenas tarefas aprovadas.

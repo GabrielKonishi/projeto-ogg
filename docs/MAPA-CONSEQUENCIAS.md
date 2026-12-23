@@ -5,7 +5,9 @@ Prazo aprovado pelo Gabriel em 2026-12-22: 29/jun à noite → 2/jul às 20h,
 8 blocos livres (detalhe no fim deste arquivo).
 
 ## Estado inicial
-Protagonista matou a moça por dívida, está com as joias. Apostador viu.
+Adam matou Nell após o roubo; as joias estão enterradas. Frank viu Adam
+sair, seguiu-o, descobriu as joias e depois avistou o corpo; não testemunhou
+o ato. Chantagem oportunista: exige todo o dinheiro da venda.
 Prazo: resposta ao apostador até 2 de julho, às 20h. Confessar sempre disponível.
 Jogador NÃO sabe de todas as saídas no começo (contra-chantagem é descoberta).
 
@@ -34,6 +36,8 @@ Jogador NÃO sabe de todas as saídas no começo (contra-chantagem é descoberta
 - Nem toda saída é explícita pro jogador; descoberta faz parte do jogo.
 
 ## Prazo APROVADO 2026-12-22
-29/jun à noite (confronto) → 2/jul às 20h. 3 blocos/dia, 8 blocos livres.
+29/jun à noite (confronto) → 2/jul às 20h: calendário anterior do M1.
+Nova abertura ~05h após o crime, data exata a confirmar. Preservar prazo,
+3 blocos/dia e 8 blocos livres antes de alterar runtime.
 Rotas: contra-chantagear 5, pagar 5, matar 4, confessar 1.
 Pista da contra-chantagem até o 2º bloco livre; custo visível antes de confirmar.
