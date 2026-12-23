@@ -41,5 +41,13 @@
 - **Progresso** — Build de desenvolvimento concluída e ZIP íntegro, com index.html na raiz. MP4 da execução real com 21 s, entregue separadamente.
 - **Alterações** — Apostador sentado e retratos PROVISIONAL, portas e planos, chão e limites, pensamento de interação e indicação da joalheria. Regra 14 e roadmap atualizados.
 - **Validações** — Regra 10 conferida. Uma build WebGL com sucesso. Regressão do ZIP extraído em Chromium: PASS 960×540 e 640×480, zero erros. Cobriu movimento, câmera, clamps, altar, E mantido, diálogo condicional e ida e volta. Revisão técnica do ZIP sem bloqueios. QA independente em 640×480 confirmou quatro fachadas distintas com E e zero erros. A revisão de primeira impressão no vídeo identificou o apostador, 2 de julho às 20h e a joalheria. Em certas posições o jogador pode cruzar a silhueta do apostador, com os dois fora da caixa de diálogo. Contagem de tokens indisponível.
-- **Pendências** — Aceite de compreensão em até 30 s com jogador humano novo e validação publicada pelo Merlin.
-- **Próxima ação** — Gabriel repassa o ZIP para Merlin. Retomar M0.4 após o aceite da cena.
+- **Pendências** — Aceite humano de 30 s adiado até antes do lançamento monetizado por Gabriel. Validação publicada pelo Merlin permanece pendente e o M0.4 foi autorizado.
+- **Próxima ação** — Retomar M0.4 com o aceite técnico. Gabriel repassa o ZIP para Merlin.
+
+## M0.4 · 2026-12-23
+- **Objetivo** — Validar estado único e oito blocos com custo por ação.
+- **Progresso** — Concluído tecnicamente. ZIP WebGL íntegro com `index.html` na raiz e MP4 de 29 s separado.
+- **Alterações** — GameState serializável, custo em prompt e ação provisória R no altar. Abertura, conversa, portas e caminhada ficam gratuitas.
+- **Validações** — Uma build WebGL com sucesso. Editor passou JSON, gasto exato, limite e retenção das flags. QA independente em 960×540 e 640×480 passou com zero erros: R mantido gastou um bloco, gastos de 7 a 0 após a ida e volta e nono R bloqueado. Caminhada, porta, altar e diálogo continuam gratuitos. A fala Reminder persistiu. Teste extra até a joalheria confirmou caminhada, câmera, E gratuito e retorno. Revisão Unity e UX sem bloqueios. Tokens por etapa indisponíveis.
+- **Pendências** — Playtest humano antes do lançamento monetizado e aceite publicado pelo Merlin. Estado serializável nesta etapa, sem save entre sessões.
+- **Próxima ação** — Gabriel repassa o ZIP para Merlin. Retomar pelo M1 conforme o roadmap.

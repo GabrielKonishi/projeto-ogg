@@ -95,3 +95,13 @@ como substituída, apontando pra nova.
   numeração nova 1–11; validação de regras novas por git diff desde o
   último commit visto; uma sessão por etapa; subagente só com escopo
   fechado e retorno curto. Arquivos: `AGENTS.md`, `docs/DECISOES.md`.
+- **2026-12-23** — Gabriel autorizou avançar com o aceite técnico e adiar
+  playtests humanos até antes do lançamento monetizado. O aceite humano
+  do M0.3.1 fica registrado como pendente. Arquivos: `AGENTS.md` e
+  `docs/CHECKPOINTS.md`.
+- **2026-12-23** — Gabriel aprovou M0.4. `GameState` serializa o local,
+  a flag de conversa e os blocos gastos. R junto ao altar é uma ação
+  provisória de 1 bloco na build de desenvolvimento. As interações
+  existentes continuam gratuitas. O prazo aparece como pensamento.
+  Arquivos: `game/Assets/ProjectOGG/Scripts`, `game/Assets/Editor`
+  e `docs/CHECKPOINTS.md`.

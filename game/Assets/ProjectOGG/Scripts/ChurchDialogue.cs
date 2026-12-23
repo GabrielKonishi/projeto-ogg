@@ -15,12 +15,14 @@ internal sealed class ChurchDialogue
     readonly Texture2D bettorPortrait = Resources.Load<Texture2D>("PROVISIONAL_BettorPortrait");
     readonly Texture2D playerPortrait = Resources.Load<Texture2D>("PROVISIONAL_PlayerPortrait");
     Page page;
-    bool heardDemand;
+    readonly GameState state;
+
+    internal ChurchDialogue(GameState state) => this.state = state;
     internal bool IsOpen => page != Page.Closed;
 
     internal void Open()
     {
-        page = heardDemand ? Page.Reminder : Page.Opening;
+        page = state.HeardDemand ? Page.Reminder : Page.Opening;
         Trace();
     }
 
@@ -35,7 +37,7 @@ internal sealed class ChurchDialogue
         }
         else if (page == Page.Opening && Input.GetKeyDown(KeyCode.Alpha1))
         {
-            heardDemand = true;
+            state.HearDemand();
             page = Page.Answer;
             Trace();
         }
@@ -52,7 +54,8 @@ internal sealed class ChurchDialogue
         float width = Screen.width / scale;
         if (!IsOpen && thought == null)
         {
-            GUI.Box(new Rect((width - 184) / 2, 16, 184, 36), prompt);
+            float promptWidth = Mathf.Min(width - 24, 320);
+            GUI.Box(new Rect((width - promptWidth) / 2, 16, promptWidth, 36), prompt);
         }
         else
         {

@@ -20,7 +20,7 @@ Trabalho em pt-BR; código/commits/in-game em inglês.
 7. Checkpoint: ler última seção ao retomar, atualizar após etapa validada, no mesmo commit.
 8. Tokens: retomar por checkpoint+diff; ler trechos, não arquivos inteiros; logs fora do Git, trazer resumo+exit+primeiro erro; reaproveitar build validado se nada relevante mudou; repetir primeiro teste que falhou; registrar builds/tokens se disponível.
 9. Responsabilidades: Codex build+regressão; Gabriel passa zip; Merlin publica itch.io, testa e verifica com agentes; nada implementa sem aprovação do Gabriel.
-10. Validação independente por build: QA regressão, Unity riscos, UX/design visível; registrar no checkpoint.
+10. Validação independente por build: QA regressão, Unity riscos, UX/design visível; registrar no checkpoint. Playtest humano pendente não bloqueia implementação e deve ocorrer antes do lançamento monetizado.
 11. Eficiência: uma sessão por etapa (retomar do checkpoint, não da conversa); subagente só com escopo fechado e retorno curto; script de regressão devolve PASS/FAIL+primeiro erro; modelo forte só arquitetura/debug difícil.
 
 ## Técnico

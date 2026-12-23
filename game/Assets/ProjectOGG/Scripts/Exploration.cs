@@ -17,14 +17,15 @@ public sealed class Exploration : MonoBehaviour
     enum Interaction { None, Talk, Door, Wait }
     ChurchDialogue dialogue;
     SpriteRenderer bettor;
-    bool outdoors;
+    readonly GameState state = new GameState();
+    bool outdoors => state.Outdoors;
     float distance, thoughtUntil;
     string thought;
     float Door => outdoors ? StreetDoor : ChurchDoor;
 
     void Start()
     {
-        dialogue = new ChurchDialogue();
+        dialogue = new ChurchDialogue(state);
         backdrop.sprite = church;
         bettor = new GameObject("PROVISIONAL Bettor").AddComponent<SpriteRenderer>();
         var texture = Resources.Load<Texture2D>("PROVISIONAL_Bettor");
@@ -65,6 +66,13 @@ public sealed class Exploration : MonoBehaviour
         int axis = (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow) ? 1 : 0)
                  - (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow) ? 1 : 0);
         float x = player.transform.position.x;
+#if DEVELOPMENT_BUILD || UNITY_EDITOR
+        if (!outdoors && At(x) == Interaction.Wait && Input.GetKeyDown(KeyCode.R))
+        {
+            WaitOneBlock();
+            return;
+        }
+#endif
         float next = Mathf.Clamp(x + axis * Speed * Time.deltaTime,
             outdoors ? -StreetLimit : ChurchLeft, outdoors ? StreetLimit : ChurchDoor);
         var action = Input.GetKeyDown(KeyCode.E) ? At(x) : Interaction.None;
@@ -79,7 +87,7 @@ public sealed class Exploration : MonoBehaviour
                 Think("Not now.");
                 break;
             case Interaction.Door:
-                outdoors = !outdoors;
+                state.ChangeLocation();
                 backdrop.sprite = outdoors ? street : church;
                 next = Door;
                 bettor.enabled = !outdoors;
@@ -102,6 +110,19 @@ public sealed class Exploration : MonoBehaviour
         if (action != Interaction.Talk) player.transform.position = new Vector3(next, Floor, 0);
         UpdateView();
     }
+
+#if DEVELOPMENT_BUILD || UNITY_EDITOR
+    void WaitOneBlock()
+    {
+        bool spent = state.TrySpendBlock();
+        int left = state.BlocksRemaining;
+        if (spent) Debug.Log($"OGG clock: {left}/{GameState.AvailableBlocks}");
+        else Debug.Log("OGG clock: blocked");
+        string remaining = left == 1 ? "One block left." : $"{left} blocks left.";
+        Think(left == 0 ? "July 2, 8 PM. I'm out of time."
+            : $"{remaining} July 2, 8 PM. That's the deadline.");
+    }
+#endif
 
     void Think(string text)
     {
@@ -131,7 +152,11 @@ public sealed class Exploration : MonoBehaviour
         if (dialogue == null) return;
         Interaction action = At(player.transform.position.x);
         string prompt = action == Interaction.Talk ? "E  TALK · FREE"
-            : action == Interaction.Wait ? "E  LOOK" : null;
+            : action == Interaction.Wait ? "E  LOOK · FREE" : null;
+#if DEVELOPMENT_BUILD || UNITY_EDITOR
+        if (!outdoors && action == Interaction.Wait)
+            prompt += state.BlocksRemaining > 0 ? "     R  WAIT · 1 block" : "     No blocks left";
+#endif
         dialogue.Draw(prompt, Time.unscaledTime < thoughtUntil ? thought : null);
     }
 

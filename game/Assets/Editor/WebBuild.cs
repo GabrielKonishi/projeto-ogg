@@ -6,6 +6,7 @@ public static class WebBuild
 {
     public static void Run()
     {
+        GameStateCheck.Run();
         var report = BuildPipeline.BuildPlayer(EditorBuildSettings.scenes, "Builds/WebGL",
             BuildTarget.WebGL, BuildOptions.Development);
         if (report.summary.result != BuildResult.Succeeded)
