@@ -126,3 +126,12 @@ como substituída, apontando pra nova.
   contra-chantagem. FUTURO: esposa morre pela dívida não paga,
   Frank vive deprimido, filha (27) cuida dele e da casa
   (floricultura/mercado a decidir). Nada revelado na v1.
+- **2026-12-23** — Bookie aprovado por Gabriel: Walter "Mr. Kline",
+  agiota com comércios/imóveis (tipo yakuza), SEM sprite, só nome
+  citado e medo alheio; sem confronto direto com Adam. Carta à
+  família: "You took what was mine, I will take what is yours."
+  Conversa capangas no bar ("3 dias, Frank") perdível mas nunca
+  indispensável: janelas repetidas + fontes redundantes; perder
+  muda culpa, não bloqueia rota. Contra-chantagem 2 camadas:
+  Frank entrou na casa de Nell depois e roubou relógio (vira
+  suspeito) + assinatura falsificada/casa/credor.
