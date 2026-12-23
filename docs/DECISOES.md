@@ -56,3 +56,10 @@ como substituída, apontando pra nova.
 - **2026-12-23** — Gabriel pediu checkpoints persistentes para retomar sem
   repetir etapas. Fluxo e contexto em `AGENTS.md`, `docs/CODEX-PROMPT.md`,
   `docs/ROADMAP.md` e `docs/CHECKPOINTS.md`.
+- **2026-12-23** — Gabriel autorizou M0.2 e a gravação de uma demonstração.
+  Para manter a caminhada gratuita e testar a escala, usamos duas vistas
+  na mesma cena, câmera fixa na igreja e limitada na rua. E troca de vista
+  junto à porta. Fachadas adicionais são apenas cenário. Arte provisória
+  original com uma pose parada e 16 de caminhada. Arquivos em
+  `game/Assets/ProjectOGG/{Art,Scenes/Boot.unity,Scripts/Exploration.cs}`
+  e respectivos metadados, `README.md` e `docs/CHECKPOINTS.md`.

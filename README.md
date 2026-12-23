@@ -71,7 +71,7 @@ _(preencher após o protótipo: link do itch.io, controles, GIF)_
 
 Consulte [o checkpoint](docs/CHECKPOINTS.md) e [as decisões](docs/DECISOES.md).
 Abra `game/` no Unity 6000.7.1f1 com WebGL Build Support e selecione
-`Assets/ProjectOGG/Scenes/Boot.unity`. A cena da igreja é provisória.
+`Assets/ProjectOGG/Scenes/Boot.unity`. Os cenários são provisórios. Use A/D ou as setas para caminhar e E perto da porta da igreja para entrar ou sair. Essas ações são gratuitas.
 
 Para compilar a versão de desenvolvimento, feche o projeto no Editor e
 execute na raiz do repositório com `UNITY` apontando para o executável do Editor.
@@ -81,4 +81,4 @@ execute na raiz do repositório com `UNITY` apontando para o executável do Edit
 python3 -m http.server 8000 --bind 127.0.0.1 --directory game/Builds/WebGL
 ```
 
-Abra `http://127.0.0.1:8000` e confira a janela iluminada entre os bancos.
+Abra `http://127.0.0.1:8000` e clique no jogo. Confira que E longe da porta não troca o cenário. Caminhe até a porta à direita, segure E e confirme uma única saída. Siga à esquerda até HOME e volte até CHURCH. Aperte E novamente para retornar. A câmera acompanha a rua e fica fixa dentro da igreja.
