@@ -101,3 +101,7 @@ como substituída, apontando pra nova.
   diegéticas (dormir, esperar lugar abrir, vigiar) com objetivo e
   risco. Na v1, nenhuma espera livre sem contexto.
   Arquivos: `docs/DECISOES.md`.
+- **2026-12-23** — Mapa de nós/subnós v1 aprovado por Gabriel
+  (`docs/MAPA-NOS.md`): espinha+estado, subnós guiando cada rota,
+  bilhete da mãe opcional sem destravar rota (só revela destino do
+  dinheiro), ausência gradual de personagens por dia.
