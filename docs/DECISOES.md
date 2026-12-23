@@ -95,12 +95,26 @@ como substituída, apontando pra nova.
   numeração nova 1–11; validação de regras novas por git diff desde o
   último commit visto; uma sessão por etapa; subagente só com escopo
   fechado e retorno curto. Arquivos: `AGENTS.md`, `docs/DECISOES.md`.
+- **2026-12-23** — Gabriel autorizou avançar com o aceite técnico e adiar
+  playtests humanos até antes do lançamento monetizado. O aceite humano
+  do M0.3.1 fica registrado como pendente. Arquivos: `AGENTS.md` e
+  `docs/CHECKPOINTS.md`.
+- **2026-12-23** — Gabriel aprovou M0.4. `GameState` serializa o local,
+  a flag de conversa e os blocos gastos. R junto ao altar é uma ação
+  provisória de 1 bloco na build de desenvolvimento. As interações
+  existentes continuam gratuitas. O prazo aparece como pensamento.
+  Arquivos: `game/Assets/ProjectOGG/Scripts`, `game/Assets/Editor`
+  e `docs/CHECKPOINTS.md`.
 - **2026-12-23** — WAIT genérico (R) foi ferramenta de teste do M0.4,
   não mecânica final (Gabriel + game designer sênior): sai da
   experiência do jogador antes/junto do M1, substituído por esperas
   diegéticas (dormir, esperar lugar abrir, vigiar) com objetivo e
   risco. Na v1, nenhuma espera livre sem contexto.
   Arquivos: `docs/DECISOES.md`.
+- **2026-12-23** — Gabriel aprovou a prancha do protagonista e do apostador
+  como referência de silhueta, figurino e retratos. A adaptação para
+  sprites deve preservar essas características e ser conferida na
+  escala real do jogo. Arquivo: `concept-art/personagens-protagonista-apostador.png`.
 - **2026-12-23** — Mapa de nós/subnós v1 aprovado por Gabriel
   (`docs/MAPA-NOS.md`): espinha+estado, subnós guiando cada rota,
   bilhete da mãe opcional sem destravar rota (só revela destino do
@@ -144,10 +158,44 @@ como substituída, apontando pra nova.
 - **2026-12-23** — Regra de Gabriel: a cada passo definido,
   consultar agentes; crítico/player é prioridade (público-alvo).
   Respostas em cards, um por agente.
+- **2026-12-23** — Gabriel confirmou para o M1 a escuta opcional
+  gratuita e a investigação separada de 1 bloco. Visitas 1 e 3 abrem
+  janelas com falas distintas. O rastro no bar confirma as provas
+  mesmo após perder a escuta. O slice usa 1 bloco por compromisso
+  confirmado, preservando os custos totais do mapa da V1.
+- **2026-12-23** — M1 aprovado por Gabriel. Abertura gratuita com
+  MAN e retrato do falante, bar provisório, consequências a partir
+  de flags e dados de diálogo marcados como placeholder. Estado
+  versionado persistido no navegador após mudanças. A ação genérica R
+  saiu da experiência. A investigação e a rota avançam os blocos. A
+  manhã seguinte na rota de ausência é uma passagem narrativa no
+  fim do slice. Arquivos: `game/Assets/ProjectOGG/{Resources,Scripts}`,
+  `game/Assets/Editor/GameStateCheck.cs`, `README.md` e `docs/CHECKPOINTS.md`.
 - **2026-12-23** — Pós-igreja aprovado: pensamento Adam
   "*I need something strong. I'm not sleeping tonight, even if I
   try.*" Guia ao bar sem marcador; ignorar não pune.
+- **2026-12-23** — Gabriel revisou o M1 e confirmou a escuta gratuita
+  separada da confirmação paga. A fala nova substitui a indicação
+  direta de ir ao bar. Pistas provisórias em dois pontos antecedem a
+  confirmação de 1 bloco e os sinais de suspeita. A rota de morte
+  passa por meio, oportunidade e ocultação abstratos e espaciais.
+  A primeira versão com escolha de rota em menu fica substituída.
+  As consequências deixam explícitos o ganho imediato, o risco e a
+  cobrança que segue em curso. Save v2 separado do protótipo anterior.
+  Arquivos: `game/Assets/ProjectOGG/{Resources,Scripts}`,
+  `game/Assets/Editor/GameStateCheck.cs` e `docs/CHECKPOINTS.md`.
 - **2026-12-23** — Prioridade gameplay>visual mínimo>história e
   regra PixelLab MCP no AGENTS.md (Gabriel).
 - **2026-12-23** — Modelo por tarefa + skill token-saver-codex
   registrados no AGENTS.md (Gabriel).
+- **2026-12-23** — Gabriel aprovou os itens 1 e 2 da auditoria. Integrar
+  o M1 Cloud e a main preservando o histórico. Separar retomada, histórico
+  e trabalho aberto. Versionar build, regressão e capturas. Item 3 e
+  instalações novas ficam adiados. Push requer aprovação explícita.
+  Arquivos: AGENTS, README, HANDOFF, CHECKPOINTS, BACKLOG, ROADMAP, ASSETS,
+  scripts WebGL e WebBuild no Editor.
+- **2026-12-23** — Validação do fluxo aprovado nos itens 1 e 2.
+  A regressão exige asserções ativas e recusa artefato com hash divergente.
+  Mantidas como pendências do backlog a conferência do PC de Gabriel e a
+  conta editorial do Merlin. Arquivos: scripts WebGL, README, CHECKPOINTS
+  e BACKLOG.

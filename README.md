@@ -69,12 +69,13 @@ _(preencher após o protótipo: link do itch.io, controles, GIF)_
 
 ## Retomar o desenvolvimento
 
-Consulte [o checkpoint](docs/CHECKPOINTS.md) e [as decisões](docs/DECISOES.md).
+Consulte [o handoff](docs/HANDOFF.md) e [as decisões](docs/DECISOES.md).
 Abra `game/` no Unity 6000.7.1f1 com WebGL Build Support e selecione
-`Assets/ProjectOGG/Scenes/Boot.unity`. Use A/D ou as setas para caminhar e E perto da
-porta para entrar ou sair. Dentro da igreja, E também abre a conversa
-quando aparecer TALK. Use 1 para perguntar, 2 para sair ou Esc para
-fechar a conversa. Essas ações são gratuitas.
+`Assets/ProjectOGG/Scenes/Boot.unity`. Use E para avançar a abertura.
+Depois, caminhe com A/D ou as setas. Use E para entrar ou sair pelas
+portas indicadas. Na rua, procure a fachada BETTING. No bar, as
+ações e os custos aparecem no painel. Use Esc para cancelar a
+confirmação de uma rota.
 
 Para compilar a versão de desenvolvimento, feche o projeto no Editor e
 execute na raiz do repositório com `UNITY` apontando para o executável do Editor.
@@ -84,4 +85,28 @@ execute na raiz do repositório com `UNITY` apontando para o executável do Edit
 python3 -m http.server 8000 --bind 127.0.0.1 --directory game/Builds/WebGL
 ```
 
-Abra `http://127.0.0.1:8000` e clique no jogo. Confira que E longe da porta não troca o cenário. Caminhe até a porta à direita, segure E e confirme uma única saída. Siga à esquerda até HOME e volte até CHURCH. Aperte E novamente para retornar. A câmera acompanha a rua e fica fixa dentro da igreja.
+Abra `http://127.0.0.1:8000` e clique no jogo. O slice guarda
+o progresso no armazenamento local do navegador. Para comparar a
+outra rota, abra a build em um contexto sem o save anterior, como
+uma nova sessão de navegação privada.
+
+### Build e regressão reproduzíveis no Linux
+
+Use Python 3.11+ e o Editor na versão registrada em
+`game/ProjectSettings/ProjectVersion.txt`, com WebGL Build Support e
+licença ativa na sessão que invoca o Editor. A regressão usa Chromium,
+Playwright, NumPy e Pillow. O ambiente validado usou Python 3.12.14,
+Playwright 1.62.0, NumPy 2.3.5 e Pillow 13.0.0. Se necessário, aponte
+`OGG_CHROMIUM` para o executável do navegador.
+
+```sh
+python3 scripts/webgl.py build --unity "$UNITY" --out /workspace/scratch/ogg-build-01
+python3 scripts/webgl.py replay --archive "$ZIP" --sha256 "$ZIP_SHA256" --out /workspace/scratch/ogg-qa-01
+```
+
+O fluxo cria um diretório novo fora do Git. O build preserva saídas anteriores,
+executa o teste de estado do Editor e gera ZIP, manifesto com revisão e hash,
+e log. O replay valida o hash e o ZIP, roda o M1 em 960 × 540 e 640 × 480 e
+guarda capturas e logs completos. Use `--width 960` ou `--width 640` para
+repetir apenas a variante que falhou. Se a mudança for documental, confira
+o pacote do HANDOFF com replay. Não é necessário abrir o Editor para isso.

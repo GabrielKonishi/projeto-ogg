@@ -41,5 +41,45 @@
 - **Progresso** — Build de desenvolvimento concluída e ZIP íntegro, com index.html na raiz. MP4 da execução real com 21 s, entregue separadamente.
 - **Alterações** — Apostador sentado e retratos PROVISIONAL, portas e planos, chão e limites, pensamento de interação e indicação da joalheria. Regra 14 e roadmap atualizados.
 - **Validações** — Regra 10 conferida. Uma build WebGL com sucesso. Regressão do ZIP extraído em Chromium: PASS 960×540 e 640×480, zero erros. Cobriu movimento, câmera, clamps, altar, E mantido, diálogo condicional e ida e volta. Revisão técnica do ZIP sem bloqueios. QA independente em 640×480 confirmou quatro fachadas distintas com E e zero erros. A revisão de primeira impressão no vídeo identificou o apostador, 2 de julho às 20h e a joalheria. Em certas posições o jogador pode cruzar a silhueta do apostador, com os dois fora da caixa de diálogo. Contagem de tokens indisponível.
-- **Pendências** — Aceite de compreensão em até 30 s com jogador humano novo e validação publicada pelo Merlin.
-- **Próxima ação** — Gabriel repassa o ZIP para Merlin. Retomar M0.4 após o aceite da cena.
+- **Pendências** — Aceite humano de 30 s adiado até antes do lançamento monetizado por Gabriel. Validação publicada pelo Merlin permanece pendente e o M0.4 foi autorizado.
+- **Próxima ação** — Retomar M0.4 com o aceite técnico. Gabriel repassa o ZIP para Merlin.
+
+## M0.4 · 2026-12-23
+- **Objetivo** — Validar estado único e oito blocos com custo por ação.
+- **Progresso** — Concluído tecnicamente. ZIP WebGL íntegro com `index.html` na raiz e MP4 de 29 s separado.
+- **Alterações** — GameState serializável, custo em prompt e ação provisória R no altar. Abertura, conversa, portas e caminhada ficam gratuitas.
+- **Validações** — Uma build WebGL com sucesso. Editor passou JSON, gasto exato, limite e retenção das flags. QA independente em 960×540 e 640×480 passou com zero erros: R mantido gastou um bloco, gastos de 7 a 0 após a ida e volta e nono R bloqueado. Caminhada, porta, altar e diálogo continuam gratuitos. A fala Reminder persistiu. Teste extra até a joalheria confirmou caminhada, câmera, E gratuito e retorno. Revisão Unity e UX sem bloqueios. Tokens por etapa indisponíveis.
+- **Pendências** — Playtest humano antes do lançamento monetizado e aceite publicado pelo Merlin. Estado serializável nesta etapa, sem save entre sessões.
+- **Próxima ação** — Gabriel repassa o ZIP para Merlin. Retomar pelo M1 conforme o roadmap.
+
+## Referência visual dos personagens · 2026-12-23
+- **Objetivo** — Fixar a referência visual dos dois personagens.
+- **Progresso** — Prancha aprovada por Gabriel.
+- **Alterações** — Imagem em `concept-art/personagens-protagonista-apostador.png`.
+- **Validações** — Aprovação visual da prancha. Zero builds, pois os assets do Unity não mudaram.
+- **Pendências** — Validar leitura das silhuetas e retratos na escala do jogo quando forem adaptados.
+- **Próxima ação** — Retomar M1 pelo checkpoint M0.4. Usar a prancha ao preparar os sprites.
+
+## M1 · 2026-12-23
+- **Objetivo** — Comparar ganho e pressão após as duas rotas no bar.
+- **Progresso** — Pull concluído em 7a93e10 e escolha de custo aprovada por Gabriel. Uma build WebGL concluída, ZIP com index.html na raiz e MP4 separado de 55 s.
+- **Alterações** — Abertura, bar, dados placeholder, janelas opcionais, flags, rotas e save versionado.
+- **Validações** — Estado, custo, flags e JSON passaram no editor. QA independente no Chromium: PASS contra-chantagem em 960×540 e ausência em 640×480, sem erros. Escuta manteve 8, investigação 8→7, decisão 7→6. Segunda visita sem escuta, terceira com variante. Outra rota completada sem ouvir. Recarga preservou rota e conhecimento. Cancelar, sair, retornar e reler a consequência foram gratuitos. Unity revisou persistência e atomicidade. Crítico confirmou a diferença visual das rotas e apontou texto pequeno e identificação fraca do narrador em 640 px. Contagem de tokens indisponível.
+- **Pendências** — Aceite humano (2 de 3 em 30 s) e teste publicado pelo Merlin. Melhorar a leitura em 640 px ao revisar os placeholders.
+- **Próxima ação** — Gabriel repassa o ZIP ao Merlin. Retomar com o resultado do slice e as prioridades do próximo marco.
+
+## M1 revisado · 2026-12-23
+- **Objetivo** — Aplicar a revisão de Gabriel às pistas, ao compromisso e às consequências.
+- **Progresso** — Pull em d6c37e0. ZIP WebGL aprovado tecnicamente com index.html na raiz e MP4 da execução real com 68 s.
+- **Alterações** — Pensamento aprovado uma vez ao sair da igreja, duas pistas independentes, confirmação de custo, suspeita visível, três batidas espaciais e save v2.
+- **Validações** — Duas builds WebGL. A segunda corrigiu o reaparecimento na rua ao recarregar, encontrado na revisão Unity. Editor confirmou pistas separadas, JSON, cobrança, abordagem e limite. QA no ZIP final: PASS contra-chantagem em 960×540 e morte em 640×480 sem escuta, zero erros. Confirmou pensamento uma vez, custos 8→7→6, cancelamento e reaparecimento na entrada do bar. Crítico confirmou a leitura do custo e apontou ambiguidade sobre quem hipotecou a casa, além de a sala vazia enfraquecer os olhares descritos. Tokens por etapa indisponíveis.
+- **Pendências** — Aceite do Merlin na publicação e teste humano 2 de 3 em 30 s. Rever atribuição das falas e figurantes quando os placeholders forem substituídos.
+- **Próxima ação** — Gabriel repassa o ZIP final ao Merlin.
+
+## Integração e automação · 2026-12-23
+- **Objetivo** — Preservar o M1, reconciliar regras e validar a automação aprovada.
+- **Progresso** — Merge 3b727ac une 3cf2fb3 e f051ba6. M1 preservado em referência local e cópias de ZIP, MP4 e relatório com SHA-256.
+- **Alterações** — HANDOFF, backlog, roadmap, inventário inicial de assets e scripts WebGL.
+- **Validações** — Históricos local e remoto verificados. Código de gameplay, assets e metadados idênticos ao M1 Cloud. QA do ZIP preservado passou em 960×540 e 640×480 com capturas. Uma build de validação no Unity 6000.7.1f1 usando o runner novo, teste de estado PASS e ZIP novo aprovado em replay focal em 640×480. Hash incorreto, diretório existente e execução direta com asserções desativadas foram rejeitados. QA independente identificou e foi corrigido o risco do ambiente PYTHONOPTIMIZE. Contagem de tokens indisponível.
+- **Pendências** — Push da branch aguarda aprovação do Gabriel. Aceite humano e versão publicada do M1 seguem pendentes.
+- **Próxima ação** — Após aprovação, enviar apenas a branch de integração para revisão no GitHub.

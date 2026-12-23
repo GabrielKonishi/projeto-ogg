@@ -1,0 +1,57 @@
+{
+  "opening": [
+    "Don't turn around.",
+    "I saw you leave Nell's house.",
+    "July 2nd. Eight o'clock. Cash.",
+    "*July 2nd.*",
+    "Then I stop being the only one who knows."
+  ],
+  "overheard": [
+    "Three days. / Frankie? / Bogey's done waiting.",
+    "Frankie has till nine. / You heard that from me?"
+  ],
+  "investigation": [
+    "Frank Moretti. Frankie. Bogey expects him by July 2nd, 9 PM.",
+    "The bartender says Frank brought the watch in after finding Nell. He glances away before Adam can ask more.",
+    "*If Frank reports me, they'll ask why he was there with her watch.*",
+    "The loan carbon lists the house as security. The signed copy and the signature sample do not match.",
+    "*Enough to make Frank think I can prove it. If Bogey learns the guarantee is false, the family pays.*"
+  ],
+  "warning": "*If I keep asking, they'll remember my face.*",
+  "suspicious": "The man at the counter sets down his glass. “Ask somebody else.” The room goes quiet.",
+  "confront": "Name the watch and the forged signature. If Frank talks, he'll have to explain both.",
+  "blackmail": [
+    "If you tell them I was there, explain her husband's watch. And tell Bogey whose hand signed for the house.",
+    "Leave them out of this. I won’t talk. Not now.",
+    "*He already put them in.*"
+  ],
+  "death": [
+    "Frank leaves. The scene cuts away.",
+    "*I made it look as though he just left. The bar will still remember him.*",
+    "*He cannot tell anyone now.*"
+  ],
+  "afterBlackmail": [
+    "Frank stares at his glass. The man at the counter watches him. “He put his house on the paper. Bogey will collect where it hurts.”",
+    "*Frank is quiet for now. The man at the counter could sell what he heard. Bogey still has a debt to collect.*"
+  ],
+  "afterDeath": [
+    "“Frankie? He ran.” The man at the counter nods at the empty chair.",
+    "The next morning, the man at the counter asks who last saw Frankie. “Payment comes due today. Bogey counts what he’s owed.”",
+    "*Frank can’t talk. The debt still has his name on it. Now Bogey’s people are looking.*"
+  ],
+  "streetThought": "*I need something strong. I'm not sleeping tonight, even if I try.*",
+  "watchLead": [
+    "At the counter, a chipped watch changes hands. “Nell kept this running after her husband died.”",
+    "*I never touched a watch. Why did the man from the church bring it here?*"
+  ],
+  "loanLead": [
+    "In the betting room, a collection slip reads “F. Moretti. July 2, 9 PM. Bogey.”",
+    "A house address is written under the amount. Two versions of the same signature sit side by side."
+  ],
+  "investigationPrompt": "The bartender stops polishing his glass. A second man looks over. Confirm the watch and compare the loan papers?",
+  "process": [
+    "*There is something here I could use against Frank. I can still leave it.*",
+    "*Frank is getting up. When the room turns back to the odds, he will be alone. I can still walk away.*",
+    "*If I go through with this, Frank dies. I would have to leave without drawing the room back to me.*"
+  ]
+}
