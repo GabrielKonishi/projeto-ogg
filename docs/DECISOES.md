@@ -115,3 +115,46 @@ como substituída, apontando pra nova.
   como referência de silhueta, figurino e retratos. A adaptação para
   sprites deve preservar essas características e ser conferida na
   escala real do jogo. Arquivo: `concept-art/personagens-protagonista-apostador.png`.
+- **2026-12-23** — Mapa de nós/subnós v1 aprovado por Gabriel
+  (`docs/MAPA-NOS.md`): espinha+estado, subnós guiando cada rota,
+  bilhete da mãe opcional sem destravar rota (só revela destino do
+  dinheiro), ausência gradual de personagens por dia.
+- **2026-12-23** — Apostador tem esposa e filha adulta (27 anos),
+  decisão de Gabriel: nada revelado na v1/demo; no futuro elas
+  procuram por ele. Ganancioso, mas tem vida — ausência dele também
+  é sentida gradualmente pela família.
+- **2026-12-23** — Cidade aprovada por Gabriel: Johnstown,
+  Pennsylvania como nome real provisório (fictício ele decide depois).
+  Vale estreito/rua única, declínio do aço, igreja católica, bar com
+  bookie. Apostador aprovado: deve até 2/jul 21h, impõe 20h por
+  margem, viu sair da casa de Nell (blefa que viu tudo), sem polícia
+  por dívida ilegal/sem prova. Diálogo curto, banal, sem negociação.
+- **2026-12-23** — Nomes aprovados por Gabriel: protagonista
+  **Adam Doyle**, apostador **Frank Moretti**.
+- **2026-12-23** — Abertura (Gabriel): diálogo Adam/Frank com rosto
+  de quem fala; pensamento entre asteriscos; Frank fala e vai
+  embora, só então jogador pode se mover. Codex criando concept
+  dos personagens.
+- **2026-12-23** — Frank aprovado por Gabriel: Esaú moderno, vício,
+  falsificou assinatura da esposa (casa garantia) — alavanca da
+  contra-chantagem. FUTURO: esposa morre pela dívida não paga,
+  Frank vive deprimido, filha (27) cuida dele e da casa
+  (floricultura/mercado a decidir). Nada revelado na v1.
+- **2026-12-23** — Bookie aprovado por Gabriel: Walter "Mr. Kline",
+  agiota com comércios/imóveis (tipo yakuza), SEM sprite, só nome
+  citado e medo alheio; sem confronto direto com Adam. Carta à
+  família: "You took what was mine, I will take what is yours."
+  Conversa capangas no bar ("3 dias, Frank") perdível mas nunca
+  indispensável: janelas repetidas + fontes redundantes; perder
+  muda culpa, não bloqueia rota. Contra-chantagem 2 camadas:
+  Frank entrou na casa de Nell depois e roubou relógio (vira
+  suspeito) + assinatura falsificada/casa/credor.
+- **2026-12-23** — Correção de Gabriel: bookie SEM nome real
+  revelado (Walter Kline descartado). Chamado de **Boogie**
+  (alusão ao homem do saco/bogeyman). Só nome citado, sem sprite.
+- **2026-12-23** — Grafia corrigida por Gabriel: **Bogey**
+  (paralelo ao Bogeyman de Silent Hill), não Boogie.
+- **2026-12-23** — Nó contra detalhado aprovado (ver MAPA-NOS).
+- **2026-12-23** — Regra de Gabriel: a cada passo definido,
+  consultar agentes; crítico/player é prioridade (público-alvo).
+  Respostas em cards, um por agente.
