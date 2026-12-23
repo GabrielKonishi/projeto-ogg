@@ -144,3 +144,6 @@ como substituída, apontando pra nova.
 - **2026-12-23** — Regra de Gabriel: a cada passo definido,
   consultar agentes; crítico/player é prioridade (público-alvo).
   Respostas em cards, um por agente.
+- **2026-12-23** — Pós-igreja aprovado: pensamento Adam
+  "*I need something strong. I'm not sleeping tonight, even if I
+  try.*" Guia ao bar sem marcador; ignorar não pune.
