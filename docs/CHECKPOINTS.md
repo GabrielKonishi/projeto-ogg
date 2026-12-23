@@ -80,6 +80,6 @@
 - **Objetivo** — Preservar o M1, reconciliar regras e validar a automação aprovada.
 - **Progresso** — Merge 3b727ac une 3cf2fb3 e f051ba6. M1 preservado em referência local e cópias de ZIP, MP4 e relatório com SHA-256.
 - **Alterações** — HANDOFF, backlog, roadmap, inventário inicial de assets e scripts WebGL.
-- **Validações** — Merge preservou a árvore original de jogo e os checkpoints. Regressão e validação do runner em andamento.
-- **Pendências** — Finalizar validações e pedir aprovação para enviar a branch.
-- **Próxima ação** — Conferir resultados e manter a main remota intacta.
+- **Validações** — Históricos local e remoto verificados. Código de gameplay, assets e metadados idênticos ao M1 Cloud. QA do ZIP preservado passou em 960×540 e 640×480 com capturas. Uma build de validação no Unity 6000.7.1f1 usando o runner novo, teste de estado PASS e ZIP novo aprovado em replay focal em 640×480. Hash incorreto, diretório existente e execução direta com asserções desativadas foram rejeitados. QA independente identificou e foi corrigido o risco do ambiente PYTHONOPTIMIZE. Contagem de tokens indisponível.
+- **Pendências** — Push da branch aguarda aprovação do Gabriel. Aceite humano e versão publicada do M1 seguem pendentes.
+- **Próxima ação** — Após aprovação, enviar apenas a branch de integração para revisão no GitHub.

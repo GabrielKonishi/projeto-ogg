@@ -107,6 +107,7 @@ def replay(options, output):
     captures.mkdir()
     env = dict(os.environ, OGG_WEB=str(web), OGG_CAPTURES=str(captures))
     env.pop("WIDTH", None)
+    env.pop("PYTHONOPTIMIZE", None)
     if options.width:
         env["WIDTH"] = options.width
     log = output / "regression.log"

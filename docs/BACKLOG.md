@@ -6,6 +6,9 @@ depois para 4 pessoas / 7 dias. Marcar feito apenas com build jogável.
 
 ## Pendências de M0 e M1
 
+- [ ] Confirmar setup no PC de Gabriel (Unity, módulo WebGL, VS Code e Git).
+- [ ] Confirmar conta e acesso editorial do Merlin no itch.io.
+
 - [ ] Confirmar que o ZIP do M1 revisado que o Merlin testa é o do HANDOFF.
 - [ ] Validar a compreensão das duas rotas com 2 de 3 jogadores em 30 s
       antes do lançamento monetizado.

@@ -69,7 +69,7 @@ _(preencher após o protótipo: link do itch.io, controles, GIF)_
 
 ## Retomar o desenvolvimento
 
-Consulte [o checkpoint](docs/CHECKPOINTS.md) e [as decisões](docs/DECISOES.md).
+Consulte [o handoff](docs/HANDOFF.md) e [as decisões](docs/DECISOES.md).
 Abra `game/` no Unity 6000.7.1f1 com WebGL Build Support e selecione
 `Assets/ProjectOGG/Scenes/Boot.unity`. Use E para avançar a abertura.
 Depois, caminhe com A/D ou as setas. Use E para entrar ou sair pelas

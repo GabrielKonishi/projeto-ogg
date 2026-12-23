@@ -1,3 +1,6 @@
+if not __debug__:
+    raise RuntimeError("WebGL regression requires active assertions")
+
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from io import BytesIO
 from pathlib import Path

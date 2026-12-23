@@ -194,3 +194,8 @@ como substituída, apontando pra nova.
   instalações novas ficam adiados. Push requer aprovação explícita.
   Arquivos: AGENTS, README, HANDOFF, CHECKPOINTS, BACKLOG, ROADMAP, ASSETS,
   scripts WebGL e WebBuild no Editor.
+- **2026-12-23** — Validação do fluxo aprovado nos itens 1 e 2.
+  A regressão exige asserções ativas e recusa artefato com hash divergente.
+  Mantidas como pendências do backlog a conferência do PC de Gabriel e a
+  conta editorial do Merlin. Arquivos: scripts WebGL, README, CHECKPOINTS
+  e BACKLOG.
