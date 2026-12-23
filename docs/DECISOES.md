@@ -141,3 +141,6 @@ como substituída, apontando pra nova.
 - **2026-12-23** — Grafia corrigida por Gabriel: **Bogey**
   (paralelo ao Bogeyman de Silent Hill), não Boogie.
 - **2026-12-23** — Nó contra detalhado aprovado (ver MAPA-NOS).
+- **2026-12-23** — Regra de Gabriel: a cada passo definido,
+  consultar agentes; crítico/player é prioridade (público-alvo).
+  Respostas em cards, um por agente.
