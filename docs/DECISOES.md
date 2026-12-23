@@ -138,3 +138,5 @@ como substituída, apontando pra nova.
 - **2026-12-23** — Correção de Gabriel: bookie SEM nome real
   revelado (Walter Kline descartado). Chamado de **Boogie**
   (alusão ao homem do saco/bogeyman). Só nome citado, sem sprite.
+- **2026-12-23** — Grafia corrigida por Gabriel: **Bogey**
+  (paralelo ao Bogeyman de Silent Hill), não Boogie.
