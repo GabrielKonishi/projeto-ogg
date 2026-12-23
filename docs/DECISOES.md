@@ -149,3 +149,5 @@ como substituída, apontando pra nova.
   try.*" Guia ao bar sem marcador; ignorar não pune.
 - **2026-12-23** — Prioridade gameplay>visual mínimo>história e
   regra PixelLab MCP no AGENTS.md (Gabriel).
+- **2026-12-23** — Modelo por tarefa + skill token-saver-codex
+  registrados no AGENTS.md (Gabriel).
