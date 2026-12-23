@@ -135,3 +135,6 @@ como substituída, apontando pra nova.
   muda culpa, não bloqueia rota. Contra-chantagem 2 camadas:
   Frank entrou na casa de Nell depois e roubou relógio (vira
   suspeito) + assinatura falsificada/casa/credor.
+- **2026-12-23** — Correção de Gabriel: bookie SEM nome real
+  revelado (Walter Kline descartado). Chamado de **Boogie**
+  (alusão ao homem do saco/bogeyman). Só nome citado, sem sprite.
