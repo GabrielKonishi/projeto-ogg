@@ -140,3 +140,4 @@ como substituída, apontando pra nova.
   (alusão ao homem do saco/bogeyman). Só nome citado, sem sprite.
 - **2026-12-23** — Grafia corrigida por Gabriel: **Bogey**
   (paralelo ao Bogeyman de Silent Hill), não Boogie.
+- **2026-12-23** — Nó contra detalhado aprovado (ver MAPA-NOS).

@@ -17,3 +17,11 @@ Compromisso real só no ato final de cada rota; antes pode recuar.
 Personagem não some de vez: falta explicável→padrão quebrado→comentada→investigada.
 Nell: 30/jun xícara hábito ninguém estranha; 1/jul comentário; 2/jul cadeira sentida.
 absence_stage por personagem por dia; demo vê estágios iniciais sem forçar.
+
+## Nó contra-chantagem detalhado (Gabriel, 2026-12-23)
+Igreja→bar ouvir capangas (0, Frankie dívida 2/jul, Bogey não espera)
+→Adam associa (discernimento alto) pista insuficiente→escolha:
+joalheria vender joias malditas / fundos do bar (sala apostas, não
+6º lugar) investigar / explorar. Investigar 1 bloco, ouvir grátis.
+Suspeita sem medidor: conversa para, olhar, resposta curta;
+discernimento avisa antes da pergunta perigosa.
