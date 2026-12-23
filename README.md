@@ -47,6 +47,11 @@ projeto-ogg/
 │   ├── ROADMAP.md       ← fases até publicar no itch.io
 │   ├── CODEX-PROMPT.md  ← prompt pronto da primeira sessão do Codex
 │   ├── TOOLS.md         ← ferramentas aprovadas
+│   ├── MODELOS.md       ← roteamento por tarefa e custo
+│   ├── UNITY-CLOUD.md   ← protocolo de build, replay e piloto de CLI
+│   ├── HANDOFF.md       ← estado de retomada atual
+│   ├── ASSETS.md        ← origem, licenças e referências
+│   ├── CHECKPOINTS.md   ← histórico validado
 │   ├── BACKLOG.md       ← tarefas em milestones, com critério de pronto
 │   ├── BACKEND-TRACK.md ← trilha paralela de backend (diferencial)
 │   └── DEBATE-CRIME-E-CASTIGO.md ← debate literário/design/mercado
@@ -108,5 +113,6 @@ O fluxo cria um diretório novo fora do Git. O build preserva saídas anteriores
 executa o teste de estado do Editor e gera ZIP, manifesto com revisão e hash,
 e log. O replay valida o hash e o ZIP, roda o M1 em 960 × 540 e 640 × 480 e
 guarda capturas e logs completos. Use `--width 960` ou `--width 640` para
-repetir apenas a variante que falhou. Se a mudança for documental, confira
-o pacote do HANDOFF com replay. Não é necessário abrir o Editor para isso.
+repetir apenas a variante que falhou. Mudança apenas documental exige diff e consistência, sem build. Se o objetivo incluir
+validar um pacote já existente, use replay por hash sem abrir o Editor.
+Consulte [operação Unity Cloud](docs/UNITY-CLOUD.md) e [roteamento de modelos](docs/MODELOS.md) sob demanda.
