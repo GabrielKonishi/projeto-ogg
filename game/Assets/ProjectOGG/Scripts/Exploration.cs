@@ -7,71 +7,107 @@ public sealed class Exploration : MonoBehaviour
     public Sprite church, street, enter, exit, walk;
     public Sprite[] frames;
 
-    // World origin is the centre of each backdrop. Art uses 60 pixels per unit.
+    // Origin at the backdrop centre, with 60 art pixels per world unit.
     const float ChurchDoor = 5.5f, StreetDoor = 16f;
+    const float Altar = -2.65f, BettorX = -1f, Floor = -170f / 60f;
+    const float ChurchLeft = -2.6f, StreetLimit = 19.6f;
     const float Reach = 1.35f, Speed = 3.5f, Stride = 1.8f;
-    // The walkable floor ends before the altar and the right-hand wall.
-    const float ChurchLeft = -5.3f, ChurchRight = ChurchDoor;
-    const float BettorX = 1.2f;
-    ChurchDialogue dialogue;
-    bool outdoors;
-    float distance;
-    float Door => outdoors ? StreetDoor : ChurchDoor;
+    static readonly float[] OtherDoors = { -16f, -8f, 0f, 8f };
 
-    bool CanTalk => !outdoors && Mathf.Abs(player.transform.position.x - BettorX) <= Reach;
+    enum Interaction { None, Talk, Door, Wait }
+    ChurchDialogue dialogue;
+    SpriteRenderer bettor;
+    bool outdoors;
+    float distance, thoughtUntil;
+    string thought;
+    float Door => outdoors ? StreetDoor : ChurchDoor;
 
     void Start()
     {
         dialogue = new ChurchDialogue();
         backdrop.sprite = church;
+        bettor = new GameObject("PROVISIONAL Bettor").AddComponent<SpriteRenderer>();
+        var texture = Resources.Load<Texture2D>("PROVISIONAL_Bettor");
+        bettor.sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height),
+            new Vector2(0.5f, 0), 60);
+        bettor.sharedMaterial = player.sharedMaterial;
+        backdrop.sortingOrder = player.sortingOrder - 2;
+        bettor.sortingOrder = player.sortingOrder - 1;
+        bettor.transform.position = new Vector3(BettorX, Floor, 0);
+        player.transform.position = new Vector3(-2.2f, Floor, 0);
+        player.transform.localScale = new Vector3(1.12f, 1.12f, 1f);
+        player.flipX = true;
         UpdateView();
+    }
+
+    Interaction At(float x)
+    {
+        if (Mathf.Abs(x - Door) <= Reach) return Interaction.Door;
+        if (!outdoors)
+        {
+            if (Mathf.Abs(x - BettorX) <= Reach) return Interaction.Talk;
+            return Mathf.Abs(x - Altar) <= Reach ? Interaction.Wait : Interaction.None;
+        }
+        foreach (float door in OtherDoors)
+            if (Mathf.Abs(x - door) <= Reach) return Interaction.Wait;
+        return Interaction.None;
     }
 
     void Update()
     {
         if (dialogue.IsOpen)
         {
-            dialogue.Update();
-            return;
-        }
-
-        if (CanTalk && Input.GetKeyDown(KeyCode.E))
-        {
-            player.sprite = frames[0];
-            hint.enabled = false;
-            dialogue.Open();
+            if (dialogue.Update()) Think("Money. From where? The jeweller, maybe.");
+            UpdateView();
             return;
         }
 
         int axis = (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow) ? 1 : 0)
                  - (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow) ? 1 : 0);
         float x = player.transform.position.x;
-        float limit = backdrop.sprite.bounds.extents.x - 0.75f;
         float next = Mathf.Clamp(x + axis * Speed * Time.deltaTime,
-            outdoors ? -limit : ChurchLeft, outdoors ? limit : ChurchRight);
-        if (Input.GetKeyDown(KeyCode.E) && Mathf.Abs(x - Door) <= Reach)
+            outdoors ? -StreetLimit : ChurchLeft, outdoors ? StreetLimit : ChurchDoor);
+        var action = Input.GetKeyDown(KeyCode.E) ? At(x) : Interaction.None;
+        switch (action)
         {
-            outdoors = !outdoors;
-            backdrop.sprite = outdoors ? street : church;
-            next = Door;
-            TraceLocation(outdoors ? "Street" : "Church");
-            player.flipX = true;
-            player.sprite = frames[0];
-        }
-        else if (next != x)
-        {
-            player.flipX = next < x;
-            distance = Mathf.Repeat(distance + Mathf.Abs(next - x), Stride);
-            int step = (int)(distance / Stride * (frames.Length - 1));
-            player.sprite = frames[1 + step];
-        }
-        else
-        {
-            player.sprite = frames[0];
+            case Interaction.Talk:
+                thoughtUntil = 0;
+                player.sprite = frames[0];
+                dialogue.Open();
+                break;
+            case Interaction.Wait:
+                Think("Not now.");
+                break;
+            case Interaction.Door:
+                outdoors = !outdoors;
+                backdrop.sprite = outdoors ? street : church;
+                next = Door;
+                bettor.enabled = !outdoors;
+                TraceLocation(outdoors ? "Street" : "Church");
+                player.flipX = true;
+                player.sprite = frames[0];
+                break;
+            default:
+                if (next != x)
+                {
+                    player.flipX = next < x;
+                    distance = Mathf.Repeat(distance + Mathf.Abs(next - x), Stride);
+                    int step = (int)(distance / Stride * (frames.Length - 1));
+                    player.sprite = frames[1 + step];
+                }
+                else player.sprite = frames[0];
+                break;
         }
 
-        player.transform.position = new Vector3(next, -170f / 60f, 0);
+        if (action != Interaction.Talk) player.transform.position = new Vector3(next, Floor, 0);
         UpdateView();
+    }
+
+    void Think(string text)
+    {
+        thought = text;
+        thoughtUntil = Time.unscaledTime + 4f;
+        TraceThought(text);
     }
 
     void UpdateView()
@@ -83,15 +119,25 @@ public sealed class Exploration : MonoBehaviour
         float centre = outdoors ? Mathf.Clamp(x, -travel, travel) : 0;
         view.transform.position = new Vector3(centre, 0, -10);
 
-        bool near = Mathf.Abs(x - Door) <= Reach;
-        hint.enabled = near || (!CanTalk && !outdoors && Mathf.Abs(x + 2) < 0.4f);
-        hint.sprite = near ? (outdoors ? enter : exit) : walk;
+        bool near = At(x) == Interaction.Door;
+        hint.enabled = near && !dialogue.IsOpen;
+        hint.sprite = outdoors ? enter : exit;
         float room = Mathf.Max(0, view.orthographicSize * view.aspect - hint.bounds.extents.x - 0.3f);
-        float anchor = Mathf.Clamp(near ? Door : -2, centre - room, centre + room);
-        hint.transform.position = new Vector3(anchor, 1.1f, 0);
+        hint.transform.position = new Vector3(Mathf.Clamp(Door, centre - room, centre + room), 1.1f, 0);
     }
-    void OnGUI() => dialogue?.Draw(CanTalk);
+
+    void OnGUI()
+    {
+        if (dialogue == null) return;
+        Interaction action = At(player.transform.position.x);
+        string prompt = action == Interaction.Talk ? "E  TALK · FREE"
+            : action == Interaction.Wait ? "E  LOOK" : null;
+        dialogue.Draw(prompt, Time.unscaledTime < thoughtUntil ? thought : null);
+    }
 
     [System.Diagnostics.Conditional("DEVELOPMENT_BUILD")]
     static void TraceLocation(string name) => Debug.Log($"OGG location: {name}");
+
+    [System.Diagnostics.Conditional("DEVELOPMENT_BUILD")]
+    static void TraceThought(string text) => Debug.Log($"OGG thought: {text}");
 }

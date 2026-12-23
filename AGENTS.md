@@ -97,6 +97,13 @@ Este documento é autossuficiente: não depende de nenhuma conversa anterior.
    verifica com os agentes; sugestões de melhoria são discutidas com
    Gabriel e NADA é implementado sem aprovação dele.
 
+14. **Validação independente por build** (Gabriel, 2026-12-23).
+   Antes de entregar cada build jogável, agentes dedicados à validação
+   revisam o pacote ou evidências da execução. QA roda regressão, Unity
+   revisa riscos técnicos e UX ou design revisa as mudanças visíveis.
+   Registre resultado, bloqueios e aceite humano ainda pendente no checkpoint.
+   Revalide falhas após corrigir. Merlin mantém o aceite publicado da regra 13.
+
 ## Convenções técnicas
 
 - Engine: Unity LTS (Unity Hub), C#. Builds: WebGL (itch.io) e Windows.

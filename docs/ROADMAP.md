@@ -12,6 +12,10 @@
 - M0.1 — Base Unity 2D URP e cena provisória validada no navegador.
 - M0.2 — Igreja, rua, movimento e câmera.
 - M0.3 — Interações e diálogo condicional.
+- M0.3.1 — Validação da cena provisória aprovada por Gabriel. Presença do
+  apostador e retratos, escala e leitura dos lugares, resposta de interação
+  e revisão independente da build. Jogador novo deve identificar em 30 s
+  quem ameaça, o prazo e para onde iria em seguida.
 - M0.4 — Estado único e tempo em blocos.
 - M1 — Comparar as consequências no bar após matar ou contra-chantagear.
   Verificar se pelo menos 2 de 3 jogadores identificam sem ajuda, em 30 s,

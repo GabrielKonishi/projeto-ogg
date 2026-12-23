@@ -34,4 +34,12 @@
   - Em ambos, prompt de saída inteiro, personagem visível nos dois limites, ida até HOME e retorno à igreja. Eventos observados: `Opening → Closed → Opening → Answer → Closed → Street → Church → Reminder`. Movimento bloqueado no diálogo e E mantido provocou uma única saída.
   - Arte do M0.2 preservada. Contagem de tokens por etapa indisponível.
 - **Pendências** — Gabriel repassa o ZIP e Merlin testa a build publicada. Arte e silhueta ficam para o polimento.
-- **Próxima ação** — Após o aceite publicado, retomar M0.4 com estado único e tempo em blocos.
+- **Próxima ação** — Etapa seguinte aprovada no checkpoint M0.3.1 abaixo.
+
+## M0.3.1 · 2026-12-23
+- **Objetivo** — Validar a cena provisória aprovada por Gabriel antes do M0.4.
+- **Progresso** — Build de desenvolvimento concluída e ZIP íntegro, com index.html na raiz. MP4 da execução real com 21 s, entregue separadamente.
+- **Alterações** — Apostador sentado e retratos PROVISIONAL, portas e planos, chão e limites, pensamento de interação e indicação da joalheria. Regra 14 e roadmap atualizados.
+- **Validações** — Regra 10 conferida. Uma build WebGL com sucesso. Regressão do ZIP extraído em Chromium: PASS 960×540 e 640×480, zero erros. Cobriu movimento, câmera, clamps, altar, E mantido, diálogo condicional e ida e volta. Revisão técnica do ZIP sem bloqueios. QA independente em 640×480 confirmou quatro fachadas distintas com E e zero erros. A revisão de primeira impressão no vídeo identificou o apostador, 2 de julho às 20h e a joalheria. Em certas posições o jogador pode cruzar a silhueta do apostador, com os dois fora da caixa de diálogo. Contagem de tokens indisponível.
+- **Pendências** — Aceite de compreensão em até 30 s com jogador humano novo e validação publicada pelo Merlin.
+- **Próxima ação** — Gabriel repassa o ZIP para Merlin. Retomar M0.4 após o aceite da cena.

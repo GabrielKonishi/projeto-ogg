@@ -81,3 +81,11 @@ como substituída, apontando pra nova.
   Arquivos: `game/Assets/ProjectOGG/{Scripts,Resources}`,
   `game/Assets/WebGLTemplates/OGG`, `game/ProjectSettings/ProjectSettings.asset`,
   `README.md` e `docs/CHECKPOINTS.md`.
+- **2026-12-23** — Gabriel aprovou M0.3.1 antes dos blocos de tempo.
+  Cena provisória com apostador sentado em perfil, retratos dos dois e
+  diálogo acima dos corpos. Portas, linha do chão e limites foram ajustados
+  para legibilidade. E nas portas restantes e no altar exibe um pensamento
+  curto. Ao fechar a conversa, o pensamento aponta para a joalheria.
+  Gabriel também aprovou validação independente por build (regra 14).
+  Arquivos: `AGENTS.md`, `docs/{ROADMAP,CHECKPOINTS}.md`,
+  `game/Assets/ProjectOGG/{Art,Resources,Scripts}`.
