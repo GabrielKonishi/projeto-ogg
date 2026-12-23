@@ -22,5 +22,16 @@
 - **Alterações** — `AGENTS.md`, `docs/DECISOES.md` e este checkpoint.
 - **Validações** — Diff revisado. Zero builds, pois os arquivos do jogo
   permanecem iguais ao M0.2 validado. Contagem de tokens por etapa indisponível.
-- **Pendências** — Conferir o commit no GitHub após o push.
+- **Pendências** — Nenhuma. Push conferido em origin/main (1b796bf).
 - **Próxima ação** — Retomar M0.3 pelo checkpoint do M0.2.
+
+## M0.3 · 2026-12-23
+- **Objetivo** — Validar interação e diálogo condicional e corrigir os dois bugs da igreja.
+- **Progresso** — M0.3 concluído após incorporar a regra 13. ZIP WebGL validado com `index.html` na raiz.
+- **Alterações** — Diálogo JSON com o apostador, limites da caminhada, prompt e canvas responsivos.
+- **Validações** — Regra 10 conferida. Uma build WebGL de desenvolvimento (código 0) para as mudanças de jogo. Regressão no ZIP extraído:
+  - `PASS 960x540 … Errors=0` e `PASS 640x480 … Errors=0`.
+  - Em ambos, prompt de saída inteiro, personagem visível nos dois limites, ida até HOME e retorno à igreja. Eventos observados: `Opening → Closed → Opening → Answer → Closed → Street → Church → Reminder`. Movimento bloqueado no diálogo e E mantido provocou uma única saída.
+  - Arte do M0.2 preservada. Contagem de tokens por etapa indisponível.
+- **Pendências** — Gabriel repassa o ZIP e Merlin testa a build publicada. Arte e silhueta ficam para o polimento.
+- **Próxima ação** — Após o aceite publicado, retomar M0.4 com estado único e tempo em blocos.

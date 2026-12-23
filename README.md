@@ -71,7 +71,10 @@ _(preencher após o protótipo: link do itch.io, controles, GIF)_
 
 Consulte [o checkpoint](docs/CHECKPOINTS.md) e [as decisões](docs/DECISOES.md).
 Abra `game/` no Unity 6000.7.1f1 com WebGL Build Support e selecione
-`Assets/ProjectOGG/Scenes/Boot.unity`. Os cenários são provisórios. Use A/D ou as setas para caminhar e E perto da porta da igreja para entrar ou sair. Essas ações são gratuitas.
+`Assets/ProjectOGG/Scenes/Boot.unity`. Use A/D ou as setas para caminhar e E perto da
+porta para entrar ou sair. Dentro da igreja, E também abre a conversa
+quando aparecer TALK. Use 1 para perguntar, 2 para sair ou Esc para
+fechar a conversa. Essas ações são gratuitas.
 
 Para compilar a versão de desenvolvimento, feche o projeto no Editor e
 execute na raiz do repositório com `UNITY` apontando para o executável do Editor.

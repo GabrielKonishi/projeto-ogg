@@ -72,3 +72,12 @@ como substituída, apontando pra nova.
   regressão; Gabriel passa o zip; Merlin é o publisher no itch.io,
   testa a build publicada e verifica com agentes; melhoria só com
   aprovação do Gabriel. Arquivos: `AGENTS.md` (regra 13).
+- **2026-12-23** — Gabriel autorizou M0.3 e as duas correções do aceite
+  do M0.2. A conversa gratuita com o apostador usa texto em inglês
+  no JSON e uma escolha que muda a fala de retorno durante a sessão.
+  A igreja limita a caminhada à área útil. O prompt cabe na câmera e
+  o canvas WebGL acompanha o tamanho da janela. Isso mantém o jogador
+  visível e a saída legível, com a arte provisória preservada.
+  Arquivos: `game/Assets/ProjectOGG/{Scripts,Resources}`,
+  `game/Assets/WebGLTemplates/OGG`, `game/ProjectSettings/ProjectSettings.asset`,
+  `README.md` e `docs/CHECKPOINTS.md`.
