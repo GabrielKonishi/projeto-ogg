@@ -109,3 +109,9 @@ como substituída, apontando pra nova.
   decisão de Gabriel: nada revelado na v1/demo; no futuro elas
   procuram por ele. Ganancioso, mas tem vida — ausência dele também
   é sentida gradualmente pela família.
+- **2026-12-23** — Cidade aprovada por Gabriel: Johnstown,
+  Pennsylvania como nome real provisório (fictício ele decide depois).
+  Vale estreito/rua única, declínio do aço, igreja católica, bar com
+  bookie. Apostador aprovado: deve até 2/jul 21h, impõe 20h por
+  margem, viu sair da casa de Nell (blefa que viu tudo), sem polícia
+  por dívida ilegal/sem prova. Diálogo curto, banal, sem negociação.
