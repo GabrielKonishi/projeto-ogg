@@ -115,3 +115,5 @@ como substituída, apontando pra nova.
   bookie. Apostador aprovado: deve até 2/jul 21h, impõe 20h por
   margem, viu sair da casa de Nell (blefa que viu tudo), sem polícia
   por dívida ilegal/sem prova. Diálogo curto, banal, sem negociação.
+- **2026-12-23** — Nomes aprovados por Gabriel: protagonista
+  **Adam Doyle**, apostador **Frank Moretti**.
