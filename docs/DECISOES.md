@@ -95,3 +95,9 @@ como substituída, apontando pra nova.
   numeração nova 1–11; validação de regras novas por git diff desde o
   último commit visto; uma sessão por etapa; subagente só com escopo
   fechado e retorno curto. Arquivos: `AGENTS.md`, `docs/DECISOES.md`.
+- **2026-12-23** — WAIT genérico (R) foi ferramenta de teste do M0.4,
+  não mecânica final (Gabriel + game designer sênior): sai da
+  experiência do jogador antes/junto do M1, substituído por esperas
+  diegéticas (dormir, esperar lugar abrir, vigiar) com objetivo e
+  risco. Na v1, nenhuma espera livre sem contexto.
+  Arquivos: `docs/DECISOES.md`.
