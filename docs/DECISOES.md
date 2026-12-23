@@ -171,3 +171,6 @@ como substituída, apontando pra nova.
   manhã seguinte na rota de ausência é uma passagem narrativa no
   fim do slice. Arquivos: `game/Assets/ProjectOGG/{Resources,Scripts}`,
   `game/Assets/Editor/GameStateCheck.cs`, `README.md` e `docs/CHECKPOINTS.md`.
+- **2026-12-23** — Pós-igreja aprovado: pensamento Adam
+  "*I need something strong. I'm not sleeping tonight, even if I
+  try.*" Guia ao bar sem marcador; ignorar não pune.
