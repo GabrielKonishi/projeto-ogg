@@ -89,3 +89,9 @@ como substituída, apontando pra nova.
   Gabriel também aprovou validação independente por build (regra 14).
   Arquivos: `AGENTS.md`, `docs/{ROADMAP,CHECKPOINTS}.md`,
   `game/Assets/ProjectOGG/{Art,Resources,Scripts}`.
+- **2026-12-23** — Eficiência de tokens aprovada por Gabriel (POC antes do
+  push): AGENTS.md enxugado de 1.057 para 328 palavras (-67%), detalhe
+  vira ponteiro pros docs; regras 1–14 condensadas sem mudar sentido,
+  numeração nova 1–11; validação de regras novas por git diff desde o
+  último commit visto; uma sessão por etapa; subagente só com escopo
+  fechado e retorno curto. Arquivos: `AGENTS.md`, `docs/DECISOES.md`.
