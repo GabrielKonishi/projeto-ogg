@@ -4,19 +4,14 @@ Milestones, uma peça por vez. Conceito e v1 aprovados (`CONCEPT.md`):
 arco de 3 dias com a primeira testemunha (o apostador); expandir
 depois para 4 pessoas / 7 dias. Marcar feito apenas com build jogável.
 
-## M0 — Setup do zero (PC será formatado)
-- [ ] Unity Hub + Unity LTS (módulo WebGL Build Support), VS Code +
-      extensão Unity, Git
-- [ ] Repo público no GitHub com estes docs + .gitignore de Unity
-- [ ] Conta itch.io criada
+## Pendências de M0 e M1
 
-## M1 — Protótipo feio (validar a culpa como mecânica)
-- [ ] Uma cena/situação jogável: problema → matar resolve fácil →
-      consequência visível no mundo/opções
-- [ ] Caminho sem matar, custando algo real (tempo/dinheiro/relação)
-- [ ] Pergunta do milestone: em 30 segundos o jogador sente o custo
-      de matar? Se não, ajustar a consequência antes de qualquer
-      capricho de texto/arte
+- [ ] Confirmar que o ZIP do M1 revisado que o Merlin testa é o do HANDOFF.
+- [ ] Validar a compreensão das duas rotas com 2 de 3 jogadores em 30 s
+      antes do lançamento monetizado.
+
+O setup Cloud e a validação técnica do M1 já constam no ROADMAP e no
+histórico. Este backlog acompanha apenas o trabalho em aberto.
 
 ## M2 — Jogo completo local
 - [ ] Fluxo completo da v1 (3 dias, apostador), do início a um final:

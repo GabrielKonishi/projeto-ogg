@@ -75,3 +75,11 @@
 - **Validações** — Duas builds WebGL. A segunda corrigiu o reaparecimento na rua ao recarregar, encontrado na revisão Unity. Editor confirmou pistas separadas, JSON, cobrança, abordagem e limite. QA no ZIP final: PASS contra-chantagem em 960×540 e morte em 640×480 sem escuta, zero erros. Confirmou pensamento uma vez, custos 8→7→6, cancelamento e reaparecimento na entrada do bar. Crítico confirmou a leitura do custo e apontou ambiguidade sobre quem hipotecou a casa, além de a sala vazia enfraquecer os olhares descritos. Tokens por etapa indisponíveis.
 - **Pendências** — Aceite do Merlin na publicação e teste humano 2 de 3 em 30 s. Rever atribuição das falas e figurantes quando os placeholders forem substituídos.
 - **Próxima ação** — Gabriel repassa o ZIP final ao Merlin.
+
+## Integração e automação · 2026-12-23
+- **Objetivo** — Preservar o M1, reconciliar regras e validar a automação aprovada.
+- **Progresso** — Merge 3b727ac une 3cf2fb3 e f051ba6. M1 preservado em referência local e cópias de ZIP, MP4 e relatório com SHA-256.
+- **Alterações** — HANDOFF, backlog, roadmap, inventário inicial de assets e scripts WebGL.
+- **Validações** — Merge preservou a árvore original de jogo e os checkpoints. Regressão e validação do runner em andamento.
+- **Pendências** — Finalizar validações e pedir aprovação para enviar a branch.
+- **Próxima ação** — Conferir resultados e manter a main remota intacta.

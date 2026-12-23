@@ -188,3 +188,9 @@ como substituída, apontando pra nova.
   regra PixelLab MCP no AGENTS.md (Gabriel).
 - **2026-12-23** — Modelo por tarefa + skill token-saver-codex
   registrados no AGENTS.md (Gabriel).
+- **2026-12-23** — Gabriel aprovou os itens 1 e 2 da auditoria. Integrar
+  o M1 Cloud e a main preservando o histórico. Separar retomada, histórico
+  e trabalho aberto. Versionar build, regressão e capturas. Item 3 e
+  instalações novas ficam adiados. Push requer aprovação explícita.
+  Arquivos: AGENTS, README, HANDOFF, CHECKPOINTS, BACKLOG, ROADMAP, ASSETS,
+  scripts WebGL e WebBuild no Editor.

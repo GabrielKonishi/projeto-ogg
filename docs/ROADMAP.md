@@ -17,9 +17,9 @@
   e revisão independente da build. Jogador novo deve identificar em 30 s
   quem ameaça, o prazo e para onde iria em seguida.
 - M0.4 — Estado único e tempo em blocos.
-- M1 — Comparar as consequências no bar após matar ou contra-chantagear.
+- M1 — Slice revisado e validado tecnicamente no Cloud. Aceite humano e publicado pendentes. Comparar as consequências no bar após matar ou contra-chantagear.
   Verificar se pelo menos 2 de 3 jogadores identificam sem ajuda, em 30 s,
   o ganho imediato e o efeito na decisão seguinte.
 
 Cada etapa tem aceite próprio, revisão técnica e QA. Registrar a retomada
-em [CHECKPOINTS.md](CHECKPOINTS.md) antes de passar à próxima etapa.
+em [HANDOFF.md](HANDOFF.md) e os resultados no [histórico](CHECKPOINTS.md).
