@@ -147,3 +147,5 @@ como substituída, apontando pra nova.
 - **2026-12-23** — Pós-igreja aprovado: pensamento Adam
   "*I need something strong. I'm not sleeping tonight, even if I
   try.*" Guia ao bar sem marcador; ignorar não pune.
+- **2026-12-23** — Prioridade gameplay>visual mínimo>história e
+  regra PixelLab MCP no AGENTS.md (Gabriel).
