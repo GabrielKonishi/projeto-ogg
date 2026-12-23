@@ -91,6 +91,12 @@ Este documento é autossuficiente: não depende de nenhuma conversa anterior.
       tokens por etapa se a contagem estiver disponível. Use o painel de
       uso do Codex para acompanhar a cota do plano.
 
+13. **Divisão de responsabilidades** (Gabriel, 2026-12-23): Codex monta
+   a build e faz testes de regressão; Gabriel passa o zip ao Merlin;
+   Merlin publica no itch.io (publisher), testa a build publicada e
+   verifica com os agentes; sugestões de melhoria são discutidas com
+   Gabriel e NADA é implementado sem aprovação dele.
+
 ## Convenções técnicas
 
 - Engine: Unity LTS (Unity Hub), C#. Builds: WebGL (itch.io) e Windows.

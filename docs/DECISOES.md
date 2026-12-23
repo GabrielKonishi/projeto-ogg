@@ -68,3 +68,7 @@ como substituída, apontando pra nova.
   válidos e prioriza testes afetados. O checkpoint registra builds e
   contagens de tokens disponíveis. Arquivos: `AGENTS.md` e
   `docs/CHECKPOINTS.md`.
+- **2026-12-23** — Divisão de responsabilidades: Codex monta build +
+  regressão; Gabriel passa o zip; Merlin é o publisher no itch.io,
+  testa a build publicada e verifica com agentes; melhoria só com
+  aprovação do Gabriel. Arquivos: `AGENTS.md` (regra 13).
