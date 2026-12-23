@@ -7,7 +7,8 @@ internal sealed class SliceDialogue
     sealed class Text
     {
         public string[] opening, overheard, investigation, blackmail, death, afterBlackmail, afterDeath;
-        public string warning, suspicious, confront, follow;
+        public string[] watchLead, loanLead, process;
+        public string warning, suspicious, confront, streetThought, investigationPrompt;
     }
 
     readonly Text text = JsonUtility.FromJson<Text>(Resources.Load<TextAsset>("M1Placeholder").text);
@@ -16,6 +17,7 @@ internal sealed class SliceDialogue
     string[] lines;
     string[] speakers;
     string confirm;
+    bool confirmingInvestigation;
     GameState.Route pendingRoute;
     int line;
     bool opening, showingConsequence;
@@ -32,7 +34,7 @@ internal sealed class SliceDialogue
 
     internal bool IsOpen => lines != null;
     internal bool Opening => opening;
-    internal string Thought { get; private set; }
+    internal string StreetThought => text.streetThought;
     internal bool HasBarMenu => state.Location == GameState.Place.Bar;
 
     void Show(string[] content, string[] roles = null)
@@ -40,17 +42,37 @@ internal sealed class SliceDialogue
         lines = content;
         speakers = roles;
         line = 0;
-        Thought = null;
     }
 
-    internal void Update()
+    internal string NearbyPrompt(float x)
+    {
+        if (!HasBarMenu || state.FrankRoute != GameState.Route.Undecided) return null;
+        if (!state.HasEvidence)
+        {
+            if (!state.WatchLead && Near(x,-3f)) return "E  Listen at the counter · FREE";
+            if (!state.LoanLead && Near(x,3.1f)) return "E  Read the collection slip · FREE";
+            return null;
+        }
+        if (state.BlocksRemaining == 0) return null;
+        if (state.FrankApproach == GameState.Approach.None && Near(x,-3f))
+            return "E  Look where the counter ends · FREE";
+        if (state.FrankApproach == GameState.Approach.Means && Near(x,0f))
+            return "E  Watch Frank rise · FREE";
+        if (state.FrankApproach == GameState.Approach.Opportunity && Near(x,3.1f))
+            return "E  Go through with it · 1 block";
+        return null;
+    }
+
+    static bool Near(float x, float target) => Mathf.Abs(x - target) < .7f;
+
+    internal void Update(float x)
     {
         if (IsOpen)
         {
             if (confirm != null)
             {
                 if (Input.GetKeyDown(KeyCode.Escape)) Close();
-                else if (Input.GetKeyDown(KeyCode.E)) CommitRoute();
+                else if (Input.GetKeyDown(KeyCode.E)) CommitAction();
                 return;
             }
             if (Input.GetKeyDown(KeyCode.E) && ++line >= lines.Length)
@@ -67,12 +89,22 @@ internal sealed class SliceDialogue
                     opening = false;
                     state.HearDemand();
                     Save("opening complete");
-                    Thought = "*July 2nd. Eight o'clock. I should start at the bar.*";
                 }
             }
             return;
         }
         if (!HasBarMenu) return;
+        if (state.FrankApproach != GameState.Approach.None && Input.GetKeyDown(KeyCode.Escape))
+        {
+            state.CancelApproach();
+            Save("approach abandoned FREE");
+            return;
+        }
+        if (Input.GetKeyDown(KeyCode.E) && NearbyPrompt(x) != null)
+        {
+            InteractNearby(x);
+            return;
+        }
         if (Input.GetKeyDown(KeyCode.Alpha1))
         {
             if (state.Overhear())
@@ -85,12 +117,13 @@ internal sealed class SliceDialogue
         }
         else if (Input.GetKeyDown(KeyCode.Alpha2) && state.FrankRoute == GameState.Route.Undecided)
         {
-            if (state.Investigate())
+            if (state.HasEvidence) Show(text.investigation);
+            else if (state.CanInvestigate)
             {
-                Save("investigated 1 block");
-                Show(text.investigation);
+                Show(new[] { text.investigationPrompt });
+                confirmingInvestigation = true;
+                confirm = "E  Confirm · 1 block       Esc  Back · FREE";
             }
-            else if (state.HasEvidence) Show(text.investigation);
         }
         else if (Input.GetKeyDown(KeyCode.Alpha3) && state.FrankRoute == GameState.Route.Undecided)
         {
@@ -106,14 +139,42 @@ internal sealed class SliceDialogue
         {
             if (Input.GetKeyDown(KeyCode.Alpha4))
                 Prepare(GameState.Route.CounterBlackmail, text.confront);
-            else if (Input.GetKeyDown(KeyCode.Alpha5))
-                Prepare(GameState.Route.Dead, text.follow);
         }
         else if (Input.GetKeyDown(KeyCode.Alpha6) && state.FrankRoute != GameState.Route.Undecided)
         {
             showingConsequence = true;
-            if (state.FrankRoute == GameState.Route.CounterBlackmail) Show(text.afterBlackmail);
-            else Show(text.afterDeath);
+            if (state.FrankRoute == GameState.Route.CounterBlackmail)
+                Show(text.afterBlackmail, new[] { "MAN AT THE COUNTER", "ADAM" });
+            else Show(text.afterDeath, new[] { "MAN AT THE COUNTER", "NEXT MORNING", "ADAM" });
+        }
+    }
+
+    void InteractNearby(float x)
+    {
+        if (!state.HasEvidence)
+        {
+            if (Near(x,-3f) && state.FindWatchLead())
+            {
+                Save("watch lead FREE");
+                Show(text.watchLead, new[] { "BARTENDER", "ADAM" });
+            }
+            if (Near(x,3.1f) && state.FindLoanLead())
+            {
+                Save("loan lead FREE");
+                Show(text.loanLead, new[] { "COLLECTION SLIP", "ADAM" });
+            }
+            return;
+        }
+        if (state.FrankApproach == GameState.Approach.Opportunity)
+        {
+            Prepare(GameState.Route.Dead, text.process[2]);
+            return;
+        }
+        if (state.AdvanceApproach())
+        {
+            int step = (int)state.FrankApproach;
+            Save(step == 1 ? "means FREE" : "opportunity FREE");
+            Show(new[] { text.process[step-1] });
         }
     }
 
@@ -124,15 +185,25 @@ internal sealed class SliceDialogue
         confirm = "E  Confirm · 1 block       Esc  Back · FREE";
     }
 
-    void CommitRoute()
+    void CommitAction()
     {
+        bool investigate = confirmingInvestigation;
         Close();
+        if (investigate)
+        {
+            if (state.Investigate())
+            {
+                Save("investigated 1 block");
+                Show(text.investigation, new[] { "LEDGER", "BARTENDER", "ADAM", "LOAN PAPERS", "ADAM" });
+            }
+            return;
+        }
         if (!state.Choose(pendingRoute)) return;
         bool blackmail = pendingRoute == GameState.Route.CounterBlackmail;
         Save(blackmail ? "FRANK_CONTRA_CHANTAGEADO" : "FRANK_MORTO");
         if (blackmail)
             Show(text.blackmail, new[] { "ADAM", "FRANKIE", "ADAM" });
-        else Show(text.death);
+        else Show(text.death, new[] { "LATER", "ADAM", "ADAM" });
     }
 
     void Close()
@@ -140,6 +211,7 @@ internal sealed class SliceDialogue
         lines = null;
         speakers = null;
         confirm = null;
+        confirmingInvestigation = false;
     }
 
     void Save(string change)
@@ -165,18 +237,21 @@ internal sealed class SliceDialogue
         }
 
         string listen = state.CanOverhear ? "1  Listen · FREE\n" : "";
-        string investigate = state.HasEvidence ? "2  Review evidence · FREE" : state.BlocksRemaining > 0
-            ? "2  Investigate back room · 1 block" : "Out of blocks";
+        string investigate = state.HasEvidence ? "2  Review evidence · FREE" : state.CanInvestigate
+            ? "2  Confirm both leads · 1 block" : state.BlocksRemaining == 0
+            ? "Out of blocks" : "*The counter and the betting room. I should look at both.*";
         string choice = state.HasEvidence && state.BlocksRemaining > 0
-            ? "\n4  Confront Frank · 1 block    5  Follow Frank · 1 block"
-            : "\n*I need something I can use.*";
-        string suspect = state.BarSuspects ? "\nThe room has gone quiet." : "\n" + text.warning;
-        return listen + investigate + "    3  Press for answers · FREE" + choice + suspect;
+            ? "\n4  Confront Frank · 1 block" : "";
+        if (state.FrankApproach != GameState.Approach.None)
+            choice += "\nEsc  Walk away · FREE";
+        string suspect = state.BarSuspects ? "\nThe room has gone quiet."
+            : state.BarAttention ? "\nSomeone at the counter keeps looking over." : "\n" + text.warning;
+        return listen + investigate + "\n3  Press for answers · FREE" + choice + suspect;
     }
 
     internal void Draw(string hint, string thought)
     {
-        if (!IsOpen && !HasBarMenu && hint == null && thought == null && Thought == null) return;
+        if (!IsOpen && !HasBarMenu && hint == null && thought == null) return;
         float scale = Mathf.Clamp(Screen.width / 960f, .5f, 1.5f);
         Matrix4x4 matrix = GUI.matrix;
         GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1));
@@ -189,7 +264,7 @@ internal sealed class SliceDialogue
         {
             string speech = lines[line];
             string speaker = speakers != null ? speakers[line] : speech.StartsWith("*")
-                ? "ADAM" : "PLACEHOLDER";
+                ? "ADAM" : "ROOM";
             bool frank = speaker == "MAN" || speaker == "FRANKIE";
             bool face = frank || speaker == "ADAM";
             Box(new Rect(x, y, panelWidth, 126));
@@ -202,14 +277,14 @@ internal sealed class SliceDialogue
             float inset = face ? 112 : 14;
             float body = panelWidth - inset - 16;
             Label(new Rect(x+inset,y+6,body,22), speaker + "  ·  PLACEHOLDER", 13);
-            Label(new Rect(x+inset,y+32,body,55), speech, 17);
+            Label(new Rect(x+inset,y+30,body,61), speech, 18);
             Label(new Rect(x+inset,y+94,body,25), confirm ?? "E  Continue · FREE", 15);
         }
         else
         {
-            string display = HasBarMenu ? BarMenu() + (hint == null ? "" : "\n" + hint) : thought ?? Thought ?? hint;
+            string display = HasBarMenu ? BarMenu() + (hint == null ? "" : "\n" + hint) : thought ?? hint;
             if (!HasBarMenu && hint != null && display != hint) display += "\n" + hint;
-            float height = HasBarMenu ? 134 : display.Contains("\n") ? 63 : 42;
+            float height = HasBarMenu ? 163 : display.Contains("\n") ? 63 : 42;
             Box(new Rect(x,y,panelWidth,height));
             Label(new Rect(x+14,y+8,panelWidth-28,height-12),display,16);
         }

@@ -67,3 +67,11 @@
 - **Validações** — Estado, custo, flags e JSON passaram no editor. QA independente no Chromium: PASS contra-chantagem em 960×540 e ausência em 640×480, sem erros. Escuta manteve 8, investigação 8→7, decisão 7→6. Segunda visita sem escuta, terceira com variante. Outra rota completada sem ouvir. Recarga preservou rota e conhecimento. Cancelar, sair, retornar e reler a consequência foram gratuitos. Unity revisou persistência e atomicidade. Crítico confirmou a diferença visual das rotas e apontou texto pequeno e identificação fraca do narrador em 640 px. Contagem de tokens indisponível.
 - **Pendências** — Aceite humano (2 de 3 em 30 s) e teste publicado pelo Merlin. Melhorar a leitura em 640 px ao revisar os placeholders.
 - **Próxima ação** — Gabriel repassa o ZIP ao Merlin. Retomar com o resultado do slice e as prioridades do próximo marco.
+
+## M1 revisado · 2026-12-23
+- **Objetivo** — Aplicar a revisão de Gabriel às pistas, ao compromisso e às consequências.
+- **Progresso** — Pull em d6c37e0. ZIP WebGL aprovado tecnicamente com index.html na raiz e MP4 da execução real com 68 s.
+- **Alterações** — Pensamento aprovado uma vez ao sair da igreja, duas pistas independentes, confirmação de custo, suspeita visível, três batidas espaciais e save v2.
+- **Validações** — Duas builds WebGL. A segunda corrigiu o reaparecimento na rua ao recarregar, encontrado na revisão Unity. Editor confirmou pistas separadas, JSON, cobrança, abordagem e limite. QA no ZIP final: PASS contra-chantagem em 960×540 e morte em 640×480 sem escuta, zero erros. Confirmou pensamento uma vez, custos 8→7→6, cancelamento e reaparecimento na entrada do bar. Crítico confirmou a leitura do custo e apontou ambiguidade sobre quem hipotecou a casa, além de a sala vazia enfraquecer os olhares descritos. Tokens por etapa indisponíveis.
+- **Pendências** — Aceite do Merlin na publicação e teste humano 2 de 3 em 30 s. Rever atribuição das falas e figurantes quando os placeholders forem substituídos.
+- **Próxima ação** — Gabriel repassa o ZIP final ao Merlin.

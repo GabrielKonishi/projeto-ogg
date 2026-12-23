@@ -174,3 +174,13 @@ como substituída, apontando pra nova.
 - **2026-12-23** — Pós-igreja aprovado: pensamento Adam
   "*I need something strong. I'm not sleeping tonight, even if I
   try.*" Guia ao bar sem marcador; ignorar não pune.
+- **2026-12-23** — Gabriel revisou o M1 e confirmou a escuta gratuita
+  separada da confirmação paga. A fala nova substitui a indicação
+  direta de ir ao bar. Pistas provisórias em dois pontos antecedem a
+  confirmação de 1 bloco e os sinais de suspeita. A rota de morte
+  passa por meio, oportunidade e ocultação abstratos e espaciais.
+  A primeira versão com escolha de rota em menu fica substituída.
+  As consequências deixam explícitos o ganho imediato, o risco e a
+  cobrança que segue em curso. Save v2 separado do protótipo anterior.
+  Arquivos: `game/Assets/ProjectOGG/{Resources,Scripts}`,
+  `game/Assets/Editor/GameStateCheck.cs` e `docs/CHECKPOINTS.md`.

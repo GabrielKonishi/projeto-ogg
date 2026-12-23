@@ -37,7 +37,8 @@ public sealed class Exploration : MonoBehaviour
         backdrop.sortingOrder = player.sortingOrder - 2;
         bettor.sortingOrder = player.sortingOrder - 1;
         ApplyLocation();
-        player.transform.position = new Vector3(outdoors ? StreetDoor : inBar ? ChurchDoor : -2.2f, Floor, 0);
+        float streetEntrance = state.StreetFromBar ? BarStreetDoor : StreetDoor;
+        player.transform.position = new Vector3(outdoors ? streetEntrance : inBar ? ChurchDoor : -2.2f, Floor, 0);
         player.transform.localScale = new Vector3(1.12f, 1.12f, 1f);
         player.flipX = true;
         UpdateView();
@@ -75,7 +76,7 @@ public sealed class Exploration : MonoBehaviour
     void Update()
     {
         bool wasOpen = dialogue.IsOpen;
-        dialogue.Update();
+        dialogue.Update(player.transform.position.x);
         ApplyBettor();
         if (wasOpen || dialogue.IsOpen)
         {
@@ -98,14 +99,17 @@ public sealed class Exploration : MonoBehaviour
             case Interaction.Door:
             case Interaction.BarDoor:
                 bool leavingBar = inBar;
+                bool leavingChurch = !outdoors && !inBar;
                 var destination = action == Interaction.BarDoor ? GameState.Place.Bar
                     : outdoors ? GameState.Place.Church : GameState.Place.Street;
                 state.GoTo(destination);
+                bool playStreetThought = leavingChurch && state.MarkChurchExit();
                 state.Save();
                 ApplyLocation();
                 next = leavingBar ? BarStreetDoor : Door;
                 thoughtUntil = 0;
                 TraceLocation(destination.ToString());
+                if (playStreetThought) Think(dialogue.StreetThought);
                 player.flipX = true;
                 player.sprite = frames[0];
                 break;
@@ -128,7 +132,7 @@ public sealed class Exploration : MonoBehaviour
     void Think(string text)
     {
         thought = text;
-        thoughtUntil = Time.unscaledTime + 4f;
+        thoughtUntil = Time.unscaledTime + 6f;
         TraceThought(text);
     }
 
@@ -154,7 +158,7 @@ public sealed class Exploration : MonoBehaviour
         Interaction action = At(player.transform.position.x);
         string prompt = action == Interaction.BarDoor ? "E  ENTER BAR · FREE"
             : action == Interaction.Door && inBar ? "E  EXIT · FREE"
-            : action == Interaction.Wait ? "E  LOOK · FREE" : null;
+            : action == Interaction.Wait ? "E  LOOK · FREE" : dialogue.NearbyPrompt(player.transform.position.x);
         dialogue.Draw(prompt, Time.unscaledTime < thoughtUntil ? thought : null);
     }
 
