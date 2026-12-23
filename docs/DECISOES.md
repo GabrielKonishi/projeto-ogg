@@ -105,3 +105,7 @@ como substituída, apontando pra nova.
   (`docs/MAPA-NOS.md`): espinha+estado, subnós guiando cada rota,
   bilhete da mãe opcional sem destravar rota (só revela destino do
   dinheiro), ausência gradual de personagens por dia.
+- **2026-12-23** — Apostador tem esposa e filha adulta (27 anos),
+  decisão de Gabriel: nada revelado na v1/demo; no futuro elas
+  procuram por ele. Ganancioso, mas tem vida — ausência dele também
+  é sentida gradualmente pela família.
