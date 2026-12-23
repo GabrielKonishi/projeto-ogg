@@ -199,3 +199,5 @@ como substituída, apontando pra nova.
   Mantidas como pendências do backlog a conferência do PC de Gabriel e a
   conta editorial do Merlin. Arquivos: scripts WebGL, README, CHECKPOINTS
   e BACKLOG.
+
+- **2026-12-23** — Gabriel autorizou o merge da branch de integração na main (PR #1, `f7bcef7`) e solicitou otimização estrutural por pesquisa com múltiplos agentes. As regras de modelo do AGENTS (mini/full fixos) foram substituídas por roteamento por tarefa, esforço e disponibilidade (`docs/MODELOS.md`); economia por entrega deve ser medida. Batchmode/replay continua padrão; CLI/Pipeline só piloto incremental autorizado (`docs/UNITY-CLOUD.md`). Não instalar MCPs/skills nem alterar gameplay nesta etapa. Preservadas regras de aprovação, QA, escopo e arte. Arquivos: AGENTS, MODELOS, UNITY-CLOUD, HANDOFF, CHECKPOINTS, DECISOES e README.
