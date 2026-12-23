@@ -1,0 +1,43 @@
+{
+  "opening": [
+    "Don't turn around.",
+    "I saw you leave Nell's house.",
+    "July 2nd. Eight o'clock. Cash.",
+    "*July 2nd.*",
+    "Then I stop being the only one who knows."
+  ],
+  "overheard": [
+    "Three days. / Frankie? / Bogey's done waiting.",
+    "Frankie has till nine. / You heard that from me?"
+  ],
+  "investigation": [
+    "Frank Moretti. Bogey's ledger gives him until July 2nd, 9 PM.",
+    "Nell's husband's watch turned up here. Frank took it after he found her.",
+    "*I never touched a watch. If he talks, they'll ask why he was there.*",
+    "The house backs the loan. His wife's signature on the papers is forged.",
+    "*If Bogey learns the signature is false, the house won't settle the debt. He'll go after the family.*"
+  ],
+  "warning": "*If I keep asking, they'll remember my face.*",
+  "suspicious": "The conversation stops. A man turns his glass and says, \"Ask somebody else.\"",
+  "confront": "Name the watch and the forged signature. If Frank talks, he'll have to explain both.",
+  "follow": "Follow Frank when he leaves. End the threat for good.",
+  "blackmail": [
+    "If you tell them I was there, explain her husband's watch. And tell Bogey whose hand signed for the house.",
+    "Leave them out of this. Fine. I won't talk.",
+    "*He's backing off. Somebody at the bar saw him fold.*"
+  ],
+  "death": [
+    "Frank leaves. Adam follows.",
+    "Later, Frank's chair is empty.",
+    "*He can't tell anyone now.*"
+  ],
+  "afterBlackmail": [
+    "Frank stares at his glass. At the counter someone murmurs, \"What did you say to him?\"",
+    "*Frank dropped the demand. That man could sell what he heard. Bogey still wants his money.*"
+  ],
+  "afterDeath": [
+    "The man at the counter nods at the empty chair. \"Frankie? He ran.\"",
+    "The next morning he asks where Frankie went. Bogey expects his money at nine. People are starting to look.",
+    "*The demand died with him. When that payment comes due, someone will ask where he went.*"
+  ]
+}

@@ -12,12 +12,15 @@ public sealed class Exploration : MonoBehaviour
     const float Altar = -2.65f, BettorX = -1f, Floor = -170f / 60f;
     const float ChurchLeft = -2.6f, StreetLimit = 19.6f;
     const float Reach = 1.35f, Speed = 3.5f, Stride = 1.8f;
-    static readonly float[] OtherDoors = { -16f, -8f, 0f, 8f };
+    const float BarStreetDoor = 0f;
+    static readonly float[] OtherDoors = { -16f, -8f, 8f };
 
-    enum Interaction { None, Talk, Door, Wait }
-    ChurchDialogue dialogue;
+    enum Interaction { None, Door, BarDoor, Wait }
+    SliceDialogue dialogue;
+    Sprite bar;
     SpriteRenderer bettor;
-    readonly GameState state = new GameState();
+    GameState state;
+    bool inBar => state.Location == GameState.Place.Bar;
     bool outdoors => state.Outdoors;
     float distance, thoughtUntil;
     string thought;
@@ -25,30 +28,45 @@ public sealed class Exploration : MonoBehaviour
 
     void Start()
     {
-        dialogue = new ChurchDialogue(state);
-        backdrop.sprite = church;
+        state = GameState.Load();
+        dialogue = new SliceDialogue(state);
+        bar = LoadSprite("M1BarPlaceholder", new Vector2(.5f,.5f));
         bettor = new GameObject("PROVISIONAL Bettor").AddComponent<SpriteRenderer>();
-        var texture = Resources.Load<Texture2D>("PROVISIONAL_Bettor");
-        bettor.sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height),
-            new Vector2(0.5f, 0), 60);
+        bettor.sprite = LoadSprite("PROVISIONAL_Bettor", new Vector2(.5f,0));
         bettor.sharedMaterial = player.sharedMaterial;
         backdrop.sortingOrder = player.sortingOrder - 2;
         bettor.sortingOrder = player.sortingOrder - 1;
-        bettor.transform.position = new Vector3(BettorX, Floor, 0);
-        player.transform.position = new Vector3(-2.2f, Floor, 0);
+        ApplyLocation();
+        player.transform.position = new Vector3(outdoors ? StreetDoor : inBar ? ChurchDoor : -2.2f, Floor, 0);
         player.transform.localScale = new Vector3(1.12f, 1.12f, 1f);
         player.flipX = true;
         UpdateView();
     }
 
+    static Sprite LoadSprite(string name, Vector2 pivot)
+    {
+        var texture = Resources.Load<Texture2D>(name);
+        return Sprite.Create(texture, new Rect(0,0,texture.width,texture.height), pivot, 60);
+    }
+
+    void ApplyLocation()
+    {
+        backdrop.sprite = outdoors ? street : inBar ? bar : church;
+        ApplyBettor();
+    }
+
+    void ApplyBettor()
+    {
+        bettor.enabled = dialogue.Opening || (inBar && state.FrankRoute != GameState.Route.Dead);
+        bettor.transform.position = new Vector3(inBar ? 1.37f : BettorX, Floor, 0);
+    }
+
     Interaction At(float x)
     {
         if (Mathf.Abs(x - Door) <= Reach) return Interaction.Door;
-        if (!outdoors)
-        {
-            if (Mathf.Abs(x - BettorX) <= Reach) return Interaction.Talk;
-            return Mathf.Abs(x - Altar) <= Reach ? Interaction.Wait : Interaction.None;
-        }
+        if (inBar) return Interaction.None;
+        if (!outdoors) return Mathf.Abs(x - Altar) <= .55f ? Interaction.Wait : Interaction.None;
+        if (Mathf.Abs(x-BarStreetDoor) <= Reach) return Interaction.BarDoor;
         foreach (float door in OtherDoors)
             if (Mathf.Abs(x - door) <= Reach) return Interaction.Wait;
         return Interaction.None;
@@ -56,9 +74,12 @@ public sealed class Exploration : MonoBehaviour
 
     void Update()
     {
-        if (dialogue.IsOpen)
+        bool wasOpen = dialogue.IsOpen;
+        dialogue.Update();
+        ApplyBettor();
+        if (wasOpen || dialogue.IsOpen)
         {
-            if (dialogue.Update()) Think("Money. From where? The jeweller, maybe.");
+            player.sprite = frames[0];
             UpdateView();
             return;
         }
@@ -66,32 +87,25 @@ public sealed class Exploration : MonoBehaviour
         int axis = (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow) ? 1 : 0)
                  - (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow) ? 1 : 0);
         float x = player.transform.position.x;
-#if DEVELOPMENT_BUILD || UNITY_EDITOR
-        if (!outdoors && At(x) == Interaction.Wait && Input.GetKeyDown(KeyCode.R))
-        {
-            WaitOneBlock();
-            return;
-        }
-#endif
         float next = Mathf.Clamp(x + axis * Speed * Time.deltaTime,
             outdoors ? -StreetLimit : ChurchLeft, outdoors ? StreetLimit : ChurchDoor);
         var action = Input.GetKeyDown(KeyCode.E) ? At(x) : Interaction.None;
         switch (action)
         {
-            case Interaction.Talk:
-                thoughtUntil = 0;
-                player.sprite = frames[0];
-                dialogue.Open();
-                break;
             case Interaction.Wait:
                 Think("Not now.");
                 break;
             case Interaction.Door:
-                state.ChangeLocation();
-                backdrop.sprite = outdoors ? street : church;
-                next = Door;
-                bettor.enabled = !outdoors;
-                TraceLocation(outdoors ? "Street" : "Church");
+            case Interaction.BarDoor:
+                bool leavingBar = inBar;
+                var destination = action == Interaction.BarDoor ? GameState.Place.Bar
+                    : outdoors ? GameState.Place.Church : GameState.Place.Street;
+                state.GoTo(destination);
+                state.Save();
+                ApplyLocation();
+                next = leavingBar ? BarStreetDoor : Door;
+                thoughtUntil = 0;
+                TraceLocation(destination.ToString());
                 player.flipX = true;
                 player.sprite = frames[0];
                 break;
@@ -107,22 +121,9 @@ public sealed class Exploration : MonoBehaviour
                 break;
         }
 
-        if (action != Interaction.Talk) player.transform.position = new Vector3(next, Floor, 0);
+        player.transform.position = new Vector3(next, Floor, 0);
         UpdateView();
     }
-
-#if DEVELOPMENT_BUILD || UNITY_EDITOR
-    void WaitOneBlock()
-    {
-        bool spent = state.TrySpendBlock();
-        int left = state.BlocksRemaining;
-        if (spent) Debug.Log($"OGG clock: {left}/{GameState.AvailableBlocks}");
-        else Debug.Log("OGG clock: blocked");
-        string remaining = left == 1 ? "One block left." : $"{left} blocks left.";
-        Think(left == 0 ? "July 2, 8 PM. I'm out of time."
-            : $"{remaining} July 2, 8 PM. That's the deadline.");
-    }
-#endif
 
     void Think(string text)
     {
@@ -141,7 +142,7 @@ public sealed class Exploration : MonoBehaviour
         view.transform.position = new Vector3(centre, 0, -10);
 
         bool near = At(x) == Interaction.Door;
-        hint.enabled = near && !dialogue.IsOpen;
+        hint.enabled = near && !dialogue.IsOpen && !inBar;
         hint.sprite = outdoors ? enter : exit;
         float room = Mathf.Max(0, view.orthographicSize * view.aspect - hint.bounds.extents.x - 0.3f);
         hint.transform.position = new Vector3(Mathf.Clamp(Door, centre - room, centre + room), 1.1f, 0);
@@ -151,12 +152,9 @@ public sealed class Exploration : MonoBehaviour
     {
         if (dialogue == null) return;
         Interaction action = At(player.transform.position.x);
-        string prompt = action == Interaction.Talk ? "E  TALK · FREE"
+        string prompt = action == Interaction.BarDoor ? "E  ENTER BAR · FREE"
+            : action == Interaction.Door && inBar ? "E  EXIT · FREE"
             : action == Interaction.Wait ? "E  LOOK · FREE" : null;
-#if DEVELOPMENT_BUILD || UNITY_EDITOR
-        if (!outdoors && action == Interaction.Wait)
-            prompt += state.BlocksRemaining > 0 ? "     R  WAIT · 1 block" : "     No blocks left";
-#endif
         dialogue.Draw(prompt, Time.unscaledTime < thoughtUntil ? thought : null);
     }
 

@@ -158,3 +158,16 @@ como substituída, apontando pra nova.
 - **2026-12-23** — Regra de Gabriel: a cada passo definido,
   consultar agentes; crítico/player é prioridade (público-alvo).
   Respostas em cards, um por agente.
+- **2026-12-23** — Gabriel confirmou para o M1 a escuta opcional
+  gratuita e a investigação separada de 1 bloco. Visitas 1 e 3 abrem
+  janelas com falas distintas. O rastro no bar confirma as provas
+  mesmo após perder a escuta. O slice usa 1 bloco por compromisso
+  confirmado, preservando os custos totais do mapa da V1.
+- **2026-12-23** — M1 aprovado por Gabriel. Abertura gratuita com
+  MAN e retrato do falante, bar provisório, consequências a partir
+  de flags e dados de diálogo marcados como placeholder. Estado
+  versionado persistido no navegador após mudanças. A ação genérica R
+  saiu da experiência. A investigação e a rota avançam os blocos. A
+  manhã seguinte na rota de ausência é uma passagem narrativa no
+  fim do slice. Arquivos: `game/Assets/ProjectOGG/{Resources,Scripts}`,
+  `game/Assets/Editor/GameStateCheck.cs`, `README.md` e `docs/CHECKPOINTS.md`.

@@ -59,3 +59,11 @@
 - **Validações** — Aprovação visual da prancha. Zero builds, pois os assets do Unity não mudaram.
 - **Pendências** — Validar leitura das silhuetas e retratos na escala do jogo quando forem adaptados.
 - **Próxima ação** — Retomar M1 pelo checkpoint M0.4. Usar a prancha ao preparar os sprites.
+
+## M1 · 2026-12-23
+- **Objetivo** — Comparar ganho e pressão após as duas rotas no bar.
+- **Progresso** — Pull concluído em 7a93e10 e escolha de custo aprovada por Gabriel. Uma build WebGL concluída, ZIP com index.html na raiz e MP4 separado de 55 s.
+- **Alterações** — Abertura, bar, dados placeholder, janelas opcionais, flags, rotas e save versionado.
+- **Validações** — Estado, custo, flags e JSON passaram no editor. QA independente no Chromium: PASS contra-chantagem em 960×540 e ausência em 640×480, sem erros. Escuta manteve 8, investigação 8→7, decisão 7→6. Segunda visita sem escuta, terceira com variante. Outra rota completada sem ouvir. Recarga preservou rota e conhecimento. Cancelar, sair, retornar e reler a consequência foram gratuitos. Unity revisou persistência e atomicidade. Crítico confirmou a diferença visual das rotas e apontou texto pequeno e identificação fraca do narrador em 640 px. Contagem de tokens indisponível.
+- **Pendências** — Aceite humano (2 de 3 em 30 s) e teste publicado pelo Merlin. Melhorar a leitura em 640 px ao revisar os placeholders.
+- **Próxima ação** — Gabriel repassa o ZIP ao Merlin. Retomar com o resultado do slice e as prioridades do próximo marco.

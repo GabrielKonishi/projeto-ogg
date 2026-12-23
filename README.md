@@ -71,10 +71,11 @@ _(preencher após o protótipo: link do itch.io, controles, GIF)_
 
 Consulte [o checkpoint](docs/CHECKPOINTS.md) e [as decisões](docs/DECISOES.md).
 Abra `game/` no Unity 6000.7.1f1 com WebGL Build Support e selecione
-`Assets/ProjectOGG/Scenes/Boot.unity`. Use A/D ou as setas para caminhar e E perto da
-porta para entrar ou sair. Dentro da igreja, E também abre a conversa
-quando aparecer TALK. Use 1 para perguntar, 2 para sair ou Esc para
-fechar a conversa. Essas ações são gratuitas.
+`Assets/ProjectOGG/Scenes/Boot.unity`. Use E para avançar a abertura.
+Depois, caminhe com A/D ou as setas. Use E para entrar ou sair pelas
+portas indicadas. Na rua, procure a fachada BETTING. No bar, as
+ações e os custos aparecem no painel. Use Esc para cancelar a
+confirmação de uma rota.
 
 Para compilar a versão de desenvolvimento, feche o projeto no Editor e
 execute na raiz do repositório com `UNITY` apontando para o executável do Editor.
@@ -84,4 +85,7 @@ execute na raiz do repositório com `UNITY` apontando para o executável do Edit
 python3 -m http.server 8000 --bind 127.0.0.1 --directory game/Builds/WebGL
 ```
 
-Abra `http://127.0.0.1:8000` e clique no jogo. Confira que E longe da porta não troca o cenário. Caminhe até a porta à direita, segure E e confirme uma única saída. Siga à esquerda até HOME e volte até CHURCH. Aperte E novamente para retornar. A câmera acompanha a rua e fica fixa dentro da igreja.
+Abra `http://127.0.0.1:8000` e clique no jogo. O slice guarda
+o progresso no armazenamento local do navegador. Para comparar a
+outra rota, abra a build em um contexto sem o save anterior, como
+uma nova sessão de navegação privada.
