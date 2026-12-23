@@ -77,6 +77,20 @@ Este documento é autossuficiente: não depende de nenhuma conversa anterior.
     validações, pendências e próxima ação. Preserve o histórico no Git,
     sem dados sensíveis. Inclua o checkpoint no commit da tarefa.
 
+12. **Uso de tokens** (Gabriel, 2026-12-23).
+    - Retome pelo checkpoint e pelo diff. Leia os trechos relevantes e
+      consulte especialistas com perguntas delimitadas.
+    - Guarde logs de execução em arquivo fora do Git. Traga ao contexto
+      o resumo, o código de saída e o primeiro erro relevante com contexto.
+      Leia mais quando o diagnóstico exigir.
+    - Reaproveite o build WebGL validado se código, assets e configurações
+      que afetam a execução continuarem iguais. Após corrigir, repita primeiro
+      o teste que falhou. Ao fechar um marco jogável, valide no navegador
+      o percurso afetado de ponta a ponta.
+    - Registre no checkpoint quantos builds rodaram e por quê. Anote
+      tokens por etapa se a contagem estiver disponível. Use o painel de
+      uso do Codex para acompanhar a cota do plano.
+
 ## Convenções técnicas
 
 - Engine: Unity LTS (Unity Hub), C#. Builds: WebGL (itch.io) e Windows.

@@ -63,3 +63,8 @@ como substituída, apontando pra nova.
   original com uma pose parada e 16 de caminhada. Arquivos em
   `game/Assets/ProjectOGG/{Art,Scenes/Boot.unity,Scripts/Exploration.cs}`
   e respectivos metadados, `README.md` e `docs/CHECKPOINTS.md`.
+- **2026-12-23** — Gabriel aprovou as regras de controle de tokens.
+  O protocolo limita leituras e logs ao necessário, reaproveita builds
+  válidos e prioriza testes afetados. O checkpoint registra builds e
+  contagens de tokens disponíveis. Arquivos: `AGENTS.md` e
+  `docs/CHECKPOINTS.md`.

@@ -15,3 +15,12 @@
 - **Validações** — Importação com código 0, referências do cenário e 17 poses conferidas. WebGL com código 0. Chromium 960×600 sem erros, E distante ignorado, E mantido com uma saída, caminhada até HOME e retorno à igreja. MP4 H.264 decodificado e conferido.
 - **Pendências** — Arte provisória, demais fachadas sem interação. Outras resoluções e áudio sem teste.
 - **Próxima ação** — Após revisão de Gabriel, M0.3 com interações e diálogo condicional.
+
+## Controle de tokens · 2026-12-23
+- **Objetivo** — Aplicar o protocolo aprovado e sincronizar o projeto com o GitHub.
+- **Progresso** — Regras incorporadas ao protocolo do repositório.
+- **Alterações** — `AGENTS.md`, `docs/DECISOES.md` e este checkpoint.
+- **Validações** — Diff revisado. Zero builds, pois os arquivos do jogo
+  permanecem iguais ao M0.2 validado. Contagem de tokens por etapa indisponível.
+- **Pendências** — Conferir o commit no GitHub após o push.
+- **Próxima ação** — Retomar M0.3 pelo checkpoint do M0.2.
