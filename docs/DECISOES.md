@@ -117,3 +117,7 @@ como substituída, apontando pra nova.
   por dívida ilegal/sem prova. Diálogo curto, banal, sem negociação.
 - **2026-12-23** — Nomes aprovados por Gabriel: protagonista
   **Adam Doyle**, apostador **Frank Moretti**.
+- **2026-12-23** — Abertura (Gabriel): diálogo Adam/Frank com rosto
+  de quem fala; pensamento entre asteriscos; Frank fala e vai
+  embora, só então jogador pode se mover. Codex criando concept
+  dos personagens.
