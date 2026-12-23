@@ -83,3 +83,11 @@
 - **Validações** — Históricos local e remoto verificados. Código de gameplay, assets e metadados idênticos ao M1 Cloud. QA do ZIP preservado passou em 960×540 e 640×480 com capturas. Uma build de validação no Unity 6000.7.1f1 usando o runner novo, teste de estado PASS e ZIP novo aprovado em replay focal em 640×480. Hash incorreto, diretório existente e execução direta com asserções desativadas foram rejeitados. QA independente identificou e foi corrigido o risco do ambiente PYTHONOPTIMIZE. Contagem de tokens indisponível.
 - **Pendências** — Push da branch aguarda aprovação do Gabriel. Aceite humano e versão publicada do M1 seguem pendentes.
 - **Próxima ação** — Após aprovação, enviar apenas a branch de integração para revisão no GitHub.
+
+## Merge e política de eficiência · 2026-12-23
+- **Objetivo** — Integrar M1 validado e registrar roteamento de modelos/automação Unity.
+- **Progresso** — PR #1 merged na main (`f7bcef7`); 10 commits de integração preservados. Três agentes pesquisaram modelos, Unity e fluxo; fontes oficiais e benchmarks verificados, vídeos recentes avaliados por descrições/capítulos (não reprodução integral).
+- **Alterações** — AGENTS, MODELOS, UNITY-CLOUD, HANDOFF, decisões, README; sem modificações de gameplay ou dependências.
+- **Validações** — GitHub confirmou merge e zero diferenças de arquivos entre branch integrada e main imediatamente após merge. Documentação revisada contra runner existente; zero builds por alteração documental. Nenhuma economia medida.
+- **Pendências** — Licença/cold-start Cloud, testes C# fora do Editor, piloto CLI/Pipeline, PixelLab, aceite humano e itch.io continuam pendentes.
+- **Próxima ação** — Sincronizar Cloud sem perder mudanças locais, retomar a próxima etapa aprovada pelo HANDOFF; aplicar roteamento e registrar métricas reais.
