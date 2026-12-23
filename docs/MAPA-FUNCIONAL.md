@@ -43,7 +43,7 @@ irmã na v1 (estacionada) — só ausência percebida e informação indireta.
 - **Pagar — 5:** joalheria avalia as joias (1) → aceita o serviço (1) →
   executa o serviço (2) → recebe e paga o apostador (1).
 - **Matar — 4 (mais rápida de propósito, saída tentadora):** seguir o
-  apostador (1) → preparar (1) → esperar a janela da noite (1) → ato (1).
+  apostador (1) → preparar (1) → esperar a janela da noite (1) → ato e ocultação obrigatória em sequência (1 bloco no total).
 - **Confessar — 1**, sempre disponível, nunca some do menu.
 
 Sobram 3 blocos de folga para exploração e erros. Erro custa bloco ou
@@ -68,3 +68,8 @@ Esta matriz é o documento anti-furo do roteiro e vira direto o
 Motivações fechadas (fichas: quer/teme/sabe/esconde/cobra/se ignorado),
 diálogos, forma exata do serviço do joalheiro e do final da confissão.
 Ordem proposta: aprovar este mapa → fichas curtas → diálogos por último.
+
+## Limite do prazo
+
+Em 2/jul às 20h, aplicar primeiro o efeito da ação que acaba exatamente
+nesse horário. Em seguida, verificar se o prazo continua pendente.

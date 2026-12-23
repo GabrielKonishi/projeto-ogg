@@ -51,8 +51,8 @@ projeto-ogg/
 │   ├── BACKEND-TRACK.md ← trilha paralela de backend (diferencial)
 │   └── DEBATE-CRIME-E-CASTIGO.md ← debate literário/design/mercado
 ├── concept-art/         ← imagens de referência (clima, mapa, escala)
-├── game/                ← projeto Unity (criado no setup, após formatar o PC)
-└── backend/             ← API de escolhas/finais (trilha paralela, fase 2)
+├── game/                ← Unity 6000.7.1f1, URP 2D
+└── backend/             ← intenção da API pós-publicação
 ```
 
 ## Como jogar
@@ -66,3 +66,19 @@ _(preencher após o protótipo: link do itch.io, controles, GIF)_
 - Camada backend própria: registro de escolhas/finais com API,
   validação e testes
 - Processo: escopo travado, commits pequenos, devlog e postmortem
+
+## Retomar o desenvolvimento
+
+Consulte [o checkpoint](docs/CHECKPOINTS.md) e [as decisões](docs/DECISOES.md).
+Abra `game/` no Unity 6000.7.1f1 com WebGL Build Support e selecione
+`Assets/ProjectOGG/Scenes/Boot.unity`. A cena da igreja é provisória.
+
+Para compilar a versão de desenvolvimento, feche o projeto no Editor e
+execute na raiz do repositório com `UNITY` apontando para o executável do Editor.
+
+```sh
+"$UNITY" -batchmode -nographics -quit -projectPath "$PWD/game" -buildTarget WebGL -executeMethod WebBuild.Run -logFile -
+python3 -m http.server 8000 --bind 127.0.0.1 --directory game/Builds/WebGL
+```
+
+Abra `http://127.0.0.1:8000` e confira a janela iluminada entre os bancos.

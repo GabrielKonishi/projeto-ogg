@@ -71,6 +71,12 @@ Este documento é autossuficiente: não depende de nenhuma conversa anterior.
    sessão. Regra nova vence hábito antigo; conflito = parar e perguntar
    ao Gabriel antes de codar.
 
+11. **Checkpoints** (Gabriel, 2026-12-23). Leia `docs/CHECKPOINTS.md` ao
+    retomar e confira o estado real. Atualize o arquivo após cada etapa
+    validada e antes de pausar. Registre objetivo, progresso, alterações,
+    validações, pendências e próxima ação. Preserve o histórico no Git,
+    sem dados sensíveis. Inclua o checkpoint no commit da tarefa.
+
 ## Convenções técnicas
 
 - Engine: Unity LTS (Unity Hub), C#. Builds: WebGL (itch.io) e Windows.

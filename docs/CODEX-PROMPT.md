@@ -14,10 +14,10 @@ em tarefas pequenas e verificáveis. docs/V1-TRAVADA.md foi TRAVADA por
 mim em 2026-12-23: ideia nova só entra substituindo algo da lista.
 
 Antes de escrever qualquer código:
-1. Leia AGENTS.md, README.md e docs/ deste repositório. Se algo conflitar
+1. Leia AGENTS.md, docs/CHECKPOINTS.md, README.md e docs/ deste repositório. Se algo conflitar
    com este prompt, pare e pergunte.
 2. Proponha e aguarde minha aprovação: estrutura do monorepo (game/,
-   backend/ só com README de intenção, docs/), Unity LTS com template
+   backend/ só com README de intenção, docs/), Unity 6000.7.1f1 com configuração
    2D (URP), esqueleto mínimo (cena de boot/UI, troca de cenas entre
    lugares, GameState serializável único, um diálogo de teste com
    escolhas e condições).

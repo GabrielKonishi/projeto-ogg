@@ -46,3 +46,13 @@ como substituída, apontando pra nova.
   validam se há regras novas (reler AGENTS.md + DECISOES.md); regra nova
   vence hábito antigo, conflito para e pergunta. Aprovado por Gabriel.
   Arquivos: `AGENTS.md` (regra 10), `docs/CODEX-PROMPT.md`.
+- **2026-12-23** — Gabriel aprovou M0.1 e o fluxo em etapas para validar
+  cedo o jogo no navegador. Base Unity 6000.7.1f1 com URP 2D, igreja
+  provisória, build de desenvolvimento e backend apenas documentado.
+  Arquivos em `game/`, `backend/README.md`, `.gitignore` e `README.md`.
+- **2026-12-23** — Gabriel aprovou a ocultação dentro do quarto bloco e a
+  resolução da ação concluída às 20h antes de conferir o prazo. Evita
+  cobrar um bloco extra ou perder a última ação. Ver `docs/MAPA-FUNCIONAL.md`.
+- **2026-12-23** — Gabriel pediu checkpoints persistentes para retomar sem
+  repetir etapas. Fluxo e contexto em `AGENTS.md`, `docs/CODEX-PROMPT.md`,
+  `docs/ROADMAP.md` e `docs/CHECKPOINTS.md`.

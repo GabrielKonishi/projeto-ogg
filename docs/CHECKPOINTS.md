@@ -1,0 +1,9 @@
+# Retomada do Projeto OGG
+
+## M0.1 · 2026-12-23
+- **Objetivo** — Validar a base Unity 2D URP no navegador.
+- **Progresso** — M0.1 concluído na nuvem. Cena estática, ainda sem controles.
+- **Alterações** — Projeto em `game/`, intenção em `backend/`, regras e fluxo nos documentos.
+- **Validações** — Unity 6000.7.1f1, importação com código 0, Boot habilitada e URP 17.7.0 ligado ao Renderer2D. Build WebGL Development com código 0. Chromium 960×600 sem erros. RGB da janela (255,205,131), moldura (37,51,63) e banco (16,25,33).
+- **Pendências** — Áudio e PC local sem teste. O gerenciador de pacotes relatou erros de certificado na importação, mas resolveu as dependências.
+- **Próxima ação** — M0.2 após revisão de Gabriel. Planejar movimento, câmera e passagem entre igreja e rua. Caminhar não gasta blocos.
