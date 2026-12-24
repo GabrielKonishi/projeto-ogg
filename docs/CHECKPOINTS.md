@@ -129,6 +129,6 @@
 - **Objetivo** — Consolidar pilares e validar a igreja em duas resoluções.
 - **Progresso** — Partida de 96d7ec4. Blockout em camadas implementado.
 - **Alterações** — PNGs provisórios e ordenação visual. Nenhuma mudança em save, pistas, diálogos ou progressão psicológica.
-- **Validações** — Diff e metadados conferidos. Build e QA em preparação.
+- **Validações** — Primeira build passou no teste de estado do Editor. A pose precisou de correção de orientação antes das capturas.
 - **Pendências** — Capturas, regressão e avaliação do Gabriel.
 - **Próxima ação** — Validar o ZIP e registrar o resultado.

@@ -277,3 +277,6 @@ como substituída, apontando pra nova.
   Adam e Frank em bancos consecutivos e piso contínuo. Entrada e saída
   gratuitas. Save, evidência e falas mantidos. Arquivos: Exploration,
   Resources/MercyChurch, DIRECAO-VISUAL, ASSETS e CHECKPOINTS.
+- **2026-12-24** — Ajustado o espelhamento da pose provisória de Adam
+  para que os dois personagens olhem para o altar. Movimento, diálogos
+  e câmera mantidos. Arquivo: Resources/MercyChurch/AdamSeated.png.
