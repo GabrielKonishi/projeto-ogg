@@ -154,3 +154,11 @@
 - **Validações** — Registro oficial acessível. Batch inicial encerrou com código 198, licença inválida/indisponível, em 4,154 s. CLI status retornou 12, sem Editor. Nenhuma operação de cena concluída, nenhuma build ou recompilação medida. Hash do ZIP Mercy revalidado. Sem métricas Codex de tokens ou créditos.
 - **Pendências** — Reativação da licença, comparação batch agrupado e fracionado vs. Pipeline quente, estabilidade e eventual aceitação. Meta de 30% sem medição.
 - **Próxima ação** — Com licença ativa, rodar o controle no worktree com o manifesto de base; depois reaplicar o pin já validado e medir CLI até a verificação da cena reaberta. Seguir UNITY-CLOUD.
+
+## Retorno do Unity Hub bloqueado no Cloud
+- **Objetivo** — Concluir o login do Hub e liberar a validação da licença.
+- **Progresso** — Hub e segundo perfil Chromium reabertos após resolver bloqueios antigos. O HTTPS do login chegou ao retorno `unityhub://`; o Hub permaneceu em Signing in.
+- **Alterações** — Retomada documentada. Política do navegador e instalações intactas.
+- **Validações** — Handler Linux registrado para o Hub, política visível aos dois Chromium bloqueia por padrão e não inclui `unityhub://`. Cloud com rede irrestrita. Sem teste bem-sucedido de licença ou build.
+- **Pendências** — Alteração da política por administrador. A sessão não oferece canal para enviar a solicitação ou aplicar esse tipo de exceção.
+- **Próxima ação** — Solicitar a exceção do protocolo, iniciar login novo após a aprovação e validar a licença pelo Editor no worktree do piloto.

@@ -293,3 +293,7 @@ como substituída, apontando pra nova.
   comunicações com o Editor ativo e comparação com batchmode. Runner
   WebGL e regressões seguem como referência. Integração da dependência
   à main aguarda resultado e aprovação.
+
+- **Retorno do Unity Hub no Cloud** — Gabriel autorizou solicitar uma
+  exceção específica para `unityhub://` na política gerenciada do navegador.
+  Manter as demais regras. A solicitação depende de um canal administrativo.

@@ -37,8 +37,10 @@
 
 - **Piloto Unity CLI/Pipeline** — Autorizado e isolado na branch local
   `pilot/unity-pipeline`. Pacote 1.2.0 declarado, Editor bloqueado pela
-  licença. Retomar pelo protocolo em [UNITY-CLOUD.md](UNITY-CLOUD.md)
-  quando a licença estiver ativa; integração à main depende de aprovação.
+  licença. Hub abre, mas o retorno `unityhub://` é barrado pela política
+  do navegador Cloud. A exceção depende da administração do ambiente.
+  Retomar pelo protocolo em [UNITY-CLOUD.md](UNITY-CLOUD.md) depois de
+  validar a licença. Integração à main depende de aprovação.
 
 - **Pipeline de produção** — seguir [PIPELINE-PRODUCAO.md](PIPELINE-PRODUCAO.md) nas tarefas autorizadas de cena/arte/áudio e NPCs; prática aprovada, não novo escopo ou instalação. Sem alteração no runtime.
 
