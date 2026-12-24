@@ -127,8 +127,8 @@
 
 ## Blockout Mercy — igreja · 2026-12-24
 - **Objetivo** — Consolidar pilares e validar a igreja em duas resoluções.
-- **Progresso** — Partida de 96d7ec4. Blockout em camadas implementado.
+- **Progresso** — Partida de 96d7ec4. Blockout em camadas validado tecnicamente na build de 49c1fbb.
 - **Alterações** — PNGs provisórios e ordenação visual. Nenhuma mudança em save, pistas, diálogos ou progressão psicológica.
-- **Validações** — Primeira build passou no teste de estado do Editor. A pose precisou de correção de orientação antes das capturas.
-- **Pendências** — Capturas, regressão e avaliação do Gabriel.
-- **Próxima ação** — Validar o ZIP e registrar o resultado.
+- **Validações** — Duas builds via runner. A segunda corrigiu a orientação da pose sentada. SHA-256 do ZIP final: ea603d66432e0e255e9752d1d239c66ae648ad1ffcd897409df766c323c09394. Editor passou o teste de estado do M1. QA independente no Chromium passou em 960×540 e 640×480: abertura, movimento bloqueado, clamps, E mantido, retorno, pensamento único e saldo 8/8, sem erros. Revisão Unity verificou ordem/visibilidade das camadas. Crítico confirmou composição e legibilidade e apontou contraste baixo do casaco sentado em 640 px e diferença de cor ao levantar. Arte/falas/save do M1 preservados; o replay do bar completo não foi repetido. Créditos indisponíveis.
+- **Pendências** — Avaliação visual do Gabriel. Capturas e regressão no Cloud sob `/workspace/scratch/mercy-church`. Contraste e continuidade da pose ficam para a próxima revisão visual.
+- **Próxima ação** — Revisar capturas e definir o próximo recorte autorizado. Pista substituta, calendário, falas e progressão permanecem pendentes.
