@@ -10,7 +10,7 @@ public static class OggPilotProbe
 {
     const string Folder = "Assets/__OggPipelinePilot";
     const string ScenePath = Folder + "/Probe.unity";
-    const string SpritePath = "Assets/ProjectOGG/Resources/MercyChurch/AdamSeated.png";
+    const string SpritePath = "Assets/ProjectOGG/Art/Walk/00.png";
 
     public static void Batch()
     {
@@ -33,7 +33,8 @@ public static class OggPilotProbe
         var before = EditorSceneManager.OpenScene("Assets/ProjectOGG/Scenes/Boot.unity");
         int originalRootCount = before.rootCount;
         var sprite = AssetDatabase.LoadAllAssetsAtPath(SpritePath).OfType<Sprite>().FirstOrDefault();
-        Require(sprite != null && originalRootCount > 0, "Boot hierarchy or sprite unavailable");
+        Require(originalRootCount > 0, "Boot scene has no roots");
+        Require(sprite != null, "Probe sprite is unavailable: " + SpritePath);
         var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         if (!AssetDatabase.IsValidFolder(Folder))
             AssetDatabase.CreateFolder("Assets", "__OggPipelinePilot");

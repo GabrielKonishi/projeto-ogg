@@ -36,11 +36,11 @@
   auditoria aguarda autorização.
 
 - **Piloto Unity CLI/Pipeline** — Branch local `pilot/unity-pipeline`.
-  Pacote 1.2.0 declarado; Editor bloqueado pela licença. KWallet ativo no
-  Cloud; Gabriel criou e desbloqueou o cofre padrão. A CLI ainda falha
-  no check de armazenamento e o abridor do desktop não abriu o OAuth. Sonda versionada para Cloud e Windows.
-  Retomar pela [validação de licença e medição](UNITY-CLOUD.md) em um
-  ambiente licenciado. Integração à main depende de aprovação.
+  CLI no terminal gráfico reconhece licença ativa e iniciou o Editor
+  batchmode; shell de automação continua com licença inativa. A conta da
+  CLI continua desconectada e o cofre padrão não está visível ao terminal
+  gráfico. Sonda em [UNITY-CLOUD.md](UNITY-CLOUD.md).
+  Integração à main depende do benchmark e da aprovação.
 
 - **Pipeline de produção** — seguir [PIPELINE-PRODUCAO.md](PIPELINE-PRODUCAO.md) nas tarefas autorizadas de cena/arte/áudio e NPCs; prática aprovada, não novo escopo ou instalação. Sem alteração no runtime.
 

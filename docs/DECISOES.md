@@ -310,3 +310,8 @@ como substituída, apontando pra nova.
 - **Cofre padrão do Cloud** — Gabriel concluiu a criação pelo KWallet.
   OAuth oficial e ativação seguem separados; armazenamento inseguro não foi
   habilitado.
+
+- **Contexto licenciado do piloto** — O terminal gráfico do Cloud é o
+  contexto validado para iniciar o Editor nesta instância. Conferir licença
+  separadamente em cada contexto e usar um sprite já importado na sonda,
+  preservando assets e metadados do jogo.

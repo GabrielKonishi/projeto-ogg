@@ -186,3 +186,11 @@
 - **Validações** — O processo iniciou o OAuth da Unity por HTTPS, mas o abridor do desktop não mostrou a página de autenticação. Licença e benchmark seguem sem validação.
 - **Pendências** — Confirmar integração CLI/cofre e resolver abertura do OAuth no desktop.
 - **Próxima ação** — Diagnosticar o abridor do navegador no contexto da sessão gráfica e revalidar a licença antes de abrir o Editor.
+
+## Diagnóstico por sessão e primeira execução real
+- **Objetivo** — Distinguir o bloqueio de login da licença efetivamente usada pelo Editor.
+- **Progresso** — Shell de automação retorna `LICENSE_NOT_ACTIVE` (4). Terminal gráfico retorna licença ativa (0), mesmo com `auth status` desconectado. O cofre padrão não aparece nessa sessão; outro barramento mostrou o cofre desbloqueado.
+- **Alterações** — Corrigida apenas a sonda: o primeiro teste chegou ao método C# e falhou porque o PNG do blockout é importado como textura. A sonda agora referencia um sprite já importado e identifica falhas de hierarquia e sprite separadamente.
+- **Validações** — Batch agrupado no worktree descartável a partir de `eff9e7b`: saída 0, seed/edit/verify passaram, 25,868 s e uma inicialização medida. Cena reaberta com hierarquia, referência, transform, ordenação e Light2D corretos. Site público da Unity abriu pelo desktop; abertura automática do OAuth continua sem confirmação. Nenhuma build WebGL. Código do jogo, assets e runner preservados.
+- **Pendências** — Medir as amostras comparáveis, batch dividido e Pipeline ativo. Estabilidade da licença entre contextos e persistência em instância nova são desconhecidas. Economia de tokens não medida.
+- **Próxima ação** — Retomar as medições no terminal gráfico após `unity license status`, usando a sonda corrigida. Não repetir login para obter a licença enquanto esse contexto seguir ativo.

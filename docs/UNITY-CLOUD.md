@@ -50,17 +50,17 @@ A [Unity recomenda comandos diretos](https://docs.unity.com/en-us/unity-cli/repl
 - Referência `4a55dbf`, branch `pilot/unity-pipeline`. Usar Unity CLI 1.0.1,
   Editor 6000.7.1f1 e WebGL Build Support. Pipeline 1.2.0 fixado só no
   manifesto experimental; resolução do lock e funcionamento pendentes.
-- Pré-aquecimento anterior: código 198 em 4,154 s por falta de licença.
-  Esse tempo mede a falha de ativação, sem operação de cena. No Cloud,
-  `unity license status` confirmou licença inativa (4) e `unity auth status`
-  confirmou CLI desconectada (3 com acesso normal ao perfil).
-- Para ativar via CLI, primeiro `unity doctor` deve encontrar armazenamento
-  seguro. O KWallet existente foi ativado e passou a oferecer Secret Service,
-  e Gabriel criou e desbloqueou o cofre padrão. A CLI ainda falha no check
-  `credential-store`; a tentativa de abrir OAuth pelo desktop não chegou
-  a uma janela de login. O Hub também está
-  bloqueado no retorno `unityhub://` da política gerenciada. Nenhuma credencial
-  deve ser incluída no setup, no snapshot ou no Git.
+- O shell de automação ainda retorna licença inativa (4), mas o terminal
+  gráfico do mesmo Cloud retorna licença ativa (0) e consegue executar o
+  Editor até o método C#. Executar a sonda nesse terminal, usando a mesma
+  sessão que passou `unity license status`. Tratar sincronização da licença
+  entre contextos e persistência em outra instância como pendências.
+- A conta da CLI continua desconectada no terminal gráfico. O KWallet
+  respondeu com cofre padrão desbloqueado em outro contexto de diagnóstico,
+  mas o terminal gráfico não vê o alias. Um URL HTTPS público da Unity
+  abriu pelo mesmo desktop; o lançamento automático do OAuth segue
+  pendente. O Hub também fica aguardando o retorno `unityhub://`.
+  Nenhuma credencial deve ser incluída no setup, no snapshot ou no Git.
 - Em uma máquina com armazenamento seguro disponível, executar
   `unity auth login` e concluir o OAuth no navegador. Conferir `unity auth status`.
   Se usar Unity Personal, estando elegível e de acordo com os termos, Gabriel
