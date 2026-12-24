@@ -1,4 +1,4 @@
-# Retomada atual do Projeto OGG
+# Retomada atual do Projeto Mercy
 
 - **Base jogável** — M1 revisado, commit `3cf2fb3`. QA anterior passou nas
   duas rotas. Aceite humano de 2 de 3 jogadores em 30 s e teste publicado
@@ -10,7 +10,18 @@
   `448867428e97e728ac4b963bf63b7d8b0fbd0b0c0a5c9cca61dc8d4e1bd9df03`.
   A versão hospedada no itch.io ainda precisa ser confirmada.
 - **Integração** — PR #1 merged na main em `f7bcef7`; conteúdo da branch integrada conferido sem diferenças. Sincronizar o checkout Cloud preservando mudanças locais.
-- **Próximo passo** — Retomar pela main, seguir [MODELOS.md](MODELOS.md) e [UNITY-CLOUD.md](UNITY-CLOUD.md) sob demanda. Itens 1–2 integrados; item 3 (testes C# puros), piloto oficial da CLI/Pipeline e PixelLab ficam pendentes de autorização; não bloqueiam o roadmap. Verificar ZIP/itch.io e aceite humano conforme backlog.
+- **Direção Mercy** — Misericórdia como tema central. Adam e Frank
+  têm associações aprovadas e Padre Gustav e dono do bar são contrapontos.
+  Câmera 2D lateral, composição e profundidade em camadas. Igreja gratuita,
+  reflexão condicionada, bloquinho de fatos e confissão distinta. Ver
+  [CONCEPT.md](CONCEPT.md) e [DIRECAO-VISUAL.md](DIRECAO-VISUAL.md).
+- **Próximo passo proposto** — Aprovar o blockout da igreja na cena
+  existente antes da implementação. A [proposta de slice](SLICE-MERCY.md)
+  separa esse recorte da investigação, reflexão e confissão.
+  As demais associações, a pista substituta, o diálogo literal e a
+  data exata continuam em aberto. O runtime do M1 continua preservado.
+  Ver [MODELOS.md](MODELOS.md) e [UNITY-CLOUD.md](UNITY-CLOUD.md).
+  Item 3 da auditoria, CLI/Pipeline e PixelLab aguardam autorização.
 
 - **Visual da igreja** — referência conceitual aprovada em
   [DIRECAO-VISUAL.md](DIRECAO-VISUAL.md). Frank atrás de Adam em bancos

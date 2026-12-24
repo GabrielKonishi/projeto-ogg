@@ -10,7 +10,23 @@
 > medidor de culpa. Setup do zero: o PC do Gabriel será formatado.
 > Seções antigas abaixo são histórico; valem as seções "APROVADO".
 
-## Direção aprovada
+## Direção atual aprovada — Projeto Mercy (2026-12-24)
+
+Misericórdia é o tema central. A culpa continua relevante para as
+consequências e o discernimento dentro do escopo aprovado. Os sete
+pecados capitais orientam as motivações sem exigir representação literal.
+Adam expressa orgulho. Frank expressa luxúria pela busca de prazer
+através dos jogos. Padre Gustav e o dono do bar são contrapontos morais.
+As demais associações e personagens seguem em definição. O nome Mercy
+identifica esta direção na documentação. O repositório e o runtime
+continuam com seus identificadores existentes.
+
+Visitar a igreja é gratuito. Reflexões dependem das pistas descobertas
+e do discernimento do jogador. O bloquinho registra fatos descobertos.
+Reflexão e confissão são ações distintas. Evitar pistas repetitivas e
+interfaces desnecessárias. Ver [V1-TRAVADA.md](V1-TRAVADA.md) para o recorte.
+
+## Direção aprovada — base histórica
 
 - **Não é jogo de ação:** sem dash, sem arena. O "Desvia!" anterior foi
   descartado pelo Gabriel (passivo demais; dash não cria peso).

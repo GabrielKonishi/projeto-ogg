@@ -2,6 +2,12 @@
 
 Regra: ninguém mau por natureza; três homens comuns negociando medo/dívida/vergonha.
 
+## Chave temática aprovada — Mercy
+Adam Doyle expressa orgulho. Frank Moretti expressa luxúria na busca
+de prazer através dos jogos. As associações orientam motivações.
+Padre Gustav e o dono do bar são contrapontos morais. Funções em cena,
+falas e demais associações continuam em definição.
+
 ## Protagonista (~35, ex-estoquista, bicos, dívidas)
 Conhecia vítima de vista do café, sabia das joias. Roubo planejado covarde;
 ela reconheceu/reagiu, pânico, matou pra não ser identificado — não ódio.

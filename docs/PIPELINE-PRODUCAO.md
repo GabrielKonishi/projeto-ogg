@@ -43,6 +43,19 @@ história nova. Escopo travado e aceite por etapa continuam em vigor.
   ou adiar. Novas instalações, MCPs e gastos continuam sujeitos a
   autorização específica; nenhuma migração de engine ou pipeline 3D.
 
+## Aplicação da direção Mercy
+- Planejar a composição e a leitura ambiental no blockout. Usar camadas,
+  iluminação, paralaxe e microanimação apenas no que reforça a cena.
+  Reaproveitar enquadramentos laterais, paleta e recursos existentes.
+- Apresentar uma pista útil por ponto de interação. Fontes alternativas
+  permanecem válidas quando evitam bloqueio. O bloquinho deve consolidar
+  o mesmo fato uma vez, sem repetir a exposição.
+- Separar fatos descobertos, reflexões dependentes de evidência e
+  discernimento e a opção de confessar. Priorizar a interface mínima
+  necessária. O modelo de interação ainda precisa de aceite.
+- Visitas à igreja têm custo zero. A confissão mantém o custo já aprovado
+  de um bloco até decisão explícita em contrário.
+
 ## Aceite mínimo
 - Blockout: entrada/interação/saída funcionam conforme a cena e custos existentes.
 - Imagem: 960×540 e 640×480, silhuetas e falante legíveis, sem clipping,

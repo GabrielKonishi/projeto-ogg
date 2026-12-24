@@ -240,3 +240,23 @@ como substituída, apontando pra nova.
   mudança de runtime ou escopo. Arquivos: AGENTS, FICHAS-PERSONAGENS,
   MAPA-FUNCIONAL, MAPA-NOS, MAPA-CONSEQUENCIAS, V1-TRAVADA,
   DIRECAO-VISUAL, HANDOFF, CHECKPOINTS.
+
+- **2026-12-24** — Gabriel aprovou a direção criativa de Mercy:
+  misericórdia como tema central, sete pecados como eixo de motivação
+  sem literalidade obrigatória, Adam ligado ao orgulho, Frank à luxúria
+  na busca de prazer pelos jogos. Padre Gustav e dono do bar como
+  contrapontos morais. Demais personagens e associações em definição.
+  A misericórdia substitui a culpa como tema central, preservando as
+  consequências do M1. Arquivos: CONCEPT, FICHAS-PERSONAGENS, HANDOFF.
+- **2026-12-24** — Gabriel aprovou câmera 2D lateral, composição
+  cinematográfica, cenários em camadas, iluminação, paralaxe,
+  microanimações e narrativa ambiental. Visitas à igreja gratuitas,
+  reflexões ligadas às pistas e ao discernimento do jogador, bloquinho
+  de fatos e confissão distinta. Evitar pistas repetitivas e interfaces
+  desnecessárias. Substitui “igreja só pra confessar” e o exemplo
+  de entrada paga na igreja. O custo vigente da confissão permanece.
+  Arquivos: DIRECAO-VISUAL, PIPELINE-PRODUCAO, MAPA-FUNCIONAL, V1-TRAVADA.
+- **2026-12-24** — Consolidação documental e diagnóstico solicitados
+  por Gabriel. SLICE-MERCY registra proposta e riscos, sem aprovar
+  implementação, ampliar a V1 ou mudar o runtime. ROADMAP, HANDOFF
+  e CHECKPOINTS registram a retomada.

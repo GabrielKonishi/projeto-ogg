@@ -115,3 +115,12 @@
 - **Validações** — Revisão narrativa e player/crítico simulada; prazo e 8 blocos mantidos; zero builds por alteração documental.
 - **Pendências** — Data exata, texto literal do diálogo, apresentação da recuperação das joias e revisão da contra-chantagem sem relógio, antes de implementar.
 - **Próxima ação** — Fechar calendário e roteiro com Gabriel, depois atualizar apenas tarefas aprovadas.
+
+## Consolidação documental de Mercy · 2026-12-24
+- **Objetivo** — Registrar a direção aprovada, diagnosticar a base técnica e propor um slice reduzido.
+- **Base** — `48dc29b`, atualizado por fast-forward. M1 revisado `3cf2fb3` permanece a referência jogável.
+- **Progresso** — Decisões consolidadas. Diagnóstico, divergências, recorte e critérios propostos em `SLICE-MERCY.md`.
+- **Alterações** — Somente documentação de conceito, fichas, direção visual, pipeline, mapa, V1, roadmap, handoff e registros.
+- **Validações** — Diff e links documentais conferidos. Código, assets, `.meta` e scripts idênticos à base. Zero builds. Sem troca de modelo ou ativação de Fast nesta execução. Créditos indisponíveis.
+- **Pendências** — Aprovação do recorte, pista que substitui o relógio, detalhes de reflexão/bloquinho/confissão, data e diálogo da abertura, e aceites humano e publicado do M1.
+- **Próxima ação** — Revisar a proposta de blockout lateral da igreja para aprovação de Gabriel.

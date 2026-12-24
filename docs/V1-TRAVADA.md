@@ -4,11 +4,15 @@
 1. Abertura na igreja: tenta confessar pela alma, não termina a frase;
    apostador cerca e impõe prazo 2/jul 20h. Cena fixa, sem mecânica religiosa.
 2. 8 blocos livres (manhã/tarde/noite), custo visível antes de confirmar.
-3. Cinco lugares: casa, bar, café, joalheria, igreja (igreja só pra confessar).
+3. Cinco lugares: casa, bar, café, joalheria e igreja. Visitar a
+   igreja é gratuito. Reflexão e confissão são distintas.
 4. Rotas: pagar (joias→joalheiro, um serviço), contra-chantagear (descoberta
    por pistas até o 2º bloco), matar (mais rápida), confessar (sempre, 1 bloco).
 5. Derrota por prazo; culpa sem barrinha (postura, frases, opções, consciência).
-6. Discernimento mínimo: aviso de suspeita da consciência que some com a culpa.
+6. Discernimento mínimo e pistas descobertas condicionam a reflexão.
+   O aviso de suspeita já previsto permanece. O bloquinho registra
+   fatos descobertos. Evitar pistas repetitivas e interfaces redundantes.
+   Formato e condições exatas aguardam desenho e aprovação.
 7. Mapa de consequências: apostador + joalheiro; solução fecha porta.
 8. Matar é processo, nunca prompt "deseja matar?": meio (onde buscar a
    arma) + oportunidade (rotina do alvo) + ocultar depois; cada fonte

@@ -21,5 +21,15 @@
   Verificar se pelo menos 2 de 3 jogadores identificam sem ajuda, em 30 s,
   o ganho imediato e o efeito na decisão seguinte.
 
+
+## Continuação proposta — Mercy
+
+O M1 técnico permanece como referência, com aceite humano e publicado
+pendentes. Antes de ampliar a produção, revisar a
+[proposta de slice](SLICE-MERCY.md): blockout lateral da igreja,
+deslocamento gratuito, uma descoberta no bar e uma reflexão condicional
+distinta da confissão. O blockout é o primeiro passo sugerido. Os passos
+seguintes dependem das decisões narrativas e da aprovação de Gabriel.
+
 Cada etapa tem aceite próprio, revisão técnica e QA. Registrar a retomada
 em [HANDOFF.md](HANDOFF.md) e os resultados no [histórico](CHECKPOINTS.md).

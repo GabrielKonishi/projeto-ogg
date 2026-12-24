@@ -32,7 +32,7 @@ Blocos livres: 30/jun manhã/tarde/noite, 1/jul manhã/tarde/noite,
 | Café | A ausência da vítima | Manhã/tarde | Ouvir conversa: apostador deve e foi visto discutindo (pista 1) |
 | Bar de apostas | Onde a dívida mora | Tarde/noite | Observar: recibo da dívida do apostador (pista 2); perguntar = risco de suspeita (discernimento avisa) |
 | Joalheria | Crime vira dinheiro | Manhã/tarde (fecha à noite) | Vender joias → joalheiro reconhece → um serviço, uma vez |
-| Igreja | Fugir da culpa | Qualquer | Confessar sempre disponível (1 bloco); não resolve o prazo, encerra/alivia |
+| Igreja | Visita gratuita, reflexão e confissão | Qualquer | Reflexão depende de pistas e discernimento. Confissão é uma ação distinta, sempre disponível (1 bloco); não resolve o prazo, encerra/alivia. |
 
 Regra: lugar que não muda uma decisão não existe. Café não tem arco da
 irmã na v1 (estacionada) — só ausência percebida e informação indireta.

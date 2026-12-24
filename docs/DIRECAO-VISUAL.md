@@ -6,13 +6,24 @@
 - Ninguém é vilão caricato: rostos neutros/cansados, ameaça falada baixo e banal.
 - Igreja fria, vazia e comum (não gótica). Cidade pequena com névoa.
 
+## Direção cinematográfica aprovada — Mercy
+- Câmera 2D lateral. Composição, cenários em camadas, iluminação, paralaxe,
+  microanimações e narrativa ambiental orientam a apresentação.
+- Preservar a leitura lateral e os enquadramentos fixos dos interiores.
+  A profundidade vem da organização dos planos e da iluminação.
+  Testar a paralaxe onde já há deslocamento lateral de câmera.
+- A imagem deve ajudar a ler o espaço e o estado da cena. Evitar que
+  efeitos escondam pistas, prompts ou contrastes de personagens.
+  Reaproveitar a escala e a paleta aprovadas.
+
 ## Formato de tela (o jogo real)
 - SEM cutscenes. Tudo no gráfico do jogo, câmera lateral fixa, sprites simples.
 - Diálogo estilo RPG clássico: rosto (retrato neutro) + texto em caixa compacta abaixo.
 - UI: data/período estilo Persona desgastado ("JUN 29 — NIGHT"), blocos de tempo
   cinza/preto no topo (NUNCA bloco vermelho = leria como medidor de culpa).
 - Prazo como pensamento/consciência, não HUD gritante.
-- Prompt junto à porta: "E — Enter · 1 block" (custo visível antes de confirmar).
+- Entrada da igreja: "E — Enter · FREE". Quando houver ação com
+  custo, indicar o bloco na própria ação antes de confirmar.
 
 ## Escala/dimensão (régua única)
 - Personagem ~30% da altura da tela, MESMA altura nas três cenas (igreja/rua/joalheria).
@@ -81,7 +92,7 @@
 - Screenshot rua aprovada como SENSAÇÃO ideal (Gabriel 2026-12-22): clima/escala
   são a meta; acabamento real no Unity será mais simples.
 - IDIOMA IN-GAME: inglês (Gabriel 2026-12-23) — placas, UI, diálogos, prompts.
-  Ex.: HOME / CAFÉ / BETTING / JEWELLERY / CHURCH; "E — Enter · 1 block".
+  Ex.: HOME / CAFÉ / BETTING / JEWELLERY / CHURCH; "E — Enter · FREE" na igreja.
   Documentos de trabalho seguem em pt-BR.
 - MAPA V1 FECHADO (Gabriel 2026-12-23): rua horizontal lateral + interiores
   em cenas fixas (E na porta). Contínua sem corte = evolução pós-v1.
