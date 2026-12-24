@@ -202,3 +202,11 @@
 - **Validações** — Mesma hierarquia, posição, sprite e Light2D após reabrir. Mesmo PID nas três amostras CLI, servidor apenas em loopback e encerramento limpo. Ganho de tempo de 92,31% com Editor ativo comparado ao batch agrupado, excluindo a primeira abertura. Sem build WebGL ou medição de tokens.
 - **Pendências** — Reabertura com cache, impacto da alteração automática em URP, regressão WebGL e aprovação de adoção. Licença testada no terminal gráfico, não em instância nova.
 - **Próxima ação** — Avaliar adoção em sequências de edição antes de integrar à main. Resultados brutos no Cloud em `/workspace/scratch/ogg-pipeline/benchmark-summary.json`.
+
+## Reabertura e correção de compatibilidade URP
+- **Objetivo** — Verificar reabertura com cache e estabilidade do runner original antes da main.
+- **Progresso** — Branch experimental publicada com `a80d17c`. Reabertura em 29,652 s, comparada a 118,492 s com preparação inicial. CLI leu os cinco objetos raiz e o GUID do sprite com o mesmo PID antes/depois.
+- **Validações** — O primeiro runner recusou o ZIP por detectar alterações no projeto, embora o Editor tenha emitido o player. A alteração da build foi limitada a quatro referências do depurador; seus GUIDs resolvem no pacote URP oficial. Revisão independente conferiu o diff. O diff de reabertura, que também esvazia a lista gerada de IDs em modo Editor, ficou fora do commit.
+- **Alterações** — Normalizadas na branch piloto apenas as cinco linhas geradas para os recursos do depurador, com os IDs e valores anteriores preservados.
+- **Pendências** — Build oficial limpa da correção e replay completo do ZIP; estabilidade da árvore na reabertura com a correção. Main preservada.
+- **Próxima ação** — Reutilizar cache e rodar o mesmo runner na revisão da correção.

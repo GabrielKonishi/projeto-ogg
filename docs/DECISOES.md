@@ -321,3 +321,9 @@ como substituída, apontando pra nova.
   Recomendar CLI para iterações repetidas, batch agrupado para operações
   isoladas e runner atual para WebGL. Pacote e lock ficam na branch piloto
   até verificação da alteração espontânea de URP e aprovação.
+
+- **Compatibilidade URP no piloto** — Registrar apenas as referências do
+  depurador de renderização que o Unity passou a serializar após resolver
+  o Pipeline. Os recursos pertencem ao URP instalado. Preservar os 21 IDs
+  da lista de runtime, os valores de renderização, cenas e metadados.
+  Aceitar a integração somente após build oficial com árvore limpa.
