@@ -1,18 +1,24 @@
 # Modelos e eficiência no Codex — OGG
 
-Revisão: 2026-12-23. Política inicial aprovada para documentação e aplicação por tarefa; recomendações externas, ainda sem benchmark próprio de custo. Consulte apenas quando escolher/escalar um modelo. Nomes e níveis dependem do seletor do ambiente; não presumir que o agente possa trocar seu próprio modelo nem que um modelo esteja disponível no Plus.
+Revisão: 2026-12-24. Aplicar por tarefa; ainda sem benchmark próprio. O seletor pode variar por ambiente/conta; o agente não presume que consegue trocar seu modelo.
 
 ## Roteamento
 
 | Trabalho | Preferência disponível | Esforço inicial / limite |
 |---|---|---|
 | Docs, handoff, edição mecânica, triagem e execução de testes conhecidos | GPT-6 Luna (ou equivalente econômico/mini) | Low/Light; não ampliar escopo |
-| Implementar uma feature pequena em C#, testes novos, corrigir bug localizado | GPT-6.2 Sol | Medium; Low se mecânico |
-| Debug de estado, persistência ou Unity entre sistemas | Sol | Medium; High se o primeiro diagnóstico não bastar |
+| Implementar uma feature pequena em C#, testes novos, corrigir bug localizado | GPT-6.2 Sol | Low/Light; Medium se necessário |
+| Debug de estado, persistência ou Unity entre sistemas | Sol | Medium; High apenas se diagnóstico focal justificar |
 | Inspeção de screenshots, legibilidade, UI, manipulação visual do editor | GPT-6.1 Terra, se disponível | Medium; Sol com feedback visual é alternativa |
-| Arquitetura delicada, visual/design complexo, falha persistente, revisão crítica de risco | GPT-6.3 Astra (ou full mais capaz) | High; esforço máximo/persistente só com necessidade demonstrada e autorização |
+| Arquitetura delicada, visual/design complexo, falha persistente, revisão crítica de risco | GPT-6.3 Astra (ou full mais capaz) | Somente com autorização explícita por tarefa; alto esforço apenas quando justificado |
 
-Usar velocidade Standard. Fast/Ultrafast continua proibido sem pedido de Gabriel. Não usar Astra por padrão para cada tarefa nem Luna para uma arquitetura que excede seu escopo. Se a família sugerida não existir na Cloud, escolher equivalente disponível com a mesma função, registrar a escolha e não contornar limites. Antes de escalar, ler a falha real, reaproveitar diagnóstico validado e comparar custo de tentar mais uma vez versus escalonar. Máx. 2 ciclos de correção por etapa; bloqueio restante exige checkpoint e decisão humana. Modelos são orientação, não uma afirmação de que o seletor foi alterado.
+Standard por padrão. Astra/full de custo elevado e Fast/Ultrafast exigem autorização explícita para a tarefa, inclusive subagentes. Não usar Astra como fallback automático. Se Luna/Terra não estiver disponível, Sol com menor esforço apropriado; se a tarefa exigir perfil caro e o seletor não puder ser alterado, checkpoint e solicitar escolha a Gabriel. Escalar após observar falha concreta; respeitar limite de correções do AGENTS.md.
+
+## Medir por entrega
+
+Checkpoint: ID/commit base, perfil realmente selecionado (modelo/esforço/velocidade ou indisponível), duração, uso inicial/final ou créditos observáveis, chamadas, builds/replays, tentativas/revisões, resultado e aceite. Não somar agentes duas vezes, inventar métricas ou atribuir variação da conta a uma tarefa se houver uso simultâneo. Logs brutos fora do Git. Não confundir tokens/créditos/franquia.
+
+Meta inicial: reduzir consumo por entrega aceita em 30%, não comprovada. Comparar próximas três tarefas semelhantes; não reimplementar só para medir. Ensaio controlado apenas sob autorização (mesmo commit, briefing, critérios e ambiente). Revalidar tabela se seletor/preços mudarem. Retomada: AGENTS.md; revisores: docs/AGENTES.md; execução: UNITY-CLOUD.md.
 
 ## Evidência e limites
 
@@ -30,13 +36,3 @@ Usar velocidade Standard. Fast/Ultrafast continua proibido sem pedido de Gabriel
   - [Mythmatic: oito meses de Unity com Claude Code](https://youtu.be/GxZLC00yJ5g) (05:23 auditoria, 09:10 revisão, 10:03 redução de escopo). Fluxo qualitativo.
   - [The AI Team I Use to Build Games](https://youtu.be/hA4Eg-4nXgc) (20:14 vídeo, 22:23 scripts, 26:29 agentes).
 - [MagmaDev](https://youtu.be/CZ1IU-SkgTE) (transcrição consultada na auditoria anterior): contexto permanente vs handoff (17:19), AGENTS compacto (19:07), simplicidade (20:06), erros visíveis (22:09) e UX (22:42). Não migrar para MonoGame. [OpenAI sobre skills leves](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra) e [relato de automação excessiva](https://skyresonance.com/i-automated-my-entire-game-dev-workflow-it-wasnt-worth-it/) apoiam limitar ferramentas e agentes redundantes.
-
-## Medir em tarefas reais, não inventar economia
-
-Registrar no checkpoint: ID/commit base, modelo/esforço/velocidade, duração, uso ou créditos observáveis (ou indisponível), builds/replays, tentativas, resultado e aprovação humana quando aplicável. Não somar novamente subtotais de agentes se já incluídos no total. Não confundir duração/tokens com créditos ou franquia. Logs e métricas brutas ficam fora do Git; preservar resumo.
-
-Pilotar em 3 tarefas reais pequenas ou, quando o Gabriel autorizar um ensaio, comparar sob o mesmo commit, briefing, ferramentas, critérios e build base, em branches isoladas. 2–3 repetições por perfil só se o ganho de informação justificar custo. Comparar custo/tempo por entrega aceita e regressão, não apenas tokens. Reaproveitar resultado validado: não reimplementar só para medir sem aprovação.
-
-## Contexto e agentes
-
-AGENTS é o roteador de limites duráveis; HANDOFF é o estado atual; CHECKPOINTS histórico; DECISOES aprovações; BACKLOG trabalho aberto. Skill apenas para procedimento recorrente específico; script para operação determinística; teste para regra repetível. Uma sessão e um executor por etapa, leitura focada por arquivo/diff, primeiro erro e PASS/FAIL; agentes adicionais somente quando há ganho concreto (pesquisa/revisão paralela, QA/Unity/UX independente conforme AGENTS). Sem escrita concorrente nos mesmos assets/cenas. Nada de novos serviços, skills ou MCPs sem autorização e piloto. Revalidar esta tabela quando o seletor ou preços mudarem.

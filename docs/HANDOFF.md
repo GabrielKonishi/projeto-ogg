@@ -19,6 +19,7 @@
   progressiva de Adam. Pecados como fundo narrativo. Culpa, discernimento
   e dessensibilização distintos. Discernimento baixo fora do arco inicial
   de Frank. Implementação completa adiada.
+- **Operação** — Aplicar [MODELOS.md](MODELOS.md) e [UNITY-CLOUD.md](UNITY-CLOUD.md). Medir as próximas três entregas comparáveis. Não usar Astra sem autorização.
 - **Próximo passo** — Avaliar o blockout lateral da igreja. Investigação,
   reflexão e confissão continuam propostas no [slice](SLICE-MERCY.md).
   Pista que substitui o relógio, diálogo literal e calendário da abertura
