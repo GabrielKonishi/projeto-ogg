@@ -55,8 +55,9 @@ A [Unity recomenda comandos diretos](https://docs.unity.com/en-us/unity-cli/repl
   `unity license status` confirmou licença inativa (4) e `unity auth status`
   confirmou CLI desconectada (3 com acesso normal ao perfil).
 - Para ativar via CLI, primeiro `unity doctor` deve encontrar armazenamento
-  seguro. No Cloud o check `credential-store` falhou, e o barramento gráfico
-  consultado não oferece o serviço Secret Service. O Hub também está
+  seguro. O KWallet existente foi ativado e passou a oferecer Secret Service,
+  mas o check `credential-store` segue pendente de um cofre padrão desbloqueado.
+  O assistente do cofre está aberto para Gabriel. O Hub também está
   bloqueado no retorno `unityhub://` da política gerenciada. Nenhuma credencial
   deve ser incluída no setup, no snapshot ou no Git.
 - Em uma máquina com armazenamento seguro disponível, executar

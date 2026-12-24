@@ -170,3 +170,11 @@
 - **Validações** — `license status` inativo (4). `auth status` falhou por acesso ao perfil na sandbox e, com acesso normal, retornou desconectado (3). `doctor` reportou falha no armazenamento seguro; o barramento gráfico consultado não ofereceu Secret Service. Teste simulado do runner passou nos três modos, bloqueio sem licença e propagação de erro. C# e Pipeline ao vivo ainda sem teste.
 - **Pendências** — Login, ativação, persistência real, resolução do lock e benchmark em Editor licenciado. Tokens, créditos e redução de 30% sem medição. Push e merge pendentes.
 - **Próxima ação** — Ativar uma licença pelo fluxo oficial no Windows ou disponibilizar armazenamento seguro no Cloud para login. Iniciar a medição isolada após confirmar licença ativa.
+
+## Cofre de credenciais no Cloud
+- **Objetivo** — Habilitar armazenamento seguro para o login da Unity CLI.
+- **Progresso** — KWallet existente ativado no barramento gráfico; Secret Service passou a responder. Assistente para criar o cofre Unity Cloud aberto.
+- **Alterações** — Serviço iniciado sem instalação de pacotes, senha ou ajustes de política.
+- **Validações** — Alias padrão ainda ausente e diagnóstico da Unity incompleto. Confirmada a janela nativa com escolha de criptografia.
+- **Pendências** — Gabriel escolhe a criptografia e cria o cofre. Login, licença e persistência seguem sem validação.
+- **Próxima ação** — Confirmar alias padrão e `credential-store` no mesmo barramento; depois iniciar o OAuth oficial e validar a licença antes de retomar o piloto.

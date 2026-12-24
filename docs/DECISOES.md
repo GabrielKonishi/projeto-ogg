@@ -302,3 +302,7 @@ como substituída, apontando pra nova.
   e Windows com as mesmas versões, checkpoints e sonda transferíveis por Git.
   Unity CLI/Pipeline para operações no Editor ativo quando houver ganho.
   Dependência experimental isolada e runner WebGL preservado.
+
+- **Cofre do Unity no Cloud** — Gabriel autorizou preparar o cofre do
+  sistema já disponível. A configuração de criptografia e a senha ficam
+  com o usuário, na janela nativa do KWallet.

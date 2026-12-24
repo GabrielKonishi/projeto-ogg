@@ -36,8 +36,8 @@
   auditoria aguarda autorização.
 
 - **Piloto Unity CLI/Pipeline** — Branch local `pilot/unity-pipeline`.
-  Pacote 1.2.0 declarado; Editor bloqueado pela licença. CLI desconectada e
-  sem armazenamento seguro disponível no diagnóstico Cloud. O retorno do
+  Pacote 1.2.0 declarado; Editor bloqueado pela licença. KWallet ativo no
+  Cloud; criação do cofre padrão aguarda interação de Gabriel. O retorno do
   Hub também segue bloqueado. Sonda versionada para Cloud e Windows.
   Retomar pela [validação de licença e medição](UNITY-CLOUD.md) em um
   ambiente licenciado. Integração à main depende de aprovação.
