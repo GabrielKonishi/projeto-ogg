@@ -35,12 +35,13 @@
   e confissão continuam no [slice proposto](SLICE-MERCY.md). Item 3 da
   auditoria aguarda autorização.
 
-- **Piloto Unity CLI/Pipeline** — Branch local `pilot/unity-pipeline`.
-  CLI no terminal gráfico reconhece licença ativa e iniciou o Editor
-  batchmode; shell de automação continua com licença inativa. A conta da
-  CLI continua desconectada e o cofre padrão não está visível ao terminal
-  gráfico. Sonda em [UNITY-CLOUD.md](UNITY-CLOUD.md).
-  Integração à main depende do benchmark e da aprovação.
+- **Piloto Unity CLI/Pipeline** — Benchmark concluído na branch local
+  `pilot/unity-pipeline`. Mesma cena verificada em nove rodadas. Medianas
+  de 74,3 s separado, 21,8 s agrupado e 1,7 s com o Editor ativo. Primeira
+  abertura Pipeline 118,5 s. Lock validado no piloto; URP serializou um
+  asset no teste, restaurado antes do commit. Próximo passo, se aprovado:
+  verificar reabertura com cache e regressão WebGL antes de integrar.
+  [Medição e procedimento](UNITY-CLOUD.md)
 
 - **Pipeline de produção** — seguir [PIPELINE-PRODUCAO.md](PIPELINE-PRODUCAO.md) nas tarefas autorizadas de cena/arte/áudio e NPCs; prática aprovada, não novo escopo ou instalação. Sem alteração no runtime.
 

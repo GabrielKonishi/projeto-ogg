@@ -49,7 +49,7 @@ A [Unity recomenda comandos diretos](https://docs.unity.com/en-us/unity-cli/repl
 
 - Referência `4a55dbf`, branch `pilot/unity-pipeline`. Usar Unity CLI 1.0.1,
   Editor 6000.7.1f1 e WebGL Build Support. Pipeline 1.2.0 fixado só no
-  manifesto experimental; resolução do lock e funcionamento pendentes.
+  manifesto experimental. Lock resolvido e funcionamento medido no Cloud.
 - O shell de automação ainda retorna licença inativa (4), mas o terminal
   gráfico do mesmo Cloud retorna licença ativa (0) e consegue executar o
   Editor até o método C#. Executar a sonda nesse terminal, usando a mesma
@@ -102,6 +102,46 @@ A [Unity recomenda comandos diretos](https://docs.unity.com/en-us/unity-cli/repl
   enxuto. CLI 1.0.1 não tem `unity eval` de nível superior. Manter o runner
   WebGL existente. Considerar adoção com ganho e estabilidade reproduzíveis
   e aprovação de Gabriel.
+
+#### Resultado do benchmark no Cloud
+
+Três rodadas por modo com Unity 6000.7.1f1. Em cada rodada, a mesma sonda
+consultou a hierarquia, criou e editou uma cena e a reabriu para validar
+transform, ordenação, GUID do sprite e intensidade da Light2D. As nove
+rodadas passaram com as mesmas verificações.
+
+| Modo | Mediana por rodada | Inicializações por rodada | Chamadas por rodada | Total de três rodadas |
+|---|---:|---:|---:|---:|
+| Batchmode separado | 74,263 s | 3 | 3 | 222,559 s |
+| Batchmode agrupado | 21,814 s | 1 | 1 | 65,784 s |
+| CLI + Pipeline, Editor ativo | 1,677 s | 0 | 1 | 127,068 s, incluindo primeira abertura |
+
+A primeira abertura do Pipeline levou 118,492 s, incluindo preparação do
+pacote. As operações foram 5,293 s, 1,606 s e 1,677 s. O PID permaneceu
+o mesmo e o servidor escutou apenas em loopback. A sessão encerrou com
+sucesso. A abertura em outra instância e a reabertura após instalar o
+pacote não foram medidas. A CLI devolveu 228 bytes por rodada; batchmode
+registrou medianas de 32.421 bytes por rodada agrupada e 81.088 por rodada
+separada em arquivo. São canais diferentes. Tokens e créditos não estavam
+disponíveis.
+
+Os logs registraram 2 importações efetivas nas três rodadas agrupadas,
+4 nas três separadas e 112 na inicialização do Pipeline. Foram observados
+2 marcadores de reload por rodada agrupada, 6 por rodada separada e 2 na
+sessão Pipeline. A sonda não executou build WebGL ou QA visual.
+
+O UPM inicialmente rejeitou o certificado do proxy. A retomada usou
+`caFile` com a cadeia de confiança do sistema por `UPM_GLOBAL_CONFIG_FILE`,
+restrito ao processo e com TLS validado. Em outros ambientes, usar a
+cadeia autorizada local e configurar a CA apenas se necessário.
+[Manual de rede do UPM](https://docs.unity3d.com/6000.0/Documentation/Manual/upm-config-network.html)
+
+Usar batchmode agrupado para intervenção curta e manter Editor ativo
+para sequências de trabalho quando a licença e o contexto permitirem.
+Antes de adotar a dependência na main, verificar uma reabertura com cache
+e rodar as regressões do jogo. O Editor serializou o asset global de URP
+após a resolução das dependências. O diff foi arquivado fora do Git e
+o asset do jogo restaurado. O runner WebGL segue como referência.
 
 ## Cloud e persistência
 

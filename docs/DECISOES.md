@@ -315,3 +315,9 @@ como substituída, apontando pra nova.
   contexto validado para iniciar o Editor nesta instância. Conferir licença
   separadamente em cada contexto e usar um sprite já importado na sonda,
   preservando assets e metadados do jogo.
+
+- **Resultado do piloto Unity CLI/Pipeline** — A comparação mostrou ganho
+  com o Editor já aberto e custo adicional na primeira preparação.
+  Recomendar CLI para iterações repetidas, batch agrupado para operações
+  isoladas e runner atual para WebGL. Pacote e lock ficam na branch piloto
+  até verificação da alteração espontânea de URP e aprovação.

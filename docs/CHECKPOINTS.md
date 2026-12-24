@@ -194,3 +194,11 @@
 - **Validações** — Batch agrupado no worktree descartável a partir de `eff9e7b`: saída 0, seed/edit/verify passaram, 25,868 s e uma inicialização medida. Cena reaberta com hierarquia, referência, transform, ordenação e Light2D corretos. Site público da Unity abriu pelo desktop; abertura automática do OAuth continua sem confirmação. Nenhuma build WebGL. Código do jogo, assets e runner preservados.
 - **Pendências** — Medir as amostras comparáveis, batch dividido e Pipeline ativo. Estabilidade da licença entre contextos e persistência em instância nova são desconhecidas. Economia de tokens não medida.
 - **Próxima ação** — Retomar as medições no terminal gráfico após `unity license status`, usando a sonda corrigida. Não repetir login para obter a licença enquanto esse contexto seguir ativo.
+
+## Benchmark Unity CLI/Pipeline concluído
+- **Objetivo** — Comparar as mesmas operações de cena em três modos no Cloud licenciado.
+- **Progresso** — Três amostras por modo com saídas equivalentes. Medianas 74,263 s separado, 21,814 s agrupado e 1,677 s no Editor ativo. Primeira abertura Pipeline 118,492 s. Três rodadas incluindo a abertura do Pipeline somaram 127,068 s; agrupado somou 65,784 s.
+- **Alterações** — Pipeline 1.2.0 resolvido no lock da branch. UPM usou cadeia de confiança do sistema em configuração temporária do processo. Arquivados fora do Git o diff automático de URP e os arquivos de teste; asset original e runner preservados.
+- **Validações** — Mesma hierarquia, posição, sprite e Light2D após reabrir. Mesmo PID nas três amostras CLI, servidor apenas em loopback e encerramento limpo. Ganho de tempo de 92,31% com Editor ativo comparado ao batch agrupado, excluindo a primeira abertura. Sem build WebGL ou medição de tokens.
+- **Pendências** — Reabertura com cache, impacto da alteração automática em URP, regressão WebGL e aprovação de adoção. Licença testada no terminal gráfico, não em instância nova.
+- **Próxima ação** — Avaliar adoção em sequências de edição antes de integrar à main. Resultados brutos no Cloud em `/workspace/scratch/ogg-pipeline/benchmark-summary.json`.
