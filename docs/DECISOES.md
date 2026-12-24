@@ -306,3 +306,7 @@ como substituída, apontando pra nova.
 - **Cofre do Unity no Cloud** — Gabriel autorizou preparar o cofre do
   sistema já disponível. A configuração de criptografia e a senha ficam
   com o usuário, na janela nativa do KWallet.
+
+- **Cofre padrão do Cloud** — Gabriel concluiu a criação pelo KWallet.
+  OAuth oficial e ativação seguem separados; armazenamento inseguro não foi
+  habilitado.

@@ -56,8 +56,9 @@ A [Unity recomenda comandos diretos](https://docs.unity.com/en-us/unity-cli/repl
   confirmou CLI desconectada (3 com acesso normal ao perfil).
 - Para ativar via CLI, primeiro `unity doctor` deve encontrar armazenamento
   seguro. O KWallet existente foi ativado e passou a oferecer Secret Service,
-  mas o check `credential-store` segue pendente de um cofre padrão desbloqueado.
-  O assistente do cofre está aberto para Gabriel. O Hub também está
+  e Gabriel criou e desbloqueou o cofre padrão. A CLI ainda falha no check
+  `credential-store`; a tentativa de abrir OAuth pelo desktop não chegou
+  a uma janela de login. O Hub também está
   bloqueado no retorno `unityhub://` da política gerenciada. Nenhuma credencial
   deve ser incluída no setup, no snapshot ou no Git.
 - Em uma máquina com armazenamento seguro disponível, executar

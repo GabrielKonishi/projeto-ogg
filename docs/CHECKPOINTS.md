@@ -178,3 +178,11 @@
 - **Validações** — Alias padrão ainda ausente e diagnóstico da Unity incompleto. Confirmada a janela nativa com escolha de criptografia.
 - **Pendências** — Gabriel escolhe a criptografia e cria o cofre. Login, licença e persistência seguem sem validação.
 - **Próxima ação** — Confirmar alias padrão e `credential-store` no mesmo barramento; depois iniciar o OAuth oficial e validar a licença antes de retomar o piloto.
+
+## Cofre criado e tentativa de OAuth
+- **Objetivo** — Validar o cofre criado e iniciar a autenticação oficial.
+- **Progresso** — Secret Service respondeu com cofre padrão configurado e desbloqueado. CLI desconectada; diagnóstico ainda não reconheceu o armazenamento.
+- **Alterações** — Tentativa de login da CLI no desktop; nenhuma instalação, ajuste de política ou abertura do Editor.
+- **Validações** — O processo iniciou o OAuth da Unity por HTTPS, mas o abridor do desktop não mostrou a página de autenticação. Licença e benchmark seguem sem validação.
+- **Pendências** — Confirmar integração CLI/cofre e resolver abertura do OAuth no desktop.
+- **Próxima ação** — Diagnosticar o abridor do navegador no contexto da sessão gráfica e revalidar a licença antes de abrir o Editor.
