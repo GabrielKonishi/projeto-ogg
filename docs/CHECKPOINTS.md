@@ -115,3 +115,10 @@
 - **Validações** — Revisão narrativa e player/crítico simulada; prazo e 8 blocos mantidos; zero builds por alteração documental.
 - **Pendências** — Data exata, texto literal do diálogo, apresentação da recuperação das joias e revisão da contra-chantagem sem relógio, antes de implementar.
 - **Próxima ação** — Fechar calendário e roteiro com Gabriel, depois atualizar apenas tarefas aprovadas.
+
+## Revisão de eficiência · 2026-12-24
+- **Objetivo** — Reduzir consumo por entrega sem reduzir qualidade.
+- **Progresso/alterações** — Política de modelos, revisão seletiva, retomada e operação Unity consolidadas em documentação. Prompt antigo substituído; histórico preservado.
+- **Validações** — Revisão documental; não se aplica build. Nenhuma alteração de runtime, dependências, assets ou runner. Economia ainda não medida.
+- **Pendências** — Integração aprovada separadamente; selecionar perfil real no Cloud, medir próximas três tarefas; CLI/Pipeline e testes C# puros pendentes.
+- **Próxima ação** — Sincronizar após integração, preservar trabalho local e retomar HANDOFF.

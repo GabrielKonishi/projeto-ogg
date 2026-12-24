@@ -160,6 +160,7 @@ como substituída, apontando pra nova.
 - **2026-12-23** — Regra de Gabriel: a cada passo definido,
   consultar agentes; crítico/player é prioridade (público-alvo).
   Respostas em cards, um por agente.
+  **SUBSTITUÍDO EM 2026-12-24 (acionamento/formato):** ver revisão de eficiência abaixo.
 - **2026-12-23** — Gabriel confirmou para o M1 a escuta opcional
   gratuita e a investigação separada de 1 bloco. Visitas 1 e 3 abrem
   janelas com falas distintas. O rastro no bar confirma as provas
@@ -240,3 +241,5 @@ como substituída, apontando pra nova.
   mudança de runtime ou escopo. Arquivos: AGENTS, FICHAS-PERSONAGENS,
   MAPA-FUNCIONAL, MAPA-NOS, MAPA-CONSEQUENCIAS, V1-TRAVADA,
   DIRECAO-VISUAL, HANDOFF, CHECKPOINTS.
+
+- **2026-12-24** — Gabriel autorizou revisão de eficiência em branch separada, preservando main e gameplay. Astra/full caro exclusivo mediante autorização por tarefa; Sol Low/Light como padrão localizado, Luna para trabalho mecânico. Substitui o acionamento automático de especialistas e o prompt inicial que exigia leitura integral/recriação de M0.1; manter revisão independente por build com escopo combinado quando possível. Unity: preservar cache, agrupar operações, limitar logs e capturas, reutilizar artefatos compatíveis e validar proporcionalmente. Meta inicial de 30% por entrega aceita, a medir (não comprovada). Sem instalação, alteração de runtime, licença, testes ou escopo; piloto CLI/Pipeline e testes C# puros seguem pendentes de autorização específica. Arquivos: AGENTS, MODELOS, AGENTES em docs, UNITY-CLOUD, CODEX-PROMPT, HANDOFF, CHECKPOINTS, DECISOES.

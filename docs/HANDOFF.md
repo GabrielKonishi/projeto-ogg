@@ -10,7 +10,7 @@
   `448867428e97e728ac4b963bf63b7d8b0fbd0b0c0a5c9cca61dc8d4e1bd9df03`.
   A versão hospedada no itch.io ainda precisa ser confirmada.
 - **Integração** — PR #1 merged na main em `f7bcef7`; conteúdo da branch integrada conferido sem diferenças. Sincronizar o checkout Cloud preservando mudanças locais.
-- **Próximo passo** — Retomar pela main, seguir [MODELOS.md](MODELOS.md) e [UNITY-CLOUD.md](UNITY-CLOUD.md) sob demanda. Itens 1–2 integrados; item 3 (testes C# puros), piloto oficial da CLI/Pipeline e PixelLab ficam pendentes de autorização; não bloqueiam o roadmap. Verificar ZIP/itch.io e aceite humano conforme backlog.
+- **Próximo passo** — Retomar pelo checkout aprovado; escolher perfil econômico/Sol conforme [MODELOS.md](MODELOS.md), sem Astra sem autorização. Medir as próximas três entregas e seguir [UNITY-CLOUD.md](UNITY-CLOUD.md). Itens 1–2 integrados; item 3 (testes C# puros), piloto oficial da CLI/Pipeline e PixelLab ficam pendentes de autorização; não bloqueiam o roadmap. Verificar ZIP/itch.io e aceite humano conforme backlog.
 
 - **Visual da igreja** — referência conceitual aprovada em
   [DIRECAO-VISUAL.md](DIRECAO-VISUAL.md). Frank atrás de Adam em bancos

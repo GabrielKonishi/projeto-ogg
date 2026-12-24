@@ -1,6 +1,6 @@
 # Unity no Codex Cloud — protocolo operacional
 
-Revisão: 2026-12-23. OGG: Editor 6000.7.1f1, URP 17.7.0, projeto `game/`, saída WebGL. O fluxo batchmode/Linux foi validado no Cloud nos itens 1–2; a licença Personal em uma instância nova e as alternativas ainda não foram validadas. Nenhuma instalação é autorizada por este documento.
+Revisão: 2026-12-24. OGG: Editor 6000.7.1f1, URP 17.7.0, projeto `game/`, saída WebGL. O fluxo batchmode/Linux foi validado no Cloud nos itens 1–2; a licença Personal em uma instância nova e as alternativas ainda não foram validadas. Nenhuma instalação é autorizada por este documento.
 
 ## Um caminho canônico
 
@@ -13,7 +13,13 @@ python3 scripts/webgl.py build --unity "$UNITY" --out /workspace/scratch/ogg-bui
 python3 scripts/webgl.py replay --archive "$ZIP" --sha256 "$ZIP_SHA256" --out /workspace/scratch/ogg-qa-<id>
 ```
 
-Substituir <id> por identificador único de tarefa (não executar literalmente). Python 3.11+, Chromium, Playwright, NumPy, Pillow; conferir versões do README, não reinstalar o ambiente já funcional. Registrar só resumo, saída, primeiro erro e caminho do log. Não misturar build antiga com revisão nova. Um único runner/editor por checkout; não editar cenas/prefabs em paralelo. Nunca alterar .meta/GUID para resolver erro sem avaliar referências.
+Substituir <id> por identificador único de tarefa (não executar literalmente). Python 3.11+, Chromium, Playwright, NumPy, Pillow; conferir versões do README, não reinstalar o ambiente já funcional. ## Economizar chamadas e contexto
+- Conferir ambiente apenas no início da etapa ou quando houver alteração/falha real. Preservar Library/cache e dependências válidas; nunca limpar/reimportar tudo por rotina. Não presumir persistência entre ambientes.
+- Agrupar consultas e edições relacionadas; inspecionar somente objetos/propriedades/trechos necessários (evitar dump de YAML, hierarquia, arquivos gerados e logs completos). Preferir scripts/consultas determinísticas e resumir em uma chamada.
+- Executar runner uma vez por conjunto de alterações que precise de build. Aguardar processo com intervalos razoáveis, sem polling excessivo ou reiniciar editor para checagens já concluídas. Retornar PASS/FAIL, exit, primeiro erro e caminho do log; ler mais só para diagnóstico.
+- Antes de reconstruir, conferir manifesto (game_tree, Unity, target, perfil) e SHA-256 do ZIP. Reutilizar apenas artefato compatível e identificado; se input relevante mudou ou não for verificável, build nova. Não confundir artefato histórico com revisão atual.
+- Capturas somente dos estados necessários; usar imagens reais existentes e vídeo só quando o aceite exigir. Não substituir validação visual exigida por relato textual.
+- Um runner/editor por checkout; sem edição concorrente de cenas/prefabs. Não alterar .meta/GUID sem avaliar referências.
 
 | Tipo de alteração | Validação mínima |
 |---|---|
@@ -23,7 +29,7 @@ Substituir <id> por identificador único de tarefa (não executar literalmente).
 | Inspeção visual ou QA de um ZIP existente | Replay por hash e capturas reais, sem refazer build; comparar escala/paleta/layout |
 | Alteração que afeta as duas rotas, release ou marco | Replay nas duas resoluções, revisão técnica/UX independente e aceite humano conforme AGENTS |
 
-O replay atual percorre rotas diferentes em 960×540 e 640×480; `--width 640` ou `--width 960` é teste focal, não regressão completa. Não declarar playtest humano concluído com base em QA automatizado. Capturas/MP4 são evidência de player real (batchmode -nographics não valida renderização/entrada). Repetir apenas o teste que falhou, mas rodar a cobertura necessária antes de aceitar a alteração. Max. 2 ciclos conforme AGENTS.
+O replay atual percorre rotas diferentes em 960×540 e 640×480; `--width 640` ou `--width 960` é teste focal, não regressão completa. Não declarar playtest humano concluído com base em QA automatizado. Capturas/MP4 são evidência de player real (batchmode -nographics não valida renderização/entrada). Repetir apenas o teste que falhou, mas rodar a cobertura necessária antes de aceitar a alteração. Limite de correções no AGENTS.md.
 
 ## Unity CLI oficial vs batchmode vs MCP
 
@@ -46,11 +52,10 @@ A [Unity recomenda comandos diretos](https://docs.unity.com/en-us/unity-cli/repl
 
 ## Cloud e persistência
 
-- Antes de continuar, `git status --short`, branch/HEAD/remoto e HANDOFF; preservar trabalho local e comparar com origin/main sem reset/force push. Conferir Unity 6000.7.1f1 e módulo WebGL, dependências e licença na sessão real. Não compartilhar credenciais nem licenças em Git, logs, caches públicos ou checkpoints.
+- Retomada pelo AGENTS.md. Conferir Unity 6000.7.1f1 e módulo WebGL, dependências e licença na sessão real quando necessário. Não compartilhar credenciais nem licenças em Git, logs, caches públicos ou checkpoints.
 - Ambiente publicado vs Legacy: novas tarefas têm workspace próprio; alterações na tarefa não atualizam ambiente publicado automaticamente. Registrar setup reproduzível, versões, publicar configuração somente autorizada e testar cold-start separado. Legacy roda setup/maintenance/cache próprios; secrets têm escopo e não devem ser gravados. Fontes: [ambientes Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments), [Legacy](https://learn.chatgpt.com/docs/environments/cloud-environment), [Unity CLI](https://docs.unity.com/en-us/unity-cli/use-unity-cli).
 - Login stale e licença Personal em instância limpa são risco aberto; sem licença, parar e registrar. Não copiar licença de uma máquina para outra, não dar bypass de certificado/termos, não contratar serviço. Cópia de ZIP/MP4 e manifesto fora do Git deve ter disponibilidade explícita; se ausente, não refazer sem necessidade ou autorização. Verificação de itch.io e playtest humano continuam distintos.
-- PixelLab MCP: fase posterior, escopo de personagens/animações/retratos, inventário/licença/créditos e aprovação visual por asset. Não instalar nem gerar nesta etapa.
-- ChatGPT/GitHub: pesquisa, documentação, diffs e triagem. Cloud: execução Unity licenciada e QA. Gabriel decide escopo, visual e publicação. Merlin verifica versão hospedada.
+- PixelLab: ver AGENTS.md e PIPELINE-PRODUCAO.md; nenhuma instalação nesta etapa.
 
 ## Vídeos consultados
 
