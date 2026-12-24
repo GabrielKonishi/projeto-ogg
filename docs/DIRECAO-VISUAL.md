@@ -98,3 +98,9 @@
   em cenas fixas (E na porta). Contínua sem corte = evolução pós-v1.
   Top-down descartado. Mapa funcional aprovado como base.
 - GÊNERO (Gabriel 2026-12-23): investigativo / terror psicológico.
+
+## Blockout Mercy
+A nave, o mobiliário, a luz difusa e o primeiro plano da igreja são
+camadas provisórias. O enquadramento lateral preserva a linha de piso
+e a posição da porta. A iluminação matinal diferencia os planos sem
+alterar o horário narrativo. As poses da abertura são provisórias.

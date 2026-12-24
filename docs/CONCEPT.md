@@ -14,12 +14,27 @@
 
 Misericórdia é o tema central. A culpa continua relevante para as
 consequências e o discernimento dentro do escopo aprovado. Os sete
-pecados capitais orientam as motivações sem exigir representação literal.
+pecados capitais informam as motivações como fundo narrativo da obra.
 Adam expressa orgulho. Frank expressa luxúria pela busca de prazer
 através dos jogos. Padre Gustav e o dono do bar são contrapontos morais.
 As demais associações e personagens seguem em definição. O nome Mercy
 identifica esta direção na documentação. O repositório e o runtime
 continuam com seus identificadores existentes.
+
+Os pilares mecânicos são culpa, discernimento, consequências e transformação
+progressiva da personalidade de Adam. Culpa, discernimento e dessensibilização
+são características distintas, sem medidores visíveis. Discernimento alto
+preserva a avaliação de riscos e o controle das escolhas. No nível
+intermediário, Adam percebe gradualmente menos riscos e alternativas
+prudentes. No nível baixo, pode agir por impulso e perder parte do controle
+em interações específicas. Adam não pode atingir o nível baixo no arco
+inicial de Frank.
+
+A imprudência pode render um benefício inesperado, informação inútil ou
+uma consequência negativa. O resultado respeita o contexto narrativo,
+o estado do mundo e as características dos NPCs. A progressão psicológica
+completa fica para uma implementação posterior. O escopo travado da V1
+continua vigente.
 
 Visitar a igreja é gratuito. Reflexões dependem das pistas descobertas
 e do discernimento do jogador. O bloquinho registra fatos descobertos.

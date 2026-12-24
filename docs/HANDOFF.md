@@ -15,13 +15,15 @@
   Câmera 2D lateral, composição e profundidade em camadas. Igreja gratuita,
   reflexão condicionada, bloquinho de fatos e confissão distinta. Ver
   [CONCEPT.md](CONCEPT.md) e [DIRECAO-VISUAL.md](DIRECAO-VISUAL.md).
-- **Próximo passo proposto** — Aprovar o blockout da igreja na cena
-  existente antes da implementação. A [proposta de slice](SLICE-MERCY.md)
-  separa esse recorte da investigação, reflexão e confissão.
-  As demais associações, a pista substituta, o diálogo literal e a
-  data exata continuam em aberto. O runtime do M1 continua preservado.
-  Ver [MODELOS.md](MODELOS.md) e [UNITY-CLOUD.md](UNITY-CLOUD.md).
-  Item 3 da auditoria, CLI/Pipeline e PixelLab aguardam autorização.
+- **Pilares de Mercy** — Culpa, discernimento, consequências e transformação
+  progressiva de Adam. Pecados como fundo narrativo. Culpa, discernimento
+  e dessensibilização distintos. Discernimento baixo fora do arco inicial
+  de Frank. Implementação completa adiada.
+- **Próximo passo** — Avaliar o blockout lateral da igreja. Investigação,
+  reflexão e confissão continuam propostas no [slice](SLICE-MERCY.md).
+  Pista que substitui o relógio, diálogo literal e calendário da abertura
+  permanecem em aberto. Item 3 da auditoria, CLI/Pipeline e PixelLab
+  aguardam autorização.
 
 - **Visual da igreja** — referência conceitual aprovada em
   [DIRECAO-VISUAL.md](DIRECAO-VISUAL.md). Frank atrás de Adam em bancos

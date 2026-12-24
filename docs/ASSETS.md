@@ -14,3 +14,8 @@ renomear, mover também o metadado existente para conservar seu GUID.
 Use a prancha aprovada e as capturas em 960 × 540 e 640 × 480 como
 referências de leitura. A direção visual em vigor está no AGENTS e em
 [DIRECAO-VISUAL.md](DIRECAO-VISUAL.md).
+
+- `game/Assets/ProjectOGG/Resources/MercyChurch/` reúne as camadas
+  originais e a pose sentada provisória de Adam, desenhadas para o
+  blockout com base na direção aprovada. O concept e os sprites
+  anteriores permanecem preservados. Sem assets de terceiros adicionados.

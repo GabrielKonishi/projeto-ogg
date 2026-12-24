@@ -260,3 +260,20 @@ como substituída, apontando pra nova.
   por Gabriel. SLICE-MERCY registra proposta e riscos, sem aprovar
   implementação, ampliar a V1 ou mudar o runtime. ROADMAP, HANDOFF
   e CHECKPOINTS registram a retomada.
+
+- **2026-12-24** — Gabriel aprovou a atualização de Mercy. Os sete
+  pecados ficam no fundo narrativo. Pilares mecânicos: culpa,
+  discernimento, consequências e transformação progressiva de Adam.
+  Culpa, discernimento e dessensibilização são distintos, sem medidores
+  visíveis. Alto preserva avaliação e controle. Intermediário reduz
+  percepção de risco e alternativas prudentes. Baixo pode retirar
+  controle em interações específicas e não é alcançável no arco de
+  Frank. Imprudência admite benefícios, informação inútil ou perdas
+  coerentes com mundo, contexto e NPC. Progressão completa adiada.
+  Arquivos: CONCEPT, HANDOFF, SLICE-MERCY e CHECKPOINTS.
+- **2026-12-24** — Gabriel autorizou apenas o blockout lateral da igreja.
+  Nave, mobiliário, luz e primeiro plano separados, mais pose provisória
+  de Adam na abertura. O enquadramento usa a referência aprovada, com
+  Adam e Frank em bancos consecutivos e piso contínuo. Entrada e saída
+  gratuitas. Save, evidência e falas mantidos. Arquivos: Exploration,
+  Resources/MercyChurch, DIRECAO-VISUAL, ASSETS e CHECKPOINTS.

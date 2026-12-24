@@ -1,8 +1,7 @@
 # Projeto Mercy — diagnóstico e proposta de slice
 
 **Status** — As decisões criativas consolidadas estão em
-[CONCEPT.md](CONCEPT.md) e [DECISOES.md](DECISOES.md). O recorte,
-a implementação e os critérios abaixo são propostas para aprovação.
+[CONCEPT.md](CONCEPT.md) e [DECISOES.md](DECISOES.md). Gabriel autorizou o blockout da igreja. O restante do recorte e seus critérios continuam como propostas para aprovação.
 
 ## Base técnica inspecionada
 

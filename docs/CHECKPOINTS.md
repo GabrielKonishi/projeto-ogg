@@ -124,3 +124,11 @@
 - **Validações** — Diff e links documentais conferidos. Código, assets, `.meta` e scripts idênticos à base. Zero builds. Sem troca de modelo ou ativação de Fast nesta execução. Créditos indisponíveis.
 - **Pendências** — Aprovação do recorte, pista que substitui o relógio, detalhes de reflexão/bloquinho/confissão, data e diálogo da abertura, e aceites humano e publicado do M1.
 - **Próxima ação** — Revisar a proposta de blockout lateral da igreja para aprovação de Gabriel.
+
+## Blockout Mercy — igreja · 2026-12-24
+- **Objetivo** — Consolidar pilares e validar a igreja em duas resoluções.
+- **Progresso** — Partida de 96d7ec4. Blockout em camadas implementado.
+- **Alterações** — PNGs provisórios e ordenação visual. Nenhuma mudança em save, pistas, diálogos ou progressão psicológica.
+- **Validações** — Diff e metadados conferidos. Build e QA em preparação.
+- **Pendências** — Capturas, regressão e avaliação do Gabriel.
+- **Próxima ação** — Validar o ZIP e registrar o resultado.

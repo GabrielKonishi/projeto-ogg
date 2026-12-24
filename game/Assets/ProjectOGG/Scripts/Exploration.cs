@@ -17,7 +17,8 @@ public sealed class Exploration : MonoBehaviour
 
     enum Interaction { None, Door, BarDoor, Wait }
     SliceDialogue dialogue;
-    Sprite bar;
+    Sprite bar, seatedAdam;
+    SpriteRenderer[] churchLayers;
     SpriteRenderer bettor;
     GameState state;
     bool inBar => state.Location == GameState.Place.Bar;
@@ -34,9 +35,10 @@ public sealed class Exploration : MonoBehaviour
         bettor = new GameObject("PROVISIONAL Bettor").AddComponent<SpriteRenderer>();
         bettor.sprite = LoadSprite("PROVISIONAL_Bettor", new Vector2(.5f,0));
         bettor.sharedMaterial = player.sharedMaterial;
-        backdrop.sortingOrder = player.sortingOrder - 2;
-        bettor.sortingOrder = player.sortingOrder - 1;
+        backdrop.sortingOrder = player.sortingOrder - 3;
+        LoadChurchBlockout();
         ApplyLocation();
+        if (dialogue.Opening) player.sprite = seatedAdam;
         float streetEntrance = state.StreetFromBar ? BarStreetDoor : StreetDoor;
         player.transform.position = new Vector3(outdoors ? streetEntrance : inBar ? ChurchDoor : -2.2f, Floor, 0);
         player.transform.localScale = new Vector3(1.12f, 1.12f, 1f);
@@ -50,9 +52,38 @@ public sealed class Exploration : MonoBehaviour
         return Sprite.Create(texture, new Rect(0,0,texture.width,texture.height), pivot, 60);
     }
 
+    void LoadChurchBlockout()
+    {
+        const string folder = "MercyChurch/";
+        var center = new Vector2(.5f, .5f);
+        church = LoadSprite(folder + "Nave", center);
+        seatedAdam = LoadSprite(folder + "AdamSeated", new Vector2(.5f, 0));
+        churchLayers = new[]
+        {
+            CreateChurchLayer(folder + "Furnishings", backdrop.sortingOrder + 1),
+            CreateChurchLayer(folder + "Light", backdrop.sortingOrder + 2),
+            CreateChurchLayer(folder + "Foreground", player.sortingOrder + 2)
+        };
+        bettor.sortingOrder = player.sortingOrder;
+        player.sortingOrder++;
+        hint.sortingOrder = player.sortingOrder + 2;
+    }
+
+    SpriteRenderer CreateChurchLayer(string resource, int sortingOrder)
+    {
+        var layer = new GameObject(System.IO.Path.GetFileName(resource)).AddComponent<SpriteRenderer>();
+        layer.transform.SetParent(backdrop.transform, false);
+        layer.sprite = LoadSprite(resource, new Vector2(.5f, .5f));
+        layer.sharedMaterial = backdrop.sharedMaterial;
+        layer.sortingOrder = sortingOrder;
+        return layer;
+    }
+
     void ApplyLocation()
     {
         backdrop.sprite = outdoors ? street : inBar ? bar : church;
+        foreach (var layer in churchLayers)
+            layer.enabled = state.Location == GameState.Place.Church;
         ApplyBettor();
     }
 
@@ -80,7 +111,7 @@ public sealed class Exploration : MonoBehaviour
         ApplyBettor();
         if (wasOpen || dialogue.IsOpen)
         {
-            player.sprite = frames[0];
+            player.sprite = dialogue.Opening ? seatedAdam : frames[0];
             UpdateView();
             return;
         }
