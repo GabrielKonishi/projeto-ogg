@@ -35,12 +35,12 @@
   e confissão continuam no [slice proposto](SLICE-MERCY.md). Item 3 da
   auditoria aguarda autorização.
 
-- **Piloto Unity CLI/Pipeline** — Autorizado e isolado na branch local
-  `pilot/unity-pipeline`. Pacote 1.2.0 declarado, Editor bloqueado pela
-  licença. Hub abre, mas o retorno `unityhub://` é barrado pela política
-  do navegador Cloud. A exceção depende da administração do ambiente.
-  Retomar pelo protocolo em [UNITY-CLOUD.md](UNITY-CLOUD.md) depois de
-  validar a licença. Integração à main depende de aprovação.
+- **Piloto Unity CLI/Pipeline** — Branch local `pilot/unity-pipeline`.
+  Pacote 1.2.0 declarado; Editor bloqueado pela licença. CLI desconectada e
+  sem armazenamento seguro disponível no diagnóstico Cloud. O retorno do
+  Hub também segue bloqueado. Sonda versionada para Cloud e Windows.
+  Retomar pela [validação de licença e medição](UNITY-CLOUD.md) em um
+  ambiente licenciado. Integração à main depende de aprovação.
 
 - **Pipeline de produção** — seguir [PIPELINE-PRODUCAO.md](PIPELINE-PRODUCAO.md) nas tarefas autorizadas de cena/arte/áudio e NPCs; prática aprovada, não novo escopo ou instalação. Sem alteração no runtime.
 

@@ -297,3 +297,8 @@ como substituída, apontando pra nova.
 - **Retorno do Unity Hub no Cloud** — Gabriel autorizou solicitar uma
   exceção específica para `unityhub://` na política gerenciada do navegador.
   Manter as demais regras. A solicitação depende de um canal administrativo.
+
+- **Retomada híbrida do piloto** — Gabriel autorizou a preparação de Cloud
+  e Windows com as mesmas versões, checkpoints e sonda transferíveis por Git.
+  Unity CLI/Pipeline para operações no Editor ativo quando houver ganho.
+  Dependência experimental isolada e runner WebGL preservado.

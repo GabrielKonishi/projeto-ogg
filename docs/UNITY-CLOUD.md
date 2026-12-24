@@ -45,27 +45,61 @@ O replay atual percorre rotas diferentes em 960×540 e 640×480; `--width 640` o
 
 A [Unity recomenda comandos diretos](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) para agentes com shell por menor custo de contexto/latência que o MCP; não há percentual medido no OGG. A depreciação refere-se ao MCP embutido em com.unity.ai.assistant, não a todos MCPs. O Pipeline local não fornece acesso remoto automático ao ChatGPT; serviços Unity Build Automation/Production Pipeline são separados, não contratar. Ver [CLI 1.0](https://unity.com/the-unity-cli-1.0-is-here), [plugin Codex](https://unity.com/blog/unity-plugin-codex), [segurança](https://docs.unity.com/en-us/unity-cli/unity-cli-security).
 
-### Piloto CLI/Pipeline — bloqueado na licença
+### Piloto CLI/Pipeline — retomada Cloud e Windows
 
-- Branch local `pilot/unity-pipeline`, base `eff9e7b`. CLI 1.0.1 do Hub aceitou
-  `pipeline install --project-path <worktree>/game --version 1.2.0`. Só o
-  manifesto mudou; resolução no Editor e arquivo de lock pendentes.
-- O pré-aquecimento do batch de controle encerrou com código 198 em 4,154 s
-  por falta de licença válida. `unity status` retornou 12 e nenhuma instância.
-  O tempo mede a falha de ativação. Nenhuma operação de cena foi executada.
-- Depois de restaurar a licença pelo fluxo oficial, retomar o controle sem
-  o pacote no worktree e com o cache preservado. A sonda e o runner de
-  medição estão no Cloud em `/workspace/scratch/ogg-pipeline`. Comparar
-  `seed/edit/verify` em três inicializações, em um único batch e no Editor
-  ativo. Validar cena reaberta, hierarquia, transform, ordenação de sprite,
-  GUID referenciado e intensidade de Light2D.
-- Na fase quente, usar `unity status --until-ready --project-path <worktree>/game`
-  antes de consultar o catálogo filtrado. A CLI 1.0.1 não tem `unity eval`
-  de nível superior. O Pipeline documenta `unity command script eval` para
-  C# agrupado e `--result-only` na CLI limita a resposta. Medir tempos frio
-  e quente, chamadas, bytes, importações e recargas observáveis. Manter
-  servidor local, sem porta publicada. Confirmar PID único, estabilidade e
-  saída equivalente antes de recomendar adoção. Preservar runner WebGL.
+- Referência `4a55dbf`, branch `pilot/unity-pipeline`. Usar Unity CLI 1.0.1,
+  Editor 6000.7.1f1 e WebGL Build Support. Pipeline 1.2.0 fixado só no
+  manifesto experimental; resolução do lock e funcionamento pendentes.
+- Pré-aquecimento anterior: código 198 em 4,154 s por falta de licença.
+  Esse tempo mede a falha de ativação, sem operação de cena. No Cloud,
+  `unity license status` confirmou licença inativa (4) e `unity auth status`
+  confirmou CLI desconectada (3 com acesso normal ao perfil).
+- Para ativar via CLI, primeiro `unity doctor` deve encontrar armazenamento
+  seguro. No Cloud o check `credential-store` falhou, e o barramento gráfico
+  consultado não oferece o serviço Secret Service. O Hub também está
+  bloqueado no retorno `unityhub://` da política gerenciada. Nenhuma credencial
+  deve ser incluída no setup, no snapshot ou no Git.
+- Em uma máquina com armazenamento seguro disponível, executar
+  `unity auth login` e concluir o OAuth no navegador. Conferir `unity auth status`.
+  Se usar Unity Personal, estando elegível e de acordo com os termos, Gabriel
+  executa `unity license activate --personal --accept-eula`. Com licença
+  atribuída, seguir o modo de ativação correspondente. Conferir
+  `unity license status` e abrir o Editor apenas com licença ativa. Conta
+  de serviço não ativa Personal. O armazenamento da CLI protege a sessão
+  da máquina atual. Confirmar estado depois de reabrir na mesma máquina e
+  revalidar em instância nova, sem copiar credenciais ou licenças.
+  Consultar `unity skill show --path references/auth-license-cloud.md` na versão
+  instalada ou o [guia Unity CLI](https://docs.unity.com/en-us/unity-cli/use-unity-cli).
+
+#### Medição após ativar
+
+- Criar dois worktrees descartáveis com o mesmo conteúdo de jogo. Usar
+  `eff9e7b` para o controle sem pacote e `pilot/unity-pipeline` para o ensaio
+  ao vivo. Rodar o script a partir do checkout do piloto. Usar Python já
+  disponível (`python` ou `py -3` no Windows), informar os executáveis com
+  `--cli` e `--editor`, e manter Library e logs fora do Git.
+- Executar `python scripts/pilot/benchmark.py split --project <controle>/game
+  --editor <Editor> --logs <logs>`. Repetir em `grouped` no mesmo controle.
+  Separar a primeira amostra de preparação/compilação do custo com cache aquecido.
+- Executar `python scripts/pilot/benchmark.py stage --project <piloto>/game`
+  antes de abrir o projeto. Medir o tempo de
+  `unity open <piloto>/game --batchmode --build-target WebGL --until-ready`
+  e registrar o PID via `unity status --project-path <piloto>/game`.
+  Registrar resolução de pacotes e confirmar Pipeline em loopback. Executar
+  `python scripts/pilot/benchmark.py live --project <piloto>/game --logs <logs>`
+  e conferir o mesmo PID após as amostras. Incluir o tempo de abertura em
+  separado e no total acumulado. Encerrar a instância do piloto ao terminar.
+- Comparar as três verificações por amostra, incluindo reabertura da cena,
+  hierarquia, transform, ordem do sprite, GUID e Light2D. O runner mede
+  tempo, subprocessos medidos, bytes de saída e marcadores de importação
+  e recarga do batch nos logs. Registrar recargas/importações do Editor
+  ativo com os mesmos marcadores, quando disponíveis. Contar chamadas do
+  Codex e medir o texto realmente retornado ao agente à parte. Bytes
+  brutos e tempo de shell não medem tokens nem créditos.
+- `unity command script eval` agrupa a sonda em uma chamada com resultado
+  enxuto. CLI 1.0.1 não tem `unity eval` de nível superior. Manter o runner
+  WebGL existente. Considerar adoção com ganho e estabilidade reproduzíveis
+  e aprovação de Gabriel.
 
 ## Cloud e persistência
 

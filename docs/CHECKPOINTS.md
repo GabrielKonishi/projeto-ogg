@@ -162,3 +162,11 @@
 - **Validações** — Handler Linux registrado para o Hub, política visível aos dois Chromium bloqueia por padrão e não inclui `unityhub://`. Cloud com rede irrestrita. Sem teste bem-sucedido de licença ou build.
 - **Pendências** — Alteração da política por administrador. A sessão não oferece canal para enviar a solicitação ou aplicar esse tipo de exceção.
 - **Próxima ação** — Solicitar a exceção do protocolo, iniciar login novo após a aprovação e validar a licença pelo Editor no worktree do piloto.
+
+## Retomada híbrida e diagnóstico da licença
+- **Objetivo** — Retomar o piloto sem reabrir o Editor antes de habilitar a licença e preparar sua execução em outro ambiente.
+- **Progresso** — Confirmada a integração local de `74f4eb2` na main `eff9e7b`; piloto retomado de `ae8f61a`, sucessor de `4a55dbf`. CLI 1.0.1, Editor 6000.7.1f1 e WebGL presentes. Pipeline 1.2.0 somente declarado na branch.
+- **Alterações** — Sonda existente versionada e runner Python portátil para os três modos. Documentado OAuth e ativação pelo fluxo oficial. Sem instalação, build ou alteração de runtime.
+- **Validações** — `license status` inativo (4). `auth status` falhou por acesso ao perfil na sandbox e, com acesso normal, retornou desconectado (3). `doctor` reportou falha no armazenamento seguro; o barramento gráfico consultado não ofereceu Secret Service. Teste simulado do runner passou nos três modos, bloqueio sem licença e propagação de erro. C# e Pipeline ao vivo ainda sem teste.
+- **Pendências** — Login, ativação, persistência real, resolução do lock e benchmark em Editor licenciado. Tokens, créditos e redução de 30% sem medição. Push e merge pendentes.
+- **Próxima ação** — Ativar uma licença pelo fluxo oficial no Windows ou disponibilizar armazenamento seguro no Cloud para login. Iniciar a medição isolada após confirmar licença ativa.
