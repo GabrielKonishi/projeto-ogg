@@ -282,3 +282,9 @@ como substituída, apontando pra nova.
   para que os dois personagens olhem para o altar. Movimento, diálogos
   e câmera mantidos. Arquivo: Resources/MercyChurch/AdamSeated.png.
 - **2026-12-24** — Gabriel autorizou revisão de eficiência em branch separada, preservando main e gameplay. Astra/full caro exclusivo mediante autorização por tarefa; Sol Low/Light como padrão localizado, Luna para trabalho mecânico. Substitui o acionamento automático de especialistas e o prompt inicial que exigia leitura integral/recriação de M0.1; manter revisão independente por build com escopo combinado quando possível. Unity: preservar cache, agrupar operações, limitar logs e capturas, reutilizar artefatos compatíveis e validar proporcionalmente. Meta inicial de 30% por entrega aceita, a medir (não comprovada). Sem instalação, alteração de runtime, licença, testes ou escopo; piloto CLI/Pipeline e testes C# puros seguem pendentes de autorização específica. Arquivos: AGENTS, MODELOS, AGENTES em docs, UNITY-CLOUD, CODEX-PROMPT, HANDOFF, CHECKPOINTS, DECISOES.
+
+- **Retomada de eficiência** — Gabriel autorizou integrar `74f4eb2` à main do Cloud
+  e validar o PixelLab em modo de consulta. O Editor em batchmode e o runner
+  WebGL permanecem em uso. O piloto da Unity CLI com Pipeline segue sujeito
+  a autorização e comparação com a execução atual. Geração e substituição
+  de assets no piloto visual seguem sujeitas a aprovação.

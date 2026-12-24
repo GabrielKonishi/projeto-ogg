@@ -9,7 +9,7 @@
   `/workspace/Projeto-OGG-M1-rev-regressao.txt`. ZIP SHA-256
   `448867428e97e728ac4b963bf63b7d8b0fbd0b0c0a5c9cca61dc8d4e1bd9df03`.
   A versão hospedada no itch.io ainda precisa ser confirmada.
-- **Integração** — PR #1 merged na main em `f7bcef7`; conteúdo da branch integrada conferido sem diferenças. Sincronizar o checkout Cloud preservando mudanças locais.
+- **Integração** — Cloud: diretrizes de eficiência `74f4eb2` integradas na main local pelo merge `1238256`, preservando a base Mercy `92066e9`. Push pendente de autorização.
 - **Direção Mercy** — Misericórdia como tema central. Adam e Frank
   têm associações aprovadas e Padre Gustav e dono do bar são contrapontos.
   Câmera 2D lateral, composição e profundidade em camadas. Igreja gratuita,
@@ -20,16 +20,20 @@
   e dessensibilização distintos. Discernimento baixo fora do arco inicial
   de Frank. Implementação completa adiada.
 - **Operação** — Aplicar [MODELOS.md](MODELOS.md) e [UNITY-CLOUD.md](UNITY-CLOUD.md). Medir as próximas três entregas comparáveis. Não usar Astra sem autorização.
-- **Próximo passo** — Avaliar o blockout lateral da igreja. Investigação,
-  reflexão e confissão continuam propostas no [slice](SLICE-MERCY.md).
-  Pista que substitui o relógio, diálogo literal e calendário da abertura
-  permanecem em aberto. Item 3 da auditoria, CLI/Pipeline e PixelLab
-  aguardam autorização.
-
-- **Visual da igreja** — referência conceitual aprovada em
-  [DIRECAO-VISUAL.md](DIRECAO-VISUAL.md). Frank atrás de Adam em bancos
-  consecutivos (substitui banco ao lado); concept específica do diálogo e
-  validação visual na escala real pendentes. Sem alteração da prioridade do M1.
+- **Visual da igreja** — Blockout aprovado para execução e já validado em
+  960×540 e 640×480. ZIP conferido em
+  `/workspace/scratch/mercy-church/build-final/webgl.zip`. Frank está atrás
+  de Adam em bancos consecutivos. Capturas em `/workspace/scratch/mercy-church` e hash em
+  [CHECKPOINTS.md](CHECKPOINTS.md).
+- **PixelLab** — MCP oficial configurado fora do Git e autenticado no
+  Cloud atual por segredo de ambiente. `get_balance` e `search_help`
+  validados; persistência em instância nova pendente.
+- **Próximo passo** — Avaliar capturas e aprovar o piloto de consistência
+  de Adam sentado, em pé e caminhando, com atenção ao contraste em
+  640×480. Geração e troca de assets aguardam aprovação. Pista substituta
+  do relógio, calendário e falas seguem em aberto. Investigação, reflexão
+  e confissão continuam no [slice proposto](SLICE-MERCY.md). Item 3 da
+  auditoria e piloto Unity CLI/Pipeline aguardam autorização.
 
 - **Pipeline de produção** — seguir [PIPELINE-PRODUCAO.md](PIPELINE-PRODUCAO.md) nas tarefas autorizadas de cena/arte/áudio e NPCs; prática aprovada, não novo escopo ou instalação. Sem alteração no runtime.
 

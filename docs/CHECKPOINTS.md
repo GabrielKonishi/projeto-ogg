@@ -138,3 +138,11 @@
 - **Validações** — Revisão documental; não se aplica build. Nenhuma alteração de runtime, dependências, assets ou runner. Economia ainda não medida.
 - **Pendências** — Integração aprovada separadamente; selecionar perfil real no Cloud, medir próximas três tarefas; CLI/Pipeline e testes C# puros pendentes.
 - **Próxima ação** — Sincronizar após integração, preservar trabalho local e retomar HANDOFF.
+
+## Integração de eficiência e retomada PixelLab
+- **Objetivo** — Integrar `74f4eb2` à main e concluir a verificação interrompida do PixelLab.
+- **Progresso** — Partida limpa em `92066e9`, preservada na branch `backup/mercy-92066e9`. Merge local `1238256`. O ponto interrompido era a autenticação após configurar o MCP, à espera do segredo.
+- **Alterações** — Conflitos conciliados em DECISOES, CHECKPOINTS e HANDOFF, preservando os dois históricos. Análise da Unity conforme UNITY-CLOUD. Código, assets e runner preservados.
+- **Validações** — Diff e igualdade de `game`, `scripts` e `concept-art` com a base. SHA-256 do ZIP da igreja conferido com o registro anterior. PixelLab listou e respondeu `get_balance` e `search_help` no servidor oficial via HTTPS. Zero builds, gerações, créditos PixelLab consumidos ou agentes adicionais. Sem telemetria de consumo Codex nesta execução.
+- **Pendências** — Push, persistência do MCP em instância nova, aceite visual e aprovação de qualquer geração ou instalação. Redução de 30% por entrega ainda a medir.
+- **Próxima ação** — Revisar as capturas da igreja e definir o piloto de consistência das poses de Adam; usar o ZIP já validado como referência.
