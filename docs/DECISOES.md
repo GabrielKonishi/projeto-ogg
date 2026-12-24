@@ -327,3 +327,10 @@ como substituída, apontando pra nova.
   o Pipeline. Os recursos pertencem ao URP instalado. Preservar os 21 IDs
   da lista de runtime, os valores de renderização, cenas e metadados.
   Aceitar a integração somente após build oficial com árvore limpa.
+
+- **Adoção Unity CLI/Pipeline** — Atendidas as condições de Gabriel:
+  reabertura e conexão aprovadas, runner original produziu ZIP limpo e
+  replay das duas rotas passou com revisão independente. Adotar CLI no
+  Editor ativo para iterações, batch agrupado para operações isoladas,
+  C# direto para programação e runner original para WebGL. Medir consumo
+  nas próximas três implementações comparáveis.

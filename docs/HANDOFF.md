@@ -35,13 +35,13 @@
   e confissão continuam no [slice proposto](SLICE-MERCY.md). Item 3 da
   auditoria aguarda autorização.
 
-- **Piloto Unity CLI/Pipeline** — Benchmark concluído na branch local
-  `pilot/unity-pipeline`. Mesma cena verificada em nove rodadas. Medianas
-  de 74,3 s separado, 21,8 s agrupado e 1,7 s com o Editor ativo. Primeira
-  abertura Pipeline 118,5 s. Lock validado no piloto; URP serializou um
-  asset no teste, restaurado antes do commit. Próximo passo, se aprovado:
-  verificar reabertura com cache e regressão WebGL antes de integrar.
-  [Medição e procedimento](UNITY-CLOUD.md)
+- **CLI/Pipeline** — Validação Cloud concluída. Reabertura com cache de
+  17,8 s na revisão corrigida, leitura via CLI e árvore do jogo limpa.
+  ZIP WebGL oficial de `03cc4f6` passou nas duas rotas e na revisão
+  independente. Próxima implementação volta à revisão das poses de Adam
+  e do contraste em 640×480. Assets novos seguem sujeitos à aprovação.
+  Medir tokens nas próximas três implementações comparáveis quando
+  houver telemetria. [Fluxo e benchmark](UNITY-CLOUD.md)
 
 - **Pipeline de produção** — seguir [PIPELINE-PRODUCAO.md](PIPELINE-PRODUCAO.md) nas tarefas autorizadas de cena/arte/áudio e NPCs; prática aprovada, não novo escopo ou instalação. Sem alteração no runtime.
 

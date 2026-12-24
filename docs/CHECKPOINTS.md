@@ -210,3 +210,11 @@
 - **Alterações** — Normalizadas na branch piloto apenas as cinco linhas geradas para os recursos do depurador, com os IDs e valores anteriores preservados.
 - **Pendências** — Build oficial limpa da correção e replay completo do ZIP; estabilidade da árvore na reabertura com a correção. Main preservada.
 - **Próxima ação** — Reutilizar cache e rodar o mesmo runner na revisão da correção.
+
+## Validação final e adoção do Pipeline
+- **Objetivo** — Publicar e validar a revisão candidata à main, preservando o jogo e o runner.
+- **Progresso** — Branch `pilot/unity-pipeline` publicada com `a80d17c`. Em `03cc4f6`, pacote com cache abriu em 17,801 s, aceitou a consulta à cena e fechou com árvore de jogo limpa.
+- **Alterações** — Quatro referências ao depurador do URP e dependência Pipeline 1.2.0. Código C#, gameplay, cenas, GUIDs, `.meta`, ProjectSettings e runner WebGL iguais à base `eff9e7b`. Diretrizes híbridas consolidadas.
+- **Validações** — Build oficial e replay exit 0, ZIP SHA-256 `9aa1fae91b148d9ef69381ec90b9b35196d2b7a88d238d4458135bd5133530cd`. Contra-chantagem em 960×540, morte em 640×480, recarga e consequências sem erros. Revisão independente aprovou; 46 de 59 capturas idênticas ao diagnóstico e 13 com variação na região do personagem. Boot, prazo e entrada do bar idênticos nas duas larguras. ZIP e registros Cloud em `/workspace/scratch/ogg-pipeline/final-validation`.
+- **Pendências** — Persistência da licença em nova instância, reprodução no Windows, playtest humano e métricas de tokens. Nenhum benchmark repetido nesta rodada.
+- **Próxima ação** — Retomar a revisão visual do contraste e das três poses de Adam; geração ou troca de assets aguarda aprovação. Medir três implementações comparáveis conforme MODELOS.
