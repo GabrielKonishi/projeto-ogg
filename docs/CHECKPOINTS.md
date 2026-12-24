@@ -146,3 +146,11 @@
 - **Validações** — Diff e igualdade de `game`, `scripts` e `concept-art` com a base. SHA-256 do ZIP da igreja conferido com o registro anterior. PixelLab listou e respondeu `get_balance` e `search_help` no servidor oficial via HTTPS. Zero builds, gerações, créditos PixelLab consumidos ou agentes adicionais. Sem telemetria de consumo Codex nesta execução.
 - **Pendências** — Push, persistência do MCP em instância nova, aceite visual e aprovação de qualquer geração ou instalação. Redução de 30% por entrega ainda a medir.
 - **Próxima ação** — Revisar as capturas da igreja e definir o piloto de consistência das poses de Adam; usar o ZIP já validado como referência.
+
+## Piloto Unity CLI/Pipeline
+- **Objetivo** — Medir a eficiência de consultas e edições equivalentes no Editor ativo e em batchmode.
+- **Progresso** — Worktree `/workspace/ogg-pipeline-pilot`, branch `pilot/unity-pipeline`, base `eff9e7b`. Cache copiado do checkout principal. Sonda de cena descartável e runner de medição preparados em `/workspace/scratch/ogg-pipeline`.
+- **Alterações** — `com.unity.pipeline` 1.2.0 fixado no manifesto via CLI oficial 1.0.1, só na branch. Lock sem resolução. Main, runner, assets, GUIDs e gameplay preservados.
+- **Validações** — Registro oficial acessível. Batch inicial encerrou com código 198, licença inválida/indisponível, em 4,154 s. CLI status retornou 12, sem Editor. Nenhuma operação de cena concluída, nenhuma build ou recompilação medida. Hash do ZIP Mercy revalidado. Sem métricas Codex de tokens ou créditos.
+- **Pendências** — Reativação da licença, comparação batch agrupado e fracionado vs. Pipeline quente, estabilidade e eventual aceitação. Meta de 30% sem medição.
+- **Próxima ação** — Com licença ativa, rodar o controle no worktree com o manifesto de base; depois reaplicar o pin já validado e medir CLI até a verificação da cena reaberta. Seguir UNITY-CLOUD.

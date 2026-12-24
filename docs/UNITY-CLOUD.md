@@ -45,12 +45,27 @@ O replay atual percorre rotas diferentes em 960×540 e 640×480; `--width 640` o
 
 A [Unity recomenda comandos diretos](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) para agentes com shell por menor custo de contexto/latência que o MCP; não há percentual medido no OGG. A depreciação refere-se ao MCP embutido em com.unity.ai.assistant, não a todos MCPs. O Pipeline local não fornece acesso remoto automático ao ChatGPT; serviços Unity Build Automation/Production Pipeline são separados, não contratar. Ver [CLI 1.0](https://unity.com/the-unity-cli-1.0-is-here), [plugin Codex](https://unity.com/blog/unity-plugin-codex), [segurança](https://docs.unity.com/en-us/unity-cli/unity-cli-security).
 
-### Piloto futuro da CLI/Pipeline (não executado)
+### Piloto CLI/Pipeline — bloqueado na licença
 
-1. Identificar instalação e versão (somente leitura: `command -v unity`, `unity --version`, `unity --help` se existe). Se disponível, `unity preflight --format json`: conferir licenciamento ativo, autenticação e versão/módulos; exit 0 não prova licença ativa. Não imprimir secrets ou dados de conta.
-2. Após aprovação, branch isolada com pacote oficial compatível fixado; verificar dependências, `unity pipeline install --help`, `unity status --help`, `unity command` e prontidão. Conferir sintaxe da versão instalada na [documentação de diagnóstico](https://docs.unity.com/en-us/unity-cli/reference/cli-config-diagnostics-commands) e [comandos do Editor](https://docs.unity.com/en-us/unity-cli/reference/editor-project-commands); não executar cegamente exemplos antigos. Editor apenas local.
-3. Comparar tarefa idêntica (inspecionar/modificar objeto de teste e validar) com batchmode e CLI quente: tempo frio/quente, chamadas, compilações, erros, diff e tokens quando observáveis. Não mudar gameplay; validação de saída e regressão iguais. Adotar somente se ganho repetível sem comprometer estabilidade/licenciamento; caso contrário remover a dependência no piloto. Sem MCP remoto aberto.
-4. Não confundir serviço de controle com persistência Cloud. Recuperação em ambiente novo deve ser testada antes de confiar.
+- Branch local `pilot/unity-pipeline`, base `eff9e7b`. CLI 1.0.1 do Hub aceitou
+  `pipeline install --project-path <worktree>/game --version 1.2.0`. Só o
+  manifesto mudou; resolução no Editor e arquivo de lock pendentes.
+- O pré-aquecimento do batch de controle encerrou com código 198 em 4,154 s
+  por falta de licença válida. `unity status` retornou 12 e nenhuma instância.
+  O tempo mede a falha de ativação. Nenhuma operação de cena foi executada.
+- Depois de restaurar a licença pelo fluxo oficial, retomar o controle sem
+  o pacote no worktree e com o cache preservado. A sonda e o runner de
+  medição estão no Cloud em `/workspace/scratch/ogg-pipeline`. Comparar
+  `seed/edit/verify` em três inicializações, em um único batch e no Editor
+  ativo. Validar cena reaberta, hierarquia, transform, ordenação de sprite,
+  GUID referenciado e intensidade de Light2D.
+- Na fase quente, usar `unity status --until-ready --project-path <worktree>/game`
+  antes de consultar o catálogo filtrado. A CLI 1.0.1 não tem `unity eval`
+  de nível superior. O Pipeline documenta `unity command script eval` para
+  C# agrupado e `--result-only` na CLI limita a resposta. Medir tempos frio
+  e quente, chamadas, bytes, importações e recargas observáveis. Manter
+  servidor local, sem porta publicada. Confirmar PID único, estabilidade e
+  saída equivalente antes de recomendar adoção. Preservar runner WebGL.
 
 ## Cloud e persistência
 

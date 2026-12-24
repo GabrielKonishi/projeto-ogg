@@ -288,3 +288,8 @@ como substituída, apontando pra nova.
   WebGL permanecem em uso. O piloto da Unity CLI com Pipeline segue sujeito
   a autorização e comparação com a execução atual. Geração e substituição
   de assets no piloto visual seguem sujeitas a aprovação.
+
+- **Piloto Unity CLI/Pipeline** — Gabriel autorizou o piloto isolado para
+  comunicações com o Editor ativo e comparação com batchmode. Runner
+  WebGL e regressões seguem como referência. Integração da dependência
+  à main aguarda resultado e aprovação.
